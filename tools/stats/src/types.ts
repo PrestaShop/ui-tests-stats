@@ -11,7 +11,7 @@
 export type FailureKind = 'none' | 'test' | 'infra' | 'unknown';
 
 /** What a job name turned out to be. */
-export type JobKind = 'campaign' | 'campaign-unexpanded' | 'build-shop' | 'prep' | 'other';
+export type JobKind = 'campaign' | 'campaign-unexpanded' | 'build-shop' | 'prep' | 'commit-check' | 'other';
 
 /** How a run's PrestaShop version line was worked out. */
 export type BranchKeySource = 'resolved-log' | 'pr-lookup' | 'job-name' | 'none';

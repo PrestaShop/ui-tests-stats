@@ -37,6 +37,7 @@ export function encodeDataset(runs: RunFile[]): PackedDataset {
     conclusion: new Dictionary(),
     failureKind: new Dictionary(),
     source: new Dictionary(),
+    repoName: new Dictionary(),
     // Which scenario failed. Repeated heavily by definition: a flaky scenario is one that
     // fails again and again, so these compress well.
     suite: new Dictionary(),
@@ -69,6 +70,7 @@ export function encodeDataset(runs: RunFile[]): PackedDataset {
       Number(run.run_attempt) || 1,
       flags,
       dicts.source.index(run.branch_key_source),
+      dicts.repoName.index(run.repo.split('/')[1]),
     ]);
 
     for (const exec of run.executions ?? []) {
@@ -119,10 +121,12 @@ export function decodeDataset(dataset: PackedDataset): DecodedRun[] {
 
   const runs: DecodedRun[] = dataset.runs.map((r) => {
     const owner = text('owner', r[1]);
+    // Absent from the datasets packed when every run came from a fork of ga.tests.ui.pr.
+    const repo = `${owner}/${maybe('repoName', r[10]) ?? 'ga.tests.ui.pr'}`;
     return {
       run_id: r[0]!,
       owner,
-      repo: `${owner}/ga.tests.ui.pr`,
+      repo,
       workflow: text('workflow', r[2]),
       branch_key: text('branch', r[3]),
       db: maybe('db', r[4]),
@@ -133,7 +137,7 @@ export function decodeDataset(dataset: PackedDataset): DecodedRun[] {
       aborted: Boolean((r[8] ?? 0) & ABORTED),
       is_security: Boolean((r[8] ?? 0) & SECURITY),
       branch_key_source: text('source', r[9]) as BranchKeySource,
-      html_url: `https://github.com/${owner}/ga.tests.ui.pr/actions/runs/${r[0]}`,
+      html_url: `https://github.com/${repo}/actions/runs/${r[0]}`,
       executions: [],
     };
   });

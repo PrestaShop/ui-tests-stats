@@ -3,7 +3,7 @@
  * Entry point for the stats puller, used both by the scheduled workflow and locally.
  *
  *   GITHUB_TOKEN=$(gh auth token) node tools/stats/dist/run.js \
- *     --repo jolelievre/ga.tests.ui.pr --repo Progi1984/ga.tests.ui.pr \
+ *     --repo jolelievre/ga.tests.ui.pr --repo jolelievre/PrestaShop \
  *     --max-runs 40 --data-dir ./.local/data --record ./.local/fixtures
  *
  *   node tools/stats/dist/run.js --aggregate-only --data-dir ./.local/data --out ./.local/site
@@ -16,16 +16,18 @@ import { fileURLToPath } from 'node:url';
 
 import { aggregate } from './aggregate.js';
 import { cachingTransport } from './cache.js';
-import { collect } from './collect.js';
+import { collect, SOURCES, TEST_WORKFLOWS, type Source } from './collect.js';
 import { GitHub } from './github.js';
 import { Store } from './store.js';
 
 const USAGE = `
 Usage: node tools/stats/dist/run.js [options]
 
-  --repo <owner/name>   Only this repository. Repeatable. Default: the root repo and all its forks.
-  --root <owner/name>   Repository whose forks are scanned. Default: PrestaShop/ga.tests.ui.pr
+  --repo <owner/name>   Only this repository. Repeatable. Default: every root repo and its forks.
+  --root <owner/name>   Only this root repo and its forks. Default: PrestaShop/ga.tests.ui.pr
+                        and PrestaShop/PrestaShop
   --max-runs <n>        Cap on runs processed in this invocation. Default: 150
+  --max-minutes <n>     Start no run after this many minutes. Default: no limit
   --data-dir <path>     Where run files live. Default: ./data
   --out <path>          Where the site is generated. Default: ./site
   --csv <path>          Also write the flat one-row-per-execution CSV export there
@@ -40,8 +42,9 @@ Usage: node tools/stats/dist/run.js [options]
 
 export interface Options {
   repos: string[];
-  root: string;
+  root: string | null;
   maxRuns: number;
+  maxMinutes: number | null;
   dataDir: string;
   outDir: string;
   csvPath: string | null;
@@ -76,8 +79,9 @@ function wholeNumber(value: string, flag: string, min: number): number {
 export function parseArgs(argv: string[]): Options {
   const options: Options = {
     repos: [],
-    root: 'PrestaShop/ga.tests.ui.pr',
+    root: null,
     maxRuns: 150,
+    maxMinutes: null,
     dataDir: './data',
     outDir: './site',
     csvPath: null,
@@ -102,6 +106,7 @@ export function parseArgs(argv: string[]): Options {
       case '--repo': options.repos.push(next()); break;
       case '--root': options.root = next(); break;
       case '--max-runs': options.maxRuns = wholeNumber(next(), arg, 1); break;
+      case '--max-minutes': options.maxMinutes = wholeNumber(next(), arg, 1); break;
       case '--data-dir': options.dataDir = next(); break;
       case '--out': options.outDir = next(); break;
       case '--csv': options.csvPath = next(); break;
@@ -153,9 +158,10 @@ async function main(): Promise<void> {
     const stats = await collect({
       github,
       store,
-      rootRepo: options.root,
+      sources: sourcesFor(options.root),
       repos: options.repos.length > 0 ? options.repos : undefined,
       maxRuns: options.maxRuns,
+      timeBudgetMs: options.maxMinutes === null ? undefined : options.maxMinutes * 60_000,
       withLogs: options.withLogs,
       log,
     });
@@ -177,6 +183,7 @@ async function main(): Promise<void> {
       );
     }
     if (stats.rateLimited) log('stopped on the rate-limit floor; re-run to continue');
+    if (stats.outOfTime) log('stopped on the time budget; re-run to continue');
     if (stats.runsQueued > stats.runsProcessed) {
       log(`${stats.runsQueued - stats.runsProcessed} runs still queued for the next invocation`);
     }
@@ -220,7 +227,7 @@ async function main(): Promise<void> {
     // because failing the job there would throw away the runs that did succeed.
     if (stats.error) {
       fail(`the collection stopped on an error, progress was saved: ${stats.error}`);
-    } else if (stats.runsQueued > 0 && stats.runsProcessed === 0 && !stats.rateLimited) {
+    } else if (stats.runsQueued > 0 && stats.runsProcessed === 0 && !stats.rateLimited && !stats.outOfTime) {
       fail(`${stats.runsQueued} runs were queued and none could be processed`);
     }
   }
@@ -235,6 +242,13 @@ async function main(): Promise<void> {
   }
 
   log(`done in ${Math.round((Date.now() - started) / 1000)}s`);
+}
+
+/** Every known source, or the one of `--root`. An unknown root is scanned for every known workflow. */
+export function sourcesFor(root: string | null): Source[] {
+  if (root === null) return SOURCES;
+  const known = SOURCES.filter((source) => source.root === root);
+  return known.length > 0 ? known : [{ root, workflows: TEST_WORKFLOWS }];
 }
 
 /** GitHub Actions renders these on the run itself; elsewhere they are just prefixed lines. */

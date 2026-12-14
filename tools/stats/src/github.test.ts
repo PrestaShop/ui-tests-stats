@@ -72,6 +72,7 @@ test('pagination follows the Link header and stops at the last page', async () =
   assert.deepEqual(jobs.map((j) => j.id), [1, 2, 3]);
   assert.equal(calls.length, 2);
   assert.match(calls[0]!.url, /filter=all/, 'every attempt must be requested, not just the latest');
+  assert.match(calls[0]!.url, /per_page=30\b/, 'larger pages answer 502 on a run retried several times');
   assert.equal(calls[1]!.url, 'https://api.github.com/page2');
 });
 
@@ -179,3 +180,17 @@ test('an expired log and a missing one are told apart', async () => {
   }
 });
 
+
+test('forks can be limited to the ones pushed since a date', async () => {
+  const forks = [
+    { full_name: 'a/PrestaShop', pushed_at: '2026-12-10T09:00:00Z' },
+    { full_name: 'b/PrestaShop', pushed_at: '2026-11-30T23:59:59Z' },
+    { full_name: 'c/renamed', pushed_at: '2026-12-01T00:00:00Z' },
+    { full_name: 'd/PrestaShop', pushed_at: null },
+  ];
+  const { transport } = fakeTransport([{ body: forks }, { body: forks }]);
+  const gh = new GitHub({ token: 't', transport });
+
+  assert.deepEqual(await gh.listForks('o/r', { pushedSince: '2026-12-01' }), ['a/PrestaShop', 'c/renamed']);
+  assert.deepEqual(await gh.listForks('o/r'), ['a/PrestaShop', 'b/PrestaShop', 'c/renamed', 'd/PrestaShop']);
+});

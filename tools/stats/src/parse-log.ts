@@ -5,8 +5,9 @@
  * independent and returns undefined when its block is absent:
  *
  *  - `Inputs:` followed by the dispatch inputs as JSON (every generation) -> PR number, DB.
- *  - `Resolved from PR / detected PrestaShop version:` (since prep-pr-context.yml)
- *    -> base branch, branch key, PrestaShop version.
+ *  - `Resolved from PR / detected PrestaShop version:` (since prep-pr-context.yml), or
+ *    `Resolved from the pull request / the tested code:` (ui_tests.yml of the core)
+ *    -> base branch, branch key, PrestaShop version, and the pull request for the core.
  *  - the mocha report at the end of a failing campaign -> the failing test.
  *
  * Logs are timestamped line by line and carry ANSI colour codes; both are stripped first.
@@ -30,6 +31,7 @@ export function cleanLines(text: string): string[] {
 }
 
 export interface ResolvedBlock {
+  prNumber?: string;
   baseBranch?: string;
   branchKey?: string;
   branchKeyIsVersion?: boolean;
@@ -89,9 +91,12 @@ export function parseInputs(lines: string[]): Record<string, unknown> | undefine
   return undefined;
 }
 
+/** The header of ga.tests.ui.pr, then the one of ui_tests.yml in the core. */
+const RESOLVED_HEADER = /Resolved from (?:PR \/ detected PrestaShop version|the pull request \/ the tested code):/;
+
 /**
- * The `Resolved from PR / detected PrestaShop version:` block, printed since
- * prep-pr-context.yml landed. Keys are `label: value`, one per line, indented.
+ * The resolved-version block, printed since prep-pr-context.yml landed. Keys are
+ * `label: value`, one per line, indented.
  */
 export function parseResolved(lines: string[]): ResolvedBlock | undefined {
   // The marker appears twice: once in the echoed script of the `##[group]Run ...` header
@@ -100,7 +105,7 @@ export function parseResolved(lines: string[]): ResolvedBlock | undefined {
   const fields: Record<string, string> = {};
   const qualifiers: Record<string, string> = {};
   for (let start = 0; start < lines.length; start += 1) {
-    if (!/Resolved from PR \/ detected PrestaShop version:/.test(lines[start]!)) continue;
+    if (!RESOLVED_HEADER.test(lines[start]!)) continue;
 
     for (let i = start + 1; i < Math.min(lines.length, start + 40); i += 1) {
       const line = lines[i]!;
@@ -117,6 +122,7 @@ export function parseResolved(lines: string[]): ResolvedBlock | undefined {
   if (Object.keys(fields).length === 0) return undefined;
 
   const out: ResolvedBlock = {};
+  if (fields.pr_number) out.prNumber = fields.pr_number;
   if (fields.base_branch) out.baseBranch = fields.base_branch;
   // ⚠️ `branch_key` does not mean the same thing in every generation: an older one printed
   // `branch_key (matrix key): develop` on a run whose `base_branch (PR target)` was 9.2.x,

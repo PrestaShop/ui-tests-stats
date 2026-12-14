@@ -73,6 +73,13 @@ export function classifyJob(name: string | null | undefined): Classified {
     return out;
   }
 
+  // The first and the last job of ui_tests.yml, in the core. The first one is named before
+  // the unexpanded form below, which it would match. The last one is red when the tested
+  // branch moved during the run, whatever the campaigns did: rates are computed from the
+  // campaigns, so it does not count.
+  if (/^Resolve what to test$/i.test(full)) return { kind: 'prep' };
+  if (/^Check the tested commit$/i.test(full)) return { kind: 'commit-check' };
+
   // Known, and deliberately not a campaign: the matrix never expanded, so nothing ran.
   // Recognised rather than ignored, so it does not read as a workflow rename.
   if (UNEXPANDED_MATRIX.test(full)) return { kind: 'campaign-unexpanded' };

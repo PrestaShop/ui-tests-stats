@@ -19,6 +19,8 @@ const RETRIED_RUN = fixture('jobs-34473576823.json'); // 3 attempts, current job
 const LEGACY_RUN = fixture('jobs-24509737743.json'); //  1 attempt, legacy names carrying the branch
 const PREBUILT_RUN = fixture('jobs-32371081746.json'); // pr_test.yml, nested reusable names
 const SECURITY_RUN = fixture('jobs-21282045781.json'); // pr_security_test_one.yml, prefixed names
+const CORE_RETRIED_RUN = fixture('jobs-48837504757.json'); // ui_tests.yml of the core, 2 attempts
+const CORE_MOVED_RUN = fixture('jobs-49276071138.json'); //   ui_tests.yml, red only in its last job
 
 test('job names are classified across every workflow generation', () => {
   assert.deepEqual(classifyJob('test (functional:API)'), { kind: 'campaign', campaign: 'functional:API' });
@@ -280,8 +282,44 @@ test('job names that match no rule are reported instead of vanishing', () => {
 test('the known fixtures classify every one of their rows', () => {
   const fixtures: Array<[string, JobsFixture]> = [
     ['retried', RETRIED_RUN], ['legacy', LEGACY_RUN], ['prebuilt', PREBUILT_RUN], ['security', SECURITY_RUN],
+    ['core retried', CORE_RETRIED_RUN], ['core moved', CORE_MOVED_RUN],
   ];
   for (const [name, run] of fixtures) {
     assert.deepEqual(toExecutions(run.jobs).unclassified, [], `${name}: nothing unrecognised`);
   }
+});
+
+test('the jobs of the core workflow are classified', () => {
+  assert.deepEqual(classifyJob('Resolve what to test'), { kind: 'prep' });
+  assert.deepEqual(classifyJob('Check the tested commit'), { kind: 'commit-check' });
+  assert.deepEqual(classifyJob('test (functional:BO:orders:01:0-1)'), {
+    kind: 'campaign',
+    campaign: 'functional:BO:orders:01:0-1',
+  });
+});
+
+test('a core run whose second attempt stopped in its first job keeps its 45 campaigns', () => {
+  const { executions, maxAttempt, rawRows } = toExecutions(CORE_RETRIED_RUN.jobs);
+
+  assert.equal(rawRows, 48);
+  assert.equal(maxAttempt, 2);
+  assert.equal(executions.length, 45, 'the unexpanded `test` row of attempt 2 is not a campaign');
+  assert.ok(executions.every((e) => e.attempt === 1));
+
+  const byConclusion: Record<string, number> = {};
+  for (const e of executions) byConclusion[String(e.conclusion)] = (byConclusion[String(e.conclusion)] ?? 0) + 1;
+  assert.deepEqual(byConclusion, { success: 41, failure: 1, cancelled: 3 });
+
+  const failed = executions.find((e) => e.conclusion === 'failure')!;
+  assert.equal(failed.campaign, 'functional:BO:orders:01:0-1');
+  assert.equal(failed.failure_kind, 'test', '`Run Tests` is the step that ran the campaign');
+});
+
+test('a core run that is red only because the tested branch moved has no failed campaign', () => {
+  const lastJob = CORE_MOVED_RUN.jobs.find((job) => job.name === 'Check the tested commit')!;
+  assert.equal(lastJob.conclusion, 'failure');
+
+  const { executions } = toExecutions(CORE_MOVED_RUN.jobs);
+  assert.equal(executions.length, 45);
+  assert.ok(executions.every((e) => e.conclusion === 'success'));
 });

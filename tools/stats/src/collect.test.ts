@@ -1,8 +1,10 @@
 import { test } from 'vitest';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { mkdtemp, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 
 import { collect, isTestWorkflow, isFinal, TEST_WORKFLOWS, type CollectOptions } from './collect.js';
 import type { JobRow } from './executions.js';
@@ -41,6 +43,8 @@ test('a run is final once it is green, capped, or simply old', () => {
  */
 interface FakeOptions {
   forks?: string[];
+  /** root -> its forks, when several sources are scanned */
+  forksByRoot?: Record<string, string[]>;
   /** repo -> run rows, or null for "unreadable" */
   runs?: Record<string, WorkflowRun[] | null>;
   /** run id -> job rows */
@@ -53,6 +57,8 @@ interface FakeOptions {
 
 class FakeGitHub {
   readonly forks: string[];
+  readonly forksByRoot: Record<string, string[]>;
+  readonly forkCalls: Array<{ root: string; pushedSince: string | undefined }> = [];
   readonly runs: Record<string, WorkflowRun[] | null>;
   readonly jobs: Record<number, JobRow[]>;
   readonly failRepos: Record<string, Error>;
@@ -68,16 +74,18 @@ class FakeGitHub {
   ].join('\n');
   onListJobs: ((runId: number) => Promise<void>) | null = null;
 
-  constructor({ forks = [], runs = {}, jobs = {}, failRepos = {}, failRuns = {} }: FakeOptions = {}) {
+  constructor({ forks = [], forksByRoot = {}, runs = {}, jobs = {}, failRepos = {}, failRuns = {} }: FakeOptions = {}) {
     this.forks = forks;
+    this.forksByRoot = forksByRoot;
     this.runs = runs;
     this.jobs = jobs;
     this.failRepos = failRepos;
     this.failRuns = failRuns;
   }
 
-  async listForks(): Promise<string[]> {
-    return this.forks;
+  async listForks(root: string, { pushedSince }: { pushedSince?: string | undefined } = {}): Promise<string[]> {
+    this.forkCalls.push({ root, pushedSince });
+    return this.forksByRoot[root] ?? this.forks;
   }
 
   async listDispatchRuns(repo: string): Promise<WorkflowRun[] | null> {
@@ -434,3 +442,87 @@ test('a long queue reports progress instead of going quiet', async () => {
   });
 });
 
+
+test('the time budget stops the queue and keeps what was stored', async () => {
+  await withStore(async (dir, store) => {
+    const github = new FakeGitHub({
+      runs: { [REPO]: [runRow(1), runRow(2), runRow(3)] },
+      jobs: { 1: jobRows(1), 2: jobRows(2), 3: jobRows(3) },
+    });
+    // Each run outlasts the whole budget, so the queue cannot be drained in one invocation.
+    github.onListJobs = () => new Promise((resolve) => setTimeout(resolve, 30));
+
+    const stats = await collectFrom(github, store, { timeBudgetMs: 10 });
+
+    assert.equal(stats.outOfTime, true);
+    assert.equal(stats.runsQueued, 3);
+    assert.ok(stats.runsProcessed < 3, 'the runs left are for the next invocation');
+    const index = (await new Store(dir).load()).index;
+    assert.equal(Object.keys(index.runs).length, stats.runsProcessed, 'what was processed is in the index');
+  });
+});
+
+test('each source is scanned for its own workflows, the core through its recently pushed forks', async () => {
+  await withStore(async (_dir, store) => {
+    const core = (id: number) => ({ ...runRow(id), path: '.github/workflows/ui_tests.yml' });
+    const github = new FakeGitHub({
+      forksByRoot: {
+        'PrestaShop/ga.tests.ui.pr': ['a/ga.tests.ui.pr'],
+        'PrestaShop/PrestaShop': ['a/PrestaShop'],
+      },
+      runs: {
+        'PrestaShop/ga.tests.ui.pr': [],
+        'a/ga.tests.ui.pr': [runRow(1)],
+        // The core has other manual workflows, and a fork of it has no reason to hold a
+        // workflow of ga.tests.ui.pr.
+        'PrestaShop/PrestaShop': [{ ...runRow(2), path: '.github/workflows/create-merge-pr.yml' }],
+        'a/PrestaShop': [core(3), runRow(4)],
+      },
+      jobs: { 1: jobRows(1), 3: jobRows(3, 'test (sanity)') },
+    });
+
+    const stats = await collect({ github: github as unknown as GitHub, store, withLogs: false, withTests: false });
+
+    assert.deepEqual(github.forkCalls, [
+      { root: 'PrestaShop/ga.tests.ui.pr', pushedSince: undefined },
+      { root: 'PrestaShop/PrestaShop', pushedSince: '2026-12-01' },
+    ]);
+    assert.equal(stats.repos, 4);
+    assert.deepEqual([...github.seenRuns].sort(), [1, 3]);
+  });
+});
+
+test('a core run takes its version and its pull request from a campaign job that ran', async () => {
+  await withStore(async (_dir, store) => {
+    const CORE = 'someone/PrestaShop';
+    const github = new FakeGitHub({
+      runs: { [CORE]: [{ ...runRow(1), path: '.github/workflows/ui_tests.yml', conclusion: 'failure' }] },
+      jobs: {
+        1: [
+          { id: 11, run_attempt: 1, name: 'Resolve what to test', conclusion: 'success' },
+          { id: 12, run_attempt: 1, name: 'test (cldr)', conclusion: 'cancelled', started_at: '2026-12-14T12:19:00Z' },
+          { id: 13, run_attempt: 1, name: 'test (sanity)', conclusion: 'success', started_at: '2026-12-14T12:19:55Z' },
+          { id: 14, run_attempt: 1, name: 'Check the tested commit', conclusion: 'failure' },
+        ],
+      },
+    });
+    // A real log of ui_tests.yml: launched with PR_NUMBER=43895 on MariaDB, target 9.2.x.
+    github.logText = readFileSync(fileURLToPath(new URL('../fixtures/log-core-pass.txt', import.meta.url)), 'utf8');
+
+    const stats = await collect({ github: github as unknown as GitHub, store, repos: [CORE], withTests: false });
+
+    // Not the first job, which prints no block, nor the cancelled campaign, which may have no log.
+    assert.deepEqual(github.seenLogs, [13]);
+    assert.deepEqual(stats.unclassifiedJobNames, []);
+
+    const stored: RunFile[] = [];
+    for await (const r of store.allRuns()) stored.push(r);
+    assert.equal(stored[0]!.workflow, 'ui_tests.yml');
+    assert.equal(stored[0]!.pr_number, 43895);
+    assert.equal(stored[0]!.db, 'mariadb');
+    assert.equal(stored[0]!.branch_key, '9.2.x');
+    assert.equal(stored[0]!.branch_key_source, 'resolved-log');
+    assert.equal(stored[0]!.aborted, false);
+    assert.deepEqual(stored[0]!.executions.map((e) => `${e.campaign}:${e.conclusion}`), ['cldr:cancelled', 'sanity:success']);
+  });
+});

@@ -12,6 +12,8 @@ const fixture = (name: string): string =>
 const FAILURE = fixture('log-current-failure.txt'); // functional:API, --bail, one failing test
 const PASS = fixture('log-current-pass.txt'); //      functional:BO:login, all green
 const LEGACY = fixture('log-legacy.txt'); //          older generation, branch also in the job name
+const CORE_FAILURE = fixture('log-core-failure.txt'); // ui_tests.yml of the core, launched from the PR branch
+const CORE_PASS = fixture('log-core-pass.txt'); //       ui_tests.yml, launched with a PR number, MariaDB
 
 test('timestamps, ANSI codes and the BOM are stripped', () => {
   const lines = cleanLines('﻿2026-09-10T11:55:26.7718598Z \x1b[36;1mhello\x1b[0m\r\n2026-09-10T11:55:27.0Z bye');
@@ -301,4 +303,36 @@ test('a second summary further down the log does not redefine the counts', () =>
 
   assert.deepEqual(parseMochaSummary(lines), { passing: 62, failing: 1, pending: 2 });
   assert.equal(parseFailingTests(lines).length, 1);
+});
+
+test('the blocks of the core workflow are read, pull request included', () => {
+  const launchedFromBranch = parseLog(CORE_FAILURE);
+  // No PR_NUMBER input: the workflow found the pull request from the branch.
+  assert.equal(launchedFromBranch.inputs!.PR_NUMBER, undefined);
+  assert.equal(launchedFromBranch.inputs!.DB_SERVER, 'mysql');
+  assert.equal(launchedFromBranch.resolved!.prNumber, '43895');
+  assert.equal(launchedFromBranch.resolved!.baseBranch, '9.2.x');
+  assert.equal(launchedFromBranch.resolved!.branchKey, '9.2.x');
+  assert.equal(launchedFromBranch.resolved!.branchKeyIsVersion, true);
+  assert.equal(launchedFromBranch.resolved!.psVersion, '9.2.2');
+  assert.ok(launchedFromBranch.resolved!.campaigns!.includes('functional:BO:orders:01:0-1'));
+
+  const launchedWithNumber = parseLog(CORE_PASS);
+  assert.equal(launchedWithNumber.inputs!.PR_NUMBER, '43895');
+  assert.equal(launchedWithNumber.inputs!.DB_SERVER, 'mariadb');
+  assert.equal(launchedWithNumber.resolved!.prNumber, '43895');
+  assert.equal(launchedWithNumber.resolved!.phpVersion, '8.5');
+});
+
+test('the failing scenario of a core campaign is read', () => {
+  const { summary, failingTests } = parseLog(CORE_FAILURE);
+  assert.deepEqual(summary, { passing: 128, failing: 1, pending: 0 });
+  assert.equal(failingTests!.length, 1);
+  assert.equal(failingTests![0]!.title, 'should check the second order page');
+  assert.equal(failingTests![0]!.suite, 'BO - Orders : Bulk open on new tab > Open on new tab by bulk actions');
+  assert.equal(failingTests![0]!.file, 'campaigns/functional/BO/02_orders/01_orders/06_bulkOpenInNewTab.ts');
+  assert.equal(failingTests![0]!.line, 142);
+
+  assert.deepEqual(parseLog(CORE_PASS).summary, { passing: 141, failing: 0, pending: 0 });
+  assert.equal(parseLog(CORE_PASS).failingTests, undefined);
 });

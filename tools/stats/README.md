@@ -1,6 +1,6 @@
 # UI test campaign statistics
 
-**→ [build.prestashop-project.org/ga.tests.ui.pr](https://build.prestashop-project.org/ga.tests.ui.pr/)**
+**→ [build.prestashop-project.org/ui-tests-stats](https://build.prestashop-project.org/ui-tests-stats/)**
 
 Finds the flaky campaigns: which ones fail, how often a retry rescues them, and across how
 many unrelated pull requests. Covers every fork, not just runs started by the core team.
@@ -12,8 +12,26 @@ push results to a central store. GitHub's own Actions metrics and third-party fl
 services have the same blind spot, since they only see repositories inside the organisation.
 
 Code lives on the default branch. Data and the dashboard live on the orphan `stats` branch,
-so the forks of this repository carry none of it: `data/` is the collector's store, one JSON
-file per run, and `docs/` is the published page that GitHub Pages serves.
+so a clone of the code carries none of it: `data/` is the collector's store, one JSON file
+per run, and `docs/` is the published page that GitHub Pages serves.
+
+## Where the campaigns come from
+
+Two sources are read, and one dataset holds both (`SOURCES` in `src/collect.ts`):
+
+| Repository and its forks | Workflows | Forks scanned |
+|---|---|---|
+| `PrestaShop/PrestaShop` | `ui_tests.yml` | the ones pushed since 2026-12-01 |
+| `PrestaShop/ga.tests.ui.pr`, until it is archived | `pr_test_one.yml`, `pr_test.yml`, `pr_test_single_campaign.yml`, `pr_security_test_one.yml` | all |
+
+The core has more than 5000 forks, so listing the runs of each is not an option. Listing the
+forks themselves costs 52 requests and gives their last push, and a fork cannot hold a
+workflow older than its last push: only the forks pushed since the workflow exists are asked
+for their runs. Measured on 2026-12-14: 61 forks, 115 requests and four minutes for the core
+source. That list only grows, by about two forks a day.
+
+The "Workflow" filter of the dashboard tells both sources apart. Once ga.tests.ui.pr is
+archived, removing its entry from `SOURCES` stops the scan; its runs stay in the data.
 
 ## What it looks like
 
@@ -118,8 +136,9 @@ repository root.
 ## Why there is no watermark
 
 Each invocation lists **every** run of **every** repository and diffs it against
-`data/index.json`. Re-enumerating the whole population costs about 127 requests out of the
-5000 per hour, which is cheap enough to make the obvious optimisation not worth its bugs.
+`data/index.json`. Re-enumerating the whole population costs about 127 requests for
+ga.tests.ui.pr and 115 for the core, out of the 5000 per hour, which is cheap enough to make
+the obvious optimisation not worth its bugs.
 
 A watermark ("page until the newest run already known") would permanently skip any run that
 was still in progress when it was first seen, since the list is ordered by `created_at` and
@@ -136,7 +155,9 @@ are listed, so a long backlog drains over several invocations with no cursor to 
 Tried in this order, and the source is recorded on each run as `branch_key_source`:
 
 1. **`resolved-log`** — the `Resolved from PR / detected PrestaShop version:` block in a job
-   log, read from a 64 KB head range rather than the whole ~274 KB log.
+   log (`Resolved from the pull request / the tested code:` in the core), read from a 64 KB
+   head range rather than the whole ~274 KB log. In the core only the campaign jobs print it,
+   so the log of a campaign that ran is the one read.
 2. **`pr-lookup`** — the pull request's target branch, using the `PR_NUMBER` found in the
    log's inputs block. Works for closed pull requests, and is cached by PR number.
 3. **`job-name`** — an older generation put the branch in the job name
@@ -149,6 +170,13 @@ would file those runs under the wrong version.
 
 Runs whose version cannot be resolved are kept with `branch_key: "unknown"` and shown as
 their own bucket, never quietly merged into another version.
+
+The pull request number comes from the `PR_NUMBER` input, or from the `pr_number` line of
+the resolved block: the core workflow finds the pull request from the launched branch, and
+no input holds it then.
+
+A core run ends with a `Check the tested commit` job, red when the tested branch moved
+during the run. It is not a campaign: a run that is red only there counts as green.
 
 ## Time lost
 
@@ -262,7 +290,7 @@ export GITHUB_TOKEN=$(gh auth token)      # a normal user token is enough
 
 # Pull a couple of forks into .local (no commit, no stats branch involved)
 npm run collect -- \
-  --repo jolelievre/ga.tests.ui.pr \
+  --repo jolelievre/PrestaShop \
   --repo Progi1984/ga.tests.ui.pr \
   --max-runs 40 --record .local/fixtures
 
@@ -327,6 +355,10 @@ to process, and job names that matched no known shape, which is how a workflow r
 up as a number rather than as a plausible spike in aborted runs. The job only goes red when
 nothing at all could be collected, so a partial collection still commits the progress it made.
 
+The job is cancelled after 60 minutes, so the collection starts no run after 40
+(`--max-minutes`) and leaves the rest of the queue to the next invocation. The commit step
+also runs after a failed or cancelled collection: the runs it stored are complete files.
+
 Both workflows run `npm ci && npm run build` first and then execute `dist/run.js`, so the
 collector runs compiled rather than transpiling on import — it makes thousands of API calls,
 and a type error should surface in the pull request rather than at 05:17 the next morning.
@@ -364,7 +396,7 @@ exist yet**, and the `stats` branch is created by the first successful collectio
    the site's `data/` directly on top of the collector's own `data/` store.
 
    The site then answers on the organisation's verified domain,
-   <https://build.prestashop-project.org/ga.tests.ui.pr/>. The `prestashop.github.io` form
+   <https://build.prestashop-project.org/ui-tests-stats/>. The `prestashop.github.io` form
    redirects there, so either works, but that is the one to link to.
 
 4. **Drain the backlog.** About 1800 runs at roughly 4.4 API requests each, so about 8000

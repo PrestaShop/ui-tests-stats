@@ -106,7 +106,7 @@ test('repeated strings are stored once', () => {
   assert.equal(encoded.dict.owner!.filter(Boolean).length, 1);
   assert.equal(encoded.runs.length, 50);
   // Each run row is a short array of numbers, not an object with repeated keys.
-  assert.ok(encoded.runs.every((r) => Array.isArray(r) && r.length === 10));
+  assert.ok(encoded.runs.every((r) => Array.isArray(r) && r.length === 11));
 });
 
 test('an unknown dataset version is refused rather than misread', () => {
@@ -133,4 +133,32 @@ test('the CSV export has one row per execution and quotes what it must', () => {
     },
   ]);
   assert.match(tricky, /"a,b ""quoted"""/);
+});
+
+test('the repository name survives, forks of two repositories are stored', () => {
+  const core: RunFile = {
+    ...sample[0]!,
+    repo: 'jolelievre/PrestaShop',
+    run_id: 48837504757,
+    workflow: 'ui_tests.yml',
+    html_url: 'https://github.com/jolelievre/PrestaShop/actions/runs/48837504757',
+  };
+  const decoded = decodeDataset(encodeDataset([sample[0]!, core]));
+  const byId = Object.fromEntries(decoded.map((r) => [r.run_id, r]));
+
+  assert.equal(byId[48837504757]!.repo, 'jolelievre/PrestaShop');
+  assert.equal(byId[48837504757]!.html_url, core.html_url);
+  assert.equal(byId[34473576823]!.repo, 'jolelievre/ga.tests.ui.pr');
+  assert.equal(byId[34473576823]!.html_url, sample[0]!.html_url);
+});
+
+test('a dataset packed before the repository name was stored still links to ga.tests.ui.pr', () => {
+  const packed = encodeDataset([sample[0]!]);
+  const dict = { ...packed.dict };
+  delete dict.repoName;
+  const older: PackedDataset = { ...packed, dict, runs: packed.runs.map((r) => r.slice(0, 10)) };
+
+  const [run] = decodeDataset(older);
+  assert.equal(run!.repo, 'jolelievre/ga.tests.ui.pr');
+  assert.equal(run!.html_url, sample[0]!.html_url);
 });

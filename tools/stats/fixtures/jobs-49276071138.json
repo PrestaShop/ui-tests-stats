@@ -1,0 +1,494 @@
+{
+  "_note": "Captured from GET /repos/jolelievre/PrestaShop/actions/runs/49276071138/jobs?filter=all (2026-12-14). ui_tests.yml of the core. Real API shape, except that steps[] is dropped on jobs whose conclusion is success. 45 green campaigns in a run that is red only because of its last job, Check the tested commit: the tested branch moved during the run.",
+  "run_id": 49276071138,
+  "repo": "jolelievre/PrestaShop",
+  "jobs": [
+    {
+      "completed_at": "2026-12-14T11:45:40Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49276071138/job/151606500447",
+      "id": 151606500447,
+      "name": "Resolve what to test",
+      "run_attempt": 1,
+      "started_at": "2026-12-14T11:44:55Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-14T12:53:41Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49276071138/job/151615796359",
+      "id": 151615796359,
+      "name": "test (functional:API)",
+      "run_attempt": 1,
+      "started_at": "2026-12-14T12:03:12Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-14T12:30:06Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49276071138/job/151615796381",
+      "id": 151615796381,
+      "name": "test (functional:BO:orders:02)",
+      "run_attempt": 1,
+      "started_at": "2026-12-14T12:18:49Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-14T12:48:38Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49276071138/job/151615796389",
+      "id": 151615796389,
+      "name": "test (functional:BO:catalog:07-08)",
+      "run_attempt": 1,
+      "started_at": "2026-12-14T11:57:36Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-14T11:58:02Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49276071138/job/151615796393",
+      "id": 151615796393,
+      "name": "test (functional:BO:login)",
+      "run_attempt": 1,
+      "started_at": "2026-12-14T11:52:20Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-14T12:40:54Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49276071138/job/151615796397",
+      "id": 151615796397,
+      "name": "test (functional:BO:dashboard)",
+      "run_attempt": 1,
+      "started_at": "2026-12-14T12:34:56Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-14T11:58:19Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49276071138/job/151615796405",
+      "id": 151615796405,
+      "name": "test (functional:BO:customer:01)",
+      "run_attempt": 1,
+      "started_at": "2026-12-14T11:47:47Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-14T12:10:54Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49276071138/job/151615796411",
+      "id": 151615796411,
+      "name": "test (functional:BO:orders:01:0-1)",
+      "run_attempt": 1,
+      "started_at": "2026-12-14T11:57:59Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-14T12:34:54Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49276071138/job/151615796413",
+      "id": 151615796413,
+      "name": "test (functional:BO:orders:01-view-and-edit-order)",
+      "run_attempt": 1,
+      "started_at": "2026-12-14T12:15:08Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-14T12:04:10Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49276071138/job/151615796415",
+      "id": 151615796415,
+      "name": "test (functional:BO:community)",
+      "run_attempt": 1,
+      "started_at": "2026-12-14T11:58:23Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-14T12:21:40Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49276071138/job/151615796420",
+      "id": 151615796420,
+      "name": "test (functional:BO:customer-service)",
+      "run_attempt": 1,
+      "started_at": "2026-12-14T12:10:27Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-14T12:15:17Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49276071138/job/151615796421",
+      "id": 151615796421,
+      "name": "test (functional:BO:payment)",
+      "run_attempt": 1,
+      "started_at": "2026-12-14T12:04:08Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-14T12:51:59Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49276071138/job/151615796437",
+      "id": 151615796437,
+      "name": "test (functional:BO:customer:02-03)",
+      "run_attempt": 1,
+      "started_at": "2026-12-14T12:38:34Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-14T12:18:18Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49276071138/job/151615796445",
+      "id": 151615796445,
+      "name": "test (functional:FO:classic:01-03)",
+      "run_attempt": 1,
+      "started_at": "2026-12-14T11:53:32Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-14T12:38:43Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49276071138/job/151615796451",
+      "id": 151615796451,
+      "name": "test (functional:FO:classic:08-12)",
+      "run_attempt": 1,
+      "started_at": "2026-12-14T11:54:47Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-14T12:52:21Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49276071138/job/151615796458",
+      "id": 151615796458,
+      "name": "test (functional:BO:header)",
+      "run_attempt": 1,
+      "started_at": "2026-12-14T12:30:08Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-14T12:39:35Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49276071138/job/151615796465",
+      "id": 151615796465,
+      "name": "test (audit)",
+      "run_attempt": 1,
+      "started_at": "2026-12-14T12:21:36Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-14T12:50:52Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49276071138/job/151615796471",
+      "id": 151615796471,
+      "name": "test (functional:BO:orders:03-05)",
+      "run_attempt": 1,
+      "started_at": "2026-12-14T12:33:40Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-14T12:29:49Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49276071138/job/151615796484",
+      "id": 151615796484,
+      "name": "test (cldr)",
+      "run_attempt": 1,
+      "started_at": "2026-12-14T12:19:56Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-14T12:38:32Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49276071138/job/151615796485",
+      "id": 151615796485,
+      "name": "test (functional:BO:modules)",
+      "run_attempt": 1,
+      "started_at": "2026-12-14T12:29:52Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-14T12:31:59Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49276071138/job/151615796488",
+      "id": 151615796488,
+      "name": "test (functional:BO:catalog:01-02)",
+      "run_attempt": 1,
+      "started_at": "2026-12-14T12:10:57Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-14T12:44:21Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49276071138/job/151615796491",
+      "id": 151615796491,
+      "name": "test (functional:BO:shipping)",
+      "run_attempt": 1,
+      "started_at": "2026-12-14T12:27:58Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-14T12:21:34Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49276071138/job/151615796495",
+      "id": 151615796495,
+      "name": "test (functional:BO:design)",
+      "run_attempt": 1,
+      "started_at": "2026-12-14T12:02:07Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-14T12:33:38Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49276071138/job/151615796500",
+      "id": 151615796500,
+      "name": "test (functional:BO:international:02)",
+      "run_attempt": 1,
+      "started_at": "2026-12-14T12:22:02Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-14T12:21:34Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49276071138/job/151615796504",
+      "id": 151615796504,
+      "name": "test (functional:BO:catalog:03-04)",
+      "run_attempt": 1,
+      "started_at": "2026-12-14T12:03:06Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-14T12:23:02Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49276071138/job/151615796506",
+      "id": 151615796506,
+      "name": "test (functional:FO:hummingbird:08-12)",
+      "run_attempt": 1,
+      "started_at": "2026-12-14T11:54:15Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-14T12:38:59Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49276071138/job/151615796507",
+      "id": 151615796507,
+      "name": "test (functional:BO:orders:01-create-orders)",
+      "run_attempt": 1,
+      "started_at": "2026-12-14T12:23:18Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-14T12:29:49Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49276071138/job/151615796508",
+      "id": 151615796508,
+      "name": "test (modules:10-19)",
+      "run_attempt": 1,
+      "started_at": "2026-12-14T12:21:43Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-14T12:52:42Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49276071138/job/151615796510",
+      "id": 151615796510,
+      "name": "test (functional:FO:hummingbird:01-03)",
+      "run_attempt": 1,
+      "started_at": "2026-12-14T12:34:13Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-14T12:40:59Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49276071138/job/151615796511",
+      "id": 151615796511,
+      "name": "test (functional:WS)",
+      "run_attempt": 1,
+      "started_at": "2026-12-14T12:29:51Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-14T12:59:00Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49276071138/job/151615796512",
+      "id": 151615796512,
+      "name": "test (functional:BO:shop-parameters:05-07)",
+      "run_attempt": 1,
+      "started_at": "2026-12-14T12:36:32Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-14T12:04:04Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49276071138/job/151615796514",
+      "id": 151615796514,
+      "name": "test (functional:FO:hummingbird:04-07)",
+      "run_attempt": 1,
+      "started_at": "2026-12-14T11:56:27Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-14T12:13:26Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49276071138/job/151615796519",
+      "id": 151615796519,
+      "name": "test (modules:30-39)",
+      "run_attempt": 1,
+      "started_at": "2026-12-14T11:59:51Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-14T12:45:57Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49276071138/job/151615796522",
+      "id": 151615796522,
+      "name": "test (functional:BO:international:01)",
+      "run_attempt": 1,
+      "started_at": "2026-12-14T12:31:36Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-14T12:42:51Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49276071138/job/151615796526",
+      "id": 151615796526,
+      "name": "test (regression)",
+      "run_attempt": 1,
+      "started_at": "2026-12-14T12:35:10Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-14T12:36:46Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49276071138/job/151615796527",
+      "id": 151615796527,
+      "name": "test (functional:FO:classic:04-07)",
+      "run_attempt": 1,
+      "started_at": "2026-12-14T12:19:15Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-14T12:50:43Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49276071138/job/151615796532",
+      "id": 151615796532,
+      "name": "test (functional:BO:catalog:05-06)",
+      "run_attempt": 1,
+      "started_at": "2026-12-14T12:40:57Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-14T12:34:10Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49276071138/job/151615796535",
+      "id": 151615796535,
+      "name": "test (functional:BO:international:03-04)",
+      "run_attempt": 1,
+      "started_at": "2026-12-14T12:21:37Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-14T12:19:12Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49276071138/job/151615796537",
+      "id": 151615796537,
+      "name": "test (functional:BO:advanced-parameters:01-06)",
+      "run_attempt": 1,
+      "started_at": "2026-12-14T12:01:38Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-14T12:17:34Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49276071138/job/151615796549",
+      "id": 151615796549,
+      "name": "test (modules:01-09)",
+      "run_attempt": 1,
+      "started_at": "2026-12-14T12:04:13Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-14T12:19:47Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49276071138/job/151615796551",
+      "id": 151615796551,
+      "name": "test (functional:BO:advanced-parameters:11-12)",
+      "run_attempt": 1,
+      "started_at": "2026-12-14T12:13:35Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-14T12:52:50Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49276071138/job/151615796555",
+      "id": 151615796555,
+      "name": "test (modules:20-29)",
+      "run_attempt": 1,
+      "started_at": "2026-12-14T12:24:21Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-14T12:54:12Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49276071138/job/151615796563",
+      "id": 151615796563,
+      "name": "test (functional:BO:advanced-parameters:07-10)",
+      "run_attempt": 1,
+      "started_at": "2026-12-14T12:38:46Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-14T12:40:48Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49276071138/job/151615796717",
+      "id": 151615796717,
+      "name": "test (functional:BO:shop-parameters:01-02)",
+      "run_attempt": 1,
+      "started_at": "2026-12-14T12:25:15Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-14T12:43:31Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49276071138/job/151615796762",
+      "id": 151615796762,
+      "name": "test (functional:BO:shop-parameters:03-04)",
+      "run_attempt": 1,
+      "started_at": "2026-12-14T12:25:15Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-14T12:50:40Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49276071138/job/151615797023",
+      "id": 151615797023,
+      "name": "test (sanity)",
+      "run_attempt": 1,
+      "started_at": "2026-12-14T12:41:04Z",
+      "status": "completed"
+    },
+    {
+      "completed_at": "2026-12-14T12:59:47Z",
+      "conclusion": "failure",
+      "html_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49276071138/job/151660690396",
+      "id": 151660690396,
+      "name": "Check the tested commit",
+      "run_attempt": 1,
+      "started_at": "2026-12-14T12:59:44Z",
+      "status": "completed",
+      "steps": [
+        {
+          "conclusion": "success",
+          "name": "Set up job",
+          "number": 1
+        },
+        {
+          "conclusion": "failure",
+          "name": "Check that the tested code did not change during the run",
+          "number": 2
+        },
+        {
+          "conclusion": "success",
+          "name": "Complete job",
+          "number": 3
+        }
+      ]
+    }
+  ]
+}

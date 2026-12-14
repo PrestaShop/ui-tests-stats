@@ -1,27 +1,41 @@
 import { test } from 'vitest';
 import assert from 'node:assert/strict';
 
-import { parseArgs } from './run.js';
+import { SOURCES } from './collect.js';
+import { parseArgs, sourcesFor } from './run.js';
 
 test('the defaults are the ones the workflow relies on', () => {
   const options = parseArgs([]);
   assert.equal(options.maxRuns, 150);
+  assert.equal(options.maxMinutes, null, 'no time budget unless asked for');
   assert.equal(options.rateFloor, 300);
   assert.equal(options.collect, true);
   assert.equal(options.aggregate, true);
   assert.equal(options.csvPath, null);
   assert.deepEqual(options.repos, []);
+  assert.equal(options.root, null, 'every source is scanned');
+});
+
+test('--root keeps one source, or scans another repository for every known workflow', () => {
+  assert.deepEqual(sourcesFor(null), SOURCES);
+  assert.deepEqual(sourcesFor('PrestaShop/PrestaShop').map((s) => s.workflows), [['ui_tests.yml']]);
+  assert.equal(sourcesFor('PrestaShop/PrestaShop')[0]!.forksPushedSince, '2026-12-01');
+
+  const [other] = sourcesFor('someone/else');
+  assert.equal(other!.root, 'someone/else');
+  assert.ok(other!.workflows.includes('ui_tests.yml') && other!.workflows.includes('pr_test_one.yml'));
 });
 
 test('every option is read', () => {
   const options = parseArgs([
-    '--repo', 'a/r', '--repo', 'b/r', '--root', 'o/r', '--max-runs', '40',
+    '--repo', 'a/r', '--repo', 'b/r', '--root', 'o/r', '--max-runs', '40', '--max-minutes', '25',
     '--data-dir', './d', '--out', './s', '--csv', './e.csv', '--no-logs',
     '--rate-floor', '10', '--record', './rec',
   ]);
   assert.deepEqual(options.repos, ['a/r', 'b/r']);
   assert.equal(options.root, 'o/r');
   assert.equal(options.maxRuns, 40);
+  assert.equal(options.maxMinutes, 25);
   assert.equal(options.dataDir, './d');
   assert.equal(options.outDir, './s');
   assert.equal(options.csvPath, './e.csv');

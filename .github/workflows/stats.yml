@@ -1,7 +1,7 @@
 name: UI test statistics
 
-# Collects the results of every UI test campaign run through this repository and its forks,
-# and publishes flaky-test statistics to GitHub Pages.
+# Collects the results of every UI test campaign run from the core repository, from
+# ga.tests.ui.pr and from their forks, and publishes flaky-test statistics to GitHub Pages.
 #
 # Nothing is added to the test workflows themselves: everything is read back from the
 # GitHub API after the fact, which is what makes contributor forks visible at all (a fork's
@@ -9,7 +9,7 @@ name: UI test statistics
 # anywhere central).
 #
 # Code lives on the default branch, data and the dashboard live on the orphan `stats`
-# branch, so the forks of this repository carry none of it.
+# branch, so a clone of the code carries none of it.
 #
 # Reading the backlog: the first invocations have ~1800 runs queued and process `max_runs`
 # of them each, so run this manually a few times (or just wait for the daily schedule to
@@ -26,7 +26,7 @@ on:
         required: false
         default: '150'
       repo:
-        description: Limit to a single repository, e.g. jolelievre/ga.tests.ui.pr (optional)
+        description: Limit to a single repository, e.g. jolelievre/PrestaShop (optional)
         required: false
         default: ''
 
@@ -42,7 +42,7 @@ jobs:
   collect:
     name: Collect campaign results and rebuild the dashboard
     # Forks inherit this file; it must do nothing there.
-    if: github.repository == 'PrestaShop/ga.tests.ui.pr'
+    if: github.repository == 'PrestaShop/ui-tests-stats'
     runs-on: ubuntu-latest
     timeout-minutes: 60
 
@@ -100,6 +100,7 @@ jobs:
         run: npm test
 
       - name: Collect and aggregate
+        id: collect
         working-directory: code
         env:
           # Read-only access to public repositories is what this needs, and it is what lets
@@ -122,11 +123,15 @@ jobs:
           # docs/, not site/: deploying Pages from a branch only ever offers the repository
           # root or /docs as the folder, and the root would put the published data/ on top of
           # the collector's own data/ store.
-          ARGS=(--data-dir ../data/data --out ../data/docs --max-runs "$MAX_RUNS")
+          # The job is cancelled after 60 minutes: stop before, so what was stored is published.
+          ARGS=(--data-dir ../data/data --out ../data/docs --max-runs "$MAX_RUNS" --max-minutes 40)
           if [ -n "$ONLY_REPO" ]; then ARGS+=(--repo "$ONLY_REPO"); fi
           node tools/stats/dist/run.js "${ARGS[@]}"
 
       - name: Commit the new data
+        # Also after a failed or cancelled collection: the runs it stored are complete files,
+        # and without them the next invocation starts over.
+        if: ${{ always() && steps.collect.outcome != 'skipped' }}
         working-directory: data
         run: |
           # .nojekyll keeps GitHub Pages from filtering the generated files.
