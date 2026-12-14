@@ -17,6 +17,10 @@ written to *not* have:
 | `log-current-failure.txt` | The inputs and resolved-version blocks, a mocha failure, a 10 KB assertion diff that mocha truncates at 8 KB, **and the 144 real lines that follow the report** — artifact upload, git cleanup, `##[endgroup]` markers. The failure scan runs from the report to the end of the log, so that tail is in range and has to stay in the fixture |
 | `log-current-pass.txt` | A green campaign: a summary and no failure |
 | `log-legacy.txt` | An older log printing `branch_key (matrix key): develop` on a run whose pull request targeted 9.2.x. Trusting that field would file those runs under the wrong version |
+| `jobs-48837504757.json` | `ui_tests.yml` of the core, 2 attempts: 45 campaigns in the first (41 green, 1 failed, 3 cancelled), then a second one stopped in `Resolve what to test`, whose matrix never expanded. That first job is named like an unexpanded matrix (`... test`) and must not be read as one |
+| `jobs-49276071138.json` | `ui_tests.yml`, 45 green campaigns in a run that is red only because of `Check the tested commit`: the tested branch moved during the run |
+| `log-core-failure.txt` | A failed campaign of `ui_tests.yml` launched from the pull request's branch: no `PR_NUMBER` input, the pull request is in the `pr_number` line of the resolved block, under the header of the core |
+| `log-core-pass.txt` | A green campaign of `ui_tests.yml` launched with a pull request number, on MariaDB |
 
 They are trimmed to what the parsers read. The logs keep the inputs block and the mocha
 report with a marker where the docker output was cut; successful jobs keep no `steps`, since
@@ -30,4 +34,4 @@ inline in `parse-log.test.js`, where it is visible as a construction rather than
 capture.
 
 Scanned for credentials before committing. What is left is GitHub's own `***` masking and
-the API client secret that is already hard-coded in three workflow files in this repository.
+the API client secret that is already hard-coded in three workflow files of ga.tests.ui.pr.

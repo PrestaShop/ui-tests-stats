@@ -1,7 +1,8 @@
 import { test } from 'vitest';
 import assert from 'node:assert/strict';
 
-import { parseArgs } from './run.js';
+import { SOURCES } from './collect.js';
+import { parseArgs, sourcesFor } from './run.js';
 
 test('the defaults are the ones the workflow relies on', () => {
   const options = parseArgs([]);
@@ -12,6 +13,17 @@ test('the defaults are the ones the workflow relies on', () => {
   assert.equal(options.aggregate, true);
   assert.equal(options.csvPath, null);
   assert.deepEqual(options.repos, []);
+  assert.equal(options.root, null, 'every source is scanned');
+});
+
+test('--root keeps one source, or scans another repository for every known workflow', () => {
+  assert.deepEqual(sourcesFor(null), SOURCES);
+  assert.deepEqual(sourcesFor('PrestaShop/PrestaShop').map((s) => s.workflows), [['ui_tests.yml']]);
+  assert.equal(sourcesFor('PrestaShop/PrestaShop')[0]!.forksPushedSince, '2026-12-01');
+
+  const [other] = sourcesFor('someone/else');
+  assert.equal(other!.root, 'someone/else');
+  assert.ok(other!.workflows.includes('ui_tests.yml') && other!.workflows.includes('pr_test_one.yml'));
 });
 
 test('every option is read', () => {

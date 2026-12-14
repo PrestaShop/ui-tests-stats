@@ -167,11 +167,22 @@ export class GitHub {
     }
   }
 
-  /** Direct forks of a repository. Repos with Actions disabled are filtered out later, on 404. */
-  async listForks(repo: string): Promise<string[]> {
+  /**
+   * Direct forks of a repository. Repos with Actions disabled are filtered out later, on 404.
+   *
+   * `pushedSince` keeps only the forks pushed since that date, for a repository with too many
+   * forks to list the runs of each.
+   */
+  async listForks(repo: string, { pushedSince }: { pushedSince?: string | undefined } = {}): Promise<string[]> {
+    const since = pushedSince === undefined ? null : Date.parse(pushedSince);
     const out: string[] = [];
-    for await (const fork of this.paginate<{ full_name?: string }>(`/repos/${repo}/forks?per_page=100&sort=oldest`)) {
-      if (fork?.full_name) out.push(fork.full_name);
+    for await (const fork of this.paginate<{ full_name?: string; pushed_at?: string | null }>(
+      `/repos/${repo}/forks?per_page=100&sort=oldest`,
+    )) {
+      if (!fork?.full_name) continue;
+      // Not `<`: a fork without a readable date is left out too.
+      if (since !== null && !(Date.parse(fork.pushed_at ?? '') >= since)) continue;
+      out.push(fork.full_name);
     }
     return out;
   }

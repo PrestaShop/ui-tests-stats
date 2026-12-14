@@ -1,0 +1,152 @@
+2026-12-11T17:33:52.1533407Z Complete job name: test (functional:BO:orders:01:0-1)
+2026-12-11T17:33:52.2263603Z ##[group]Run echo "Inputs:"
+2026-12-11T17:33:52.2264211Z [36;1mecho "Inputs:"[0m
+2026-12-11T17:33:52.2264699Z [36;1mecho "$INPUTS"[0m
+2026-12-11T17:33:52.2265141Z [36;1mecho ""[0m
+2026-12-11T17:33:52.2265677Z [36;1mecho "Resolved from the pull request / the tested code:"[0m
+2026-12-11T17:33:52.2266349Z [36;1mecho "  pr_number:               $PR_NUMBER"[0m
+2026-12-11T17:33:52.2267095Z [36;1mecho "  base_branch (PR target): $BASE_BRANCH"[0m
+2026-12-11T17:33:52.2267711Z [36;1mecho "  branch_key (version):    $BRANCH_KEY"[0m
+2026-12-11T17:33:52.2268299Z [36;1mecho "  ps_version:              $PS_VERSION"[0m
+2026-12-11T17:33:52.2268877Z [36;1mecho "  repository:              $REPOSITORY"[0m
+2026-12-11T17:33:52.2269434Z [36;1mecho "  ref:                     $REF"[0m
+2026-12-11T17:33:52.2269997Z [36;1mecho "  campaigns:               $CAMPAIGNS"[0m
+2026-12-11T17:33:52.2304949Z shell: /usr/bin/bash -e {0}
+2026-12-11T17:33:52.2305721Z env:
+2026-12-11T17:33:52.2306555Z   INPUTS: {
+  "CAMPAIGN": "All",
+  "DB_SERVER": "mysql",
+  "PHP_VERSION": "8.5",
+  "DEV_MODE": "false",
+  "FAST_FAIL": "true"
+}
+2026-12-11T17:33:52.2307530Z   PR_NUMBER: 43895
+2026-12-11T17:33:52.2307966Z   BASE_BRANCH: 9.2.x
+2026-12-11T17:33:52.2308384Z   BRANCH_KEY: 9.2.x
+2026-12-11T17:33:52.2308792Z   PS_VERSION: 9.2.2
+2026-12-11T17:33:52.2309226Z   REPOSITORY: jolelievre/PrestaShop
+2026-12-11T17:33:52.2309734Z   REF: refs/heads/feat/ui-tests-workflow
+2026-12-11T17:33:52.2315374Z   CAMPAIGNS: audit, cldr, functional:API, functional:BO:login, functional:BO:dashboard, functional:BO:orders:01:0-1, functional:BO:orders:01-create-orders, functional:BO:orders:01-view-and-edit-order, functional:BO:orders:02, functional:BO:orders:03-05, functional:BO:catalog:01-02, functional:BO:catalog:03-04, functional:BO:catalog:05-06, functional:BO:catalog:07-08, functional:BO:customer:01, functional:BO:customer:02-03, functional:BO:customer-service, functional:BO:modules, functional:BO:design, functional:BO:shipping, functional:BO:payment, functional:BO:international:01, functional:BO:international:02, functional:BO:international:03-04, functional:BO:shop-parameters:01-02, functional:BO:shop-parameters:03-04, functional:BO:shop-parameters:05-07, functional:BO:advanced-parameters:01-06, functional:BO:advanced-parameters:07-10, functional:BO:advanced-parameters:11-12, functional:BO:header, functional:BO:community, functional:FO:classic:01-03, functional:FO:classic:04-07, functional:FO:classic:08-12, functional:FO:hummingbird:01-03, functional:FO:hummingbird:04-07, functional:FO:hummingbird:08-12, functional:WS, modules:01-09, modules:10-19, modules:20-29, modules:30-39, regression, sanity
+2026-12-11T17:33:52.2321822Z ##[endgroup]
+2026-12-11T17:33:52.2442915Z Inputs:
+2026-12-11T17:33:52.2443561Z {
+2026-12-11T17:33:52.2444070Z   "CAMPAIGN": "All",
+2026-12-11T17:33:52.2444500Z   "DB_SERVER": "mysql",
+2026-12-11T17:33:52.2444947Z   "PHP_VERSION": "8.5",
+2026-12-11T17:33:52.2445405Z   "DEV_MODE": "false",
+2026-12-11T17:33:52.2445847Z   "FAST_FAIL": "true"
+2026-12-11T17:33:52.2446252Z }
+2026-12-11T17:33:52.2446438Z 
+2026-12-11T17:33:52.2446866Z Resolved from the pull request / the tested code:
+2026-12-11T17:33:52.2447839Z   pr_number:               43895
+2026-12-11T17:33:52.2448355Z   base_branch (PR target): 9.2.x
+2026-12-11T17:33:52.2448816Z   branch_key (version):    9.2.x
+2026-12-11T17:33:52.2449267Z   ps_version:              9.2.2
+2026-12-11T17:33:52.2449763Z   repository:              jolelievre/PrestaShop
+2026-12-11T17:33:52.2450354Z   ref:                     refs/heads/feat/ui-tests-workflow
+2026-12-11T17:33:52.2456310Z   campaigns:               audit, cldr, functional:API, functional:BO:login, functional:BO:dashboard, functional:BO:orders:01:0-1, functional:BO:orders:01-create-orders, functional:BO:orders:01-view-and-edit-order, functional:BO:orders:02, functional:BO:orders:03-05, functional:BO:catalog:01-02, functional:BO:catalog:03-04, functional:BO:catalog:05-06, functional:BO:catalog:07-08, functional:BO:customer:01, functional:BO:customer:02-03, functional:BO:customer-service, functional:BO:modules, functional:BO:design, functional:BO:shipping, functional:BO:payment, functional:BO:international:01, functional:BO:international:02, functional:BO:international:03-04, functional:BO:shop-parameters:01-02, functional:BO:shop-parameters:03-04, functional:BO:shop-parameters:05-07, functional:BO:advanced-parameters:01-06, functional:BO:advanced-parameters:07-10, functional:BO:advanced-parameters:11-12, functional:BO:header, functional:BO:community, functional:FO:classic:01-03, functional:FO:classic:04-07, functional:FO:classic:08-12, functional:FO:hummingbird:01-03, functional:FO:hummingbird:04-07, functional:FO:hummingbird:08-12, functional:WS, modules:01-09, modules:10-19, modules:20-29, modules:30-39, regression, sanity
+2026-01-01T00:00:00.0000000Z [fixture] setup and docker output between the inputs block and the mocha report removed
+2026-12-11T17:41:28.8741680Z       1) should check the second order page
+2026-12-11T17:41:29.2774387Z 
+2026-12-11T17:41:29.3042004Z 
+2026-12-11T17:41:29.3042611Z   128 passing (2m)
+2026-12-11T17:41:29.3042956Z   1 failing
+2026-12-11T17:41:29.3043172Z 
+2026-12-11T17:41:29.3044853Z   1) BO - Orders : Bulk open on new tab
+2026-12-11T17:41:29.3045258Z        Open on new tab by bulk actions
+2026-12-11T17:41:29.3045639Z          should check the second order page:
+2026-12-11T17:41:29.3046227Z      page.waitForSelector: Timeout 10000ms exceeded.
+2026-12-11T17:41:29.3047638Z Call log:
+2026-12-11T17:41:29.3048039Z   - waiting for locator('#customerInfo') to be visible
+2026-12-11T17:41:29.3048358Z 
+2026-12-11T17:41:29.3049380Z       at BOProductBlockCustomersPage.<anonymous> (node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js:88:24)
+2026-12-11T17:41:29.3050629Z       at /home/runner/work/PrestaShop/PrestaShop/tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js:8:71
+2026-12-11T17:41:29.3052022Z       at __awaiter (node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js:4:12)
+2026-12-11T17:41:29.3053107Z       at BOProductBlockCustomersPage.waitForSelector (node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js:87:16)
+2026-12-11T17:41:29.3054375Z       at BOProductBlockCustomersPage.<anonymous> (node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js:100:24)
+2026-12-11T17:41:29.3055614Z       at /home/runner/work/PrestaShop/PrestaShop/tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js:8:71
+2026-12-11T17:41:29.3056635Z       at __awaiter (node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js:4:12)
+2026-12-11T17:41:29.3057874Z       at BOProductBlockCustomersPage.waitForVisibleSelector (node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js:99:16)
+2026-12-11T17:41:29.3059072Z       at BOProductBlockCustomersPage.<anonymous> (node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js:153:28)
+2026-12-11T17:41:29.3060092Z       at /home/runner/work/PrestaShop/PrestaShop/tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js:8:71
+2026-12-11T17:41:29.3060981Z       at __awaiter (node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js:4:12)
+2026-12-11T17:41:29.3061974Z       at BOProductBlockCustomersPage.getTextContent (node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js:151:16)
+2026-12-11T17:41:29.3063364Z       at BOProductBlockCustomersPage.<anonymous> (node_modules/@prestashop-core/ui-testing/dist/versions/develop/pages/BO/orders/view/blockCustomers.js:75:25)
+2026-12-11T17:41:29.3064903Z       at /home/runner/work/PrestaShop/PrestaShop/tests/UI/node_modules/@prestashop-core/ui-testing/dist/versions/develop/pages/BO/orders/view/blockCustomers.js:8:71
+2026-12-11T17:41:29.3066249Z       at __awaiter (node_modules/@prestashop-core/ui-testing/dist/versions/develop/pages/BO/orders/view/blockCustomers.js:4:12)
+2026-12-11T17:41:29.3067816Z       at BOProductBlockCustomersPage.getCustomerInfoBlock (node_modules/@prestashop-core/ui-testing/dist/versions/develop/pages/BO/orders/view/blockCustomers.js:74:16)
+2026-12-11T17:41:29.3069101Z       at Context.<anonymous> (campaigns/functional/BO/02_orders/01_orders/06_bulkOpenInNewTab.ts:142:65)
+2026-12-11T17:41:29.3069602Z 
+2026-12-11T17:41:29.3069610Z 
+2026-12-11T17:41:29.3069617Z 
+2026-12-11T17:41:29.3231242Z [mochawesome] Report JSON saved to /home/runner/work/PrestaShop/PrestaShop/tests/UI/mochawesome-report/mochawesome.json
+2026-12-11T17:41:29.3231699Z 
+2026-12-11T17:41:29.3237883Z [mochawesome] Report HTML saved to /home/runner/work/PrestaShop/PrestaShop/tests/UI/mochawesome-report/mochawesome.html
+2026-12-11T17:41:29.3238393Z 
+2026-12-11T17:41:29.3970224Z ##[error]Process completed with exit code 1.
+2026-12-11T17:41:29.3976215Z ##[end-action id=__self_2.__self_2.__run_4;outcome=failure;conclusion=failure;duration_ms=140419]
+2026-12-11T17:41:29.3981963Z ##[end-action id=__self_2.__self_2;outcome=failure;conclusion=failure;duration_ms=208290]
+2026-12-11T17:41:29.3985326Z ##[start-action display=Export docker logs;id=__self_2.__run_2]
+2026-12-11T17:41:29.4000336Z ##[group]Run mkdir -p "$LOGS_DIR"
+2026-12-11T17:41:29.4000609Z [36;1mmkdir -p "$LOGS_DIR"[0m
+2026-12-11T17:41:29.4000950Z [36;1mdocker logs "$DOCKER_PREFIX-$DB_SERVER-1" > "$LOGS_DIR/$DB_SERVER.log" 2>&1 || true[0m
+2026-12-11T17:41:29.4001432Z [36;1mdocker logs "$DOCKER_PREFIX-prestashop-git-1" > "$LOGS_DIR/prestashop.log" 2>&1 || true[0m
+2026-12-11T17:41:29.4001846Z [36;1mif [ "$TEST_CAMPAIGN" = "functional:API" ]; then[0m
+2026-12-11T17:41:29.4002231Z [36;1m  docker logs keycloak_connector_demo-keycloak-1 > "$LOGS_DIR/keycloak.log" 2>&1 || true[0m
+2026-12-11T17:41:29.4002609Z [36;1mfi[0m
+2026-12-11T17:41:29.4031578Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-11T17:41:29.4031862Z env:
+2026-12-11T17:41:29.4032043Z   DOCKER_PREFIX: prestashop
+2026-12-11T17:41:29.4032248Z   DB_SERVER: mysql
+2026-12-11T17:41:29.4032597Z   TEST_CAMPAIGN: functional:BO:orders:01:0-1
+2026-12-11T17:41:29.4032840Z   LOGS_DIR: ./var/docker-logs
+2026-12-11T17:41:29.4033052Z ##[endgroup]
+2026-12-11T17:41:29.4664498Z ##[end-action id=__self_2.__run_2;outcome=success;conclusion=success;duration_ms=67]
+2026-12-11T17:41:29.4666564Z ##[start-action display=Upload screenshots and logs;id=__self_2.__actions_upload-artifact]
+2026-12-11T17:41:29.4696837Z ##[group]Run actions/upload-artifact@v6
+2026-12-11T17:41:29.4697087Z with:
+2026-12-11T17:41:29.4697299Z   name: campaign-functional-BO-orders-01-0-1
+2026-12-11T17:41:29.4697597Z   path: ./tests/UI/screenshots/
+./var/logs
+./var/docker-logs
+
+2026-12-11T17:41:29.4697873Z   overwrite: true
+2026-12-11T17:41:29.4698056Z   if-no-files-found: warn
+2026-12-11T17:41:29.4698249Z   compression-level: 6
+2026-12-11T17:41:29.4698442Z   include-hidden-files: false
+2026-12-11T17:41:29.4698647Z env:
+2026-12-11T17:41:29.4698812Z   DOCKER_PREFIX: prestashop
+2026-12-11T17:41:29.4699007Z ##[endgroup]
+2026-12-11T17:41:29.6088408Z Multiple search paths detected. Calculating the least common ancestor of all paths
+2026-12-11T17:41:29.6092763Z The least common ancestor is /home/runner/work/PrestaShop/PrestaShop. This will be the root directory of the artifact
+2026-12-11T17:41:29.6093724Z With the provided path, there will be 5 files uploaded
+2026-12-11T17:41:29.9208983Z Artifact name is valid!
+2026-12-11T17:41:29.9209279Z Root directory input is valid!
+2026-12-11T17:41:30.2712880Z Beginning upload of artifact content to blob storage
+2026-12-11T17:41:30.7677530Z Uploaded bytes 593268
+2026-12-11T17:41:30.8227009Z Finished uploading artifact content to blob storage!
+2026-12-11T17:41:30.8227942Z SHA256 digest of uploaded artifact zip is caa4bd01888d6fa44ca8331c0f1a2859bb4f2ad5bb7f479d5d77c588bd0d0fc1
+2026-12-11T17:41:30.8228581Z Finalizing artifact upload
+2026-12-11T17:41:31.7004064Z Artifact campaign-functional-BO-orders-01-0-1.zip successfully finalized. Artifact ID 16552506037
+2026-12-11T17:41:31.7005134Z Artifact campaign-functional-BO-orders-01-0-1 has been successfully uploaded! Final size is 593268 bytes. Artifact ID is 16552506037
+2026-12-11T17:41:31.7008402Z Artifact download URL: https://github.com/jolelievre/PrestaShop/actions/runs/48837504757/artifacts/16552506037
+2026-12-11T17:41:31.7109822Z ##[end-action id=__self_2.__actions_upload-artifact;outcome=success;conclusion=success;duration_ms=2244]
+2026-12-11T17:41:31.7225296Z Post job cleanup.
+2026-12-11T17:41:31.7228861Z ##[start-action display=Setup Node;id=__8aa3144a-27a5-41f2-a050-1d98c258598a.__actions_setup-node]
+2026-12-11T17:41:31.7230828Z ##[end-action id=__8aa3144a-27a5-41f2-a050-1d98c258598a.__actions_setup-node;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-11T17:41:31.7281098Z Post job cleanup.
+2026-12-11T17:41:31.7998311Z [command]/usr/bin/git version
+2026-12-11T17:41:31.8057706Z git version 2.56.1
+2026-12-11T17:41:31.8075814Z Temporarily overriding HOME='/home/runner/work/_temp/1c71d625-4004-40dd-b5ef-e8d7b4b7bc5a' before making global git config changes
+2026-12-11T17:41:31.8077085Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-11T17:41:31.8078037Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/PrestaShop/PrestaShop
+2026-12-11T17:41:31.8114083Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-11T17:41:31.8147331Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-11T17:41:31.8458927Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-11T17:41:31.8501217Z http.https://github.com/.extraheader
+2026-12-11T17:41:31.8502461Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-11T17:41:31.8539573Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-11T17:41:31.8843949Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-11T17:41:31.8880821Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-11T17:41:31.9303810Z Cleaning up orphan processes
+2026-12-11T17:41:31.9769123Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/setup-node@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

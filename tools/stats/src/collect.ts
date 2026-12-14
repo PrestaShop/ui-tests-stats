@@ -10,19 +10,39 @@
  */
 
 import { branchKeyFromRef, UNKNOWN_BRANCH_KEY } from './branch-key.js';
-import { toExecutions, type JobRow } from './executions.js';
+import { classifyJob, toExecutions, type JobRow } from './executions.js';
 import { GitHub, RateLimitReached, type WorkflowRun } from './github.js';
 import { parseLog } from './parse-log.js';
 import { Store } from './store.js';
 import type { BranchKeySource, Execution, RunFile } from './types.js';
 
-/** Workflows whose runs are UI test campaigns. Anything else in a fork is ignored. */
-export const TEST_WORKFLOWS = [
-  'pr_test_one.yml',
-  'pr_test.yml',
-  'pr_test_single_campaign.yml',
-  'pr_security_test_one.yml',
+/** A repository whose forks run the campaigns, and the workflows that are campaigns there. */
+export interface Source {
+  root: string;
+  workflows: string[];
+  /** Scan only the forks pushed since this date. */
+  forksPushedSince?: string;
+}
+
+/** Both tools run side by side until ga.tests.ui.pr is archived, so both are read. */
+export const SOURCES: Source[] = [
+  {
+    root: 'PrestaShop/ga.tests.ui.pr',
+    workflows: ['pr_test_one.yml', 'pr_test.yml', 'pr_test_single_campaign.yml', 'pr_security_test_one.yml'],
+  },
+  {
+    root: 'PrestaShop/PrestaShop',
+    workflows: ['ui_tests.yml'],
+    // The core has thousands of forks, and none can hold a workflow older than its last push.
+    forksPushedSince: '2026-12-01',
+  },
 ];
+
+/** Workflows whose runs are UI test campaigns. Anything else in a fork is ignored. */
+export const TEST_WORKFLOWS = SOURCES.flatMap((source) => source.workflows);
+
+/** Workflows printing the inputs and resolved-version blocks in their campaign jobs only. */
+const BLOCKS_IN_CAMPAIGN_JOBS = new Set(['ui_tests.yml']);
 
 /** Security runs are counted, but nothing identifying the PR is stored and logs are not read. */
 const SECURITY_WORKFLOW = 'pr_security_test_one.yml';
@@ -83,7 +103,7 @@ export interface CollectStats {
 export interface CollectOptions {
   github: GitHub;
   store: Store;
-  rootRepo?: string;
+  sources?: Source[];
   /** Explicit list, skips fork discovery. */
   repos?: string[] | undefined;
   /** Cap on runs processed, not on runs listed. */
@@ -100,7 +120,7 @@ export interface CollectOptions {
 export async function collect({
   github,
   store,
-  rootRepo = 'PrestaShop/ga.tests.ui.pr',
+  sources = SOURCES,
   repos,
   maxRuns = 150,
   timeBudgetMs,
@@ -130,7 +150,16 @@ export async function collect({
   const unclassified = new Set<string>();
 
   const startedAt = Date.now();
-  const targets = repos ?? [rootRepo, ...(await github.listForks(rootRepo))];
+  const targets: Array<{ repo: string; workflows: string[] }> = [];
+  if (repos) {
+    const workflows = sources.flatMap((source) => source.workflows);
+    for (const repo of repos) targets.push({ repo, workflows });
+  } else {
+    for (const { root, workflows, forksPushedSince } of sources) {
+      const forks = await github.listForks(root, { pushedSince: forksPushedSince });
+      for (const repo of [root, ...forks]) targets.push({ repo, workflows });
+    }
+  }
   log(`${targets.length} repositories to scan`);
 
   const queue: Array<{ repo: string; run: WorkflowRun }> = [];
@@ -140,7 +169,7 @@ export async function collect({
     // minutes, each fork is a separate paginated call, and when it stalls the useful question
     // is which fork it stalled on. 128 lines costs nothing to read and answers that directly.
     let scanned = 0;
-    for (const repo of targets) {
+    for (const { repo, workflows } of targets) {
       scanned += 1;
       const at = `[${scanned}/${targets.length}]`;
 
@@ -165,7 +194,7 @@ export async function collect({
       let listed = 0;
       let queued = 0;
       for (const run of runs) {
-        if (!isTestWorkflow(run)) continue;
+        if (!isTestWorkflow(run, workflows)) continue;
         stats.runsListed += 1;
         listed += 1;
         // A run still queued or in progress will be listed again next time, so it can never
@@ -269,9 +298,12 @@ function message(err: unknown): string {
   return err instanceof Error ? err.message : String(err);
 }
 
-export function isTestWorkflow(run: { path?: string } | null | undefined): boolean {
+export function isTestWorkflow(
+  run: { path?: string } | null | undefined,
+  workflows: string[] = TEST_WORKFLOWS,
+): boolean {
   const file = (run?.path ?? '').split('/').pop();
-  return file !== undefined && TEST_WORKFLOWS.includes(file);
+  return file !== undefined && workflows.includes(file);
 }
 
 /** Everything worth keeping about one run. */
@@ -294,13 +326,14 @@ async function processRun({
 }): Promise<RunFile> {
   const jobs = await github.listRunJobs(repo, run.id);
   const { executions, branchFromJobName, buildShopFailed, rawRows, unclassified } = toExecutions(jobs);
-  const isSecurity = (run.path ?? '').endsWith(SECURITY_WORKFLOW);
+  const workflow = (run.path ?? '').split('/').pop() ?? '';
+  const isSecurity = workflow === SECURITY_WORKFLOW;
 
   const version = await resolveVersion({
     github,
     store,
     repo,
-    jobs,
+    jobs: BLOCKS_IN_CAMPAIGN_JOBS.has(workflow) ? campaignJobsThatRan(jobs) : jobs,
     branchFromJobName,
     withLogs: withLogs && !isSecurity,
     log,
@@ -320,7 +353,7 @@ async function processRun({
     run_id: run.id,
     run_number: run.run_number,
     run_attempt: Number(run.run_attempt) || 1,
-    workflow: (run.path ?? '').split('/').pop() ?? '',
+    workflow,
     status: run.status ?? 'completed',
     conclusion: run.conclusion ?? null,
     created_at: run.created_at,
@@ -410,6 +443,8 @@ async function resolveVersion({
         out.prNumber = parsed.inputs.PR_NUMBER ?? parsed.inputs.pr_number ?? null;
         out.db = (parsed.inputs.DB_SERVER ?? parsed.inputs.database ?? null) as string | null;
       }
+      // ui_tests.yml finds the pull request from the launched branch: no input holds it then.
+      if (!out.prNumber && parsed.resolved?.prNumber) out.prNumber = parsed.resolved.prNumber;
       if (parsed.resolved?.baseBranch) {
         out.baseBranch = parsed.resolved.baseBranch;
         out.psVersion = parsed.resolved.psVersion ?? null;
@@ -478,6 +513,13 @@ async function attachFailingTests({
       log(`could not read the log of job ${exec.job_id}: ${message(err)}`);
     }
   }
+}
+
+/** A cancelled campaign may have no log, and one that never started has none. */
+function campaignJobsThatRan(jobs: JobRow[]): JobRow[] {
+  return jobs.filter(
+    (job) => (job?.conclusion === 'success' || job?.conclusion === 'failure') && classifyJob(job?.name).kind === 'campaign',
+  );
 }
 
 /**

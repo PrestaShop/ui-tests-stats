@@ -2,7 +2,7 @@
   "name": "ga-tests-ui-pr-stats",
   "private": true,
   "type": "module",
-  "description": "Collects UI test campaign results from every fork of ga.tests.ui.pr and builds flaky-test statistics.",
+  "description": "Collects UI test campaign results from every fork of the core repository and of ga.tests.ui.pr, and builds flaky-test statistics.",
   "engines": {
     "node": ">=22"
   },

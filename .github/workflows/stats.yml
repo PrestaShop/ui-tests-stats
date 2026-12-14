@@ -1,7 +1,7 @@
 name: UI test statistics
 
-# Collects the results of every UI test campaign run through ga.tests.ui.pr and its forks,
-# and publishes flaky-test statistics to GitHub Pages.
+# Collects the results of every UI test campaign run from the core repository, from
+# ga.tests.ui.pr and from their forks, and publishes flaky-test statistics to GitHub Pages.
 #
 # Nothing is added to the test workflows themselves: everything is read back from the
 # GitHub API after the fact, which is what makes contributor forks visible at all (a fork's
@@ -26,7 +26,7 @@ on:
         required: false
         default: '150'
       repo:
-        description: Limit to a single repository, e.g. jolelievre/ga.tests.ui.pr (optional)
+        description: Limit to a single repository, e.g. jolelievre/PrestaShop (optional)
         required: false
         default: ''
 
