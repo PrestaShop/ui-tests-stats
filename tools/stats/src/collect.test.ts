@@ -434,3 +434,22 @@ test('a long queue reports progress instead of going quiet', async () => {
   });
 });
 
+
+test('the time budget stops the queue and keeps what was stored', async () => {
+  await withStore(async (dir, store) => {
+    const github = new FakeGitHub({
+      runs: { [REPO]: [runRow(1), runRow(2), runRow(3)] },
+      jobs: { 1: jobRows(1), 2: jobRows(2), 3: jobRows(3) },
+    });
+    // Each run outlasts the whole budget, so the queue cannot be drained in one invocation.
+    github.onListJobs = () => new Promise((resolve) => setTimeout(resolve, 30));
+
+    const stats = await collectFrom(github, store, { timeBudgetMs: 10 });
+
+    assert.equal(stats.outOfTime, true);
+    assert.equal(stats.runsQueued, 3);
+    assert.ok(stats.runsProcessed < 3, 'the runs left are for the next invocation');
+    const index = (await new Store(dir).load()).index;
+    assert.equal(Object.keys(index.runs).length, stats.runsProcessed, 'what was processed is in the index');
+  });
+});

@@ -70,6 +70,8 @@ export interface CollectStats {
   runsFailed: number;
   executions: number;
   rateLimited: boolean;
+  /** Stopped on `timeBudgetMs`: the runs left are processed by the next invocation. */
+  outOfTime: boolean;
   /** Wall clock of the whole invocation, and the log bytes that account for most of it. */
   elapsedMs: number;
   bytesRead: number;
@@ -86,6 +88,8 @@ export interface CollectOptions {
   repos?: string[] | undefined;
   /** Cap on runs processed, not on runs listed. */
   maxRuns?: number;
+  /** No run is started past this, so the invocation ends in time to publish what it stored. */
+  timeBudgetMs?: number | undefined;
   /** Read a log head to resolve the PrestaShop version. */
   withLogs?: boolean;
   /** Also read failing jobs' logs for the scenario that failed. */
@@ -99,6 +103,7 @@ export async function collect({
   rootRepo = 'PrestaShop/ga.tests.ui.pr',
   repos,
   maxRuns = 150,
+  timeBudgetMs,
   withLogs = true,
   withTests = true,
   log = () => {},
@@ -115,6 +120,7 @@ export async function collect({
     runsFailed: 0,
     executions: 0,
     rateLimited: false,
+    outOfTime: false,
     elapsedMs: 0,
     bytesRead: 0,
     failures: [],
@@ -187,6 +193,11 @@ export async function collect({
     let done = 0;
 
     for (const { repo, run } of batch) {
+      if (timeBudgetMs !== undefined && Date.now() - startedAt >= timeBudgetMs) {
+        stats.outOfTime = true;
+        log(`stopping early: the time budget is spent, ${batch.length - done} runs left for the next invocation`);
+        break;
+      }
       try {
         const runFile = await processRun({ github, store, repo, run, withLogs, withTests, log });
         await store.saveRun(repo, runFile);

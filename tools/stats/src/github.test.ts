@@ -72,6 +72,7 @@ test('pagination follows the Link header and stops at the last page', async () =
   assert.deepEqual(jobs.map((j) => j.id), [1, 2, 3]);
   assert.equal(calls.length, 2);
   assert.match(calls[0]!.url, /filter=all/, 'every attempt must be requested, not just the latest');
+  assert.match(calls[0]!.url, /per_page=30\b/, 'larger pages answer 502 on a run retried several times');
   assert.equal(calls[1]!.url, 'https://api.github.com/page2');
 });
 

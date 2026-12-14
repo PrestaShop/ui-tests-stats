@@ -327,6 +327,10 @@ to process, and job names that matched no known shape, which is how a workflow r
 up as a number rather than as a plausible spike in aborted runs. The job only goes red when
 nothing at all could be collected, so a partial collection still commits the progress it made.
 
+The job is cancelled after 60 minutes, so the collection starts no run after 40
+(`--max-minutes`) and leaves the rest of the queue to the next invocation. The commit step
+also runs after a failed or cancelled collection: the runs it stored are complete files.
+
 Both workflows run `npm ci && npm run build` first and then execute `dist/run.js`, so the
 collector runs compiled rather than transpiling on import — it makes thousands of API calls,
 and a type error should surface in the pull request rather than at 05:17 the next morning.

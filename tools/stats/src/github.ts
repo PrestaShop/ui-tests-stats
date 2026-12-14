@@ -207,8 +207,9 @@ export class GitHub {
    */
   async listRunJobs(repo: string, runId: number): Promise<JobRow[]> {
     const jobs: JobRow[] = [];
+    // Pages of 100 rows answer 502 on a run retried several times (276 rows for 6 attempts).
     for await (const job of this.paginate<JobRow>(
-      `/repos/${repo}/actions/runs/${runId}/jobs?filter=all&per_page=100`,
+      `/repos/${repo}/actions/runs/${runId}/jobs?filter=all&per_page=30`,
       'jobs',
     )) {
       jobs.push(job);

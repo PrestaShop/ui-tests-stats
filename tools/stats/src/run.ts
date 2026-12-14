@@ -26,6 +26,7 @@ Usage: node tools/stats/dist/run.js [options]
   --repo <owner/name>   Only this repository. Repeatable. Default: the root repo and all its forks.
   --root <owner/name>   Repository whose forks are scanned. Default: PrestaShop/ga.tests.ui.pr
   --max-runs <n>        Cap on runs processed in this invocation. Default: 150
+  --max-minutes <n>     Start no run after this many minutes. Default: no limit
   --data-dir <path>     Where run files live. Default: ./data
   --out <path>          Where the site is generated. Default: ./site
   --csv <path>          Also write the flat one-row-per-execution CSV export there
@@ -42,6 +43,7 @@ export interface Options {
   repos: string[];
   root: string;
   maxRuns: number;
+  maxMinutes: number | null;
   dataDir: string;
   outDir: string;
   csvPath: string | null;
@@ -78,6 +80,7 @@ export function parseArgs(argv: string[]): Options {
     repos: [],
     root: 'PrestaShop/ga.tests.ui.pr',
     maxRuns: 150,
+    maxMinutes: null,
     dataDir: './data',
     outDir: './site',
     csvPath: null,
@@ -102,6 +105,7 @@ export function parseArgs(argv: string[]): Options {
       case '--repo': options.repos.push(next()); break;
       case '--root': options.root = next(); break;
       case '--max-runs': options.maxRuns = wholeNumber(next(), arg, 1); break;
+      case '--max-minutes': options.maxMinutes = wholeNumber(next(), arg, 1); break;
       case '--data-dir': options.dataDir = next(); break;
       case '--out': options.outDir = next(); break;
       case '--csv': options.csvPath = next(); break;
@@ -156,6 +160,7 @@ async function main(): Promise<void> {
       rootRepo: options.root,
       repos: options.repos.length > 0 ? options.repos : undefined,
       maxRuns: options.maxRuns,
+      timeBudgetMs: options.maxMinutes === null ? undefined : options.maxMinutes * 60_000,
       withLogs: options.withLogs,
       log,
     });
@@ -177,6 +182,7 @@ async function main(): Promise<void> {
       );
     }
     if (stats.rateLimited) log('stopped on the rate-limit floor; re-run to continue');
+    if (stats.outOfTime) log('stopped on the time budget; re-run to continue');
     if (stats.runsQueued > stats.runsProcessed) {
       log(`${stats.runsQueued - stats.runsProcessed} runs still queued for the next invocation`);
     }
@@ -220,7 +226,7 @@ async function main(): Promise<void> {
     // because failing the job there would throw away the runs that did succeed.
     if (stats.error) {
       fail(`the collection stopped on an error, progress was saved: ${stats.error}`);
-    } else if (stats.runsQueued > 0 && stats.runsProcessed === 0 && !stats.rateLimited) {
+    } else if (stats.runsQueued > 0 && stats.runsProcessed === 0 && !stats.rateLimited && !stats.outOfTime) {
       fail(`${stats.runsQueued} runs were queued and none could be processed`);
     }
   }

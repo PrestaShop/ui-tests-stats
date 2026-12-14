@@ -6,6 +6,7 @@ import { parseArgs } from './run.js';
 test('the defaults are the ones the workflow relies on', () => {
   const options = parseArgs([]);
   assert.equal(options.maxRuns, 150);
+  assert.equal(options.maxMinutes, null, 'no time budget unless asked for');
   assert.equal(options.rateFloor, 300);
   assert.equal(options.collect, true);
   assert.equal(options.aggregate, true);
@@ -15,13 +16,14 @@ test('the defaults are the ones the workflow relies on', () => {
 
 test('every option is read', () => {
   const options = parseArgs([
-    '--repo', 'a/r', '--repo', 'b/r', '--root', 'o/r', '--max-runs', '40',
+    '--repo', 'a/r', '--repo', 'b/r', '--root', 'o/r', '--max-runs', '40', '--max-minutes', '25',
     '--data-dir', './d', '--out', './s', '--csv', './e.csv', '--no-logs',
     '--rate-floor', '10', '--record', './rec',
   ]);
   assert.deepEqual(options.repos, ['a/r', 'b/r']);
   assert.equal(options.root, 'o/r');
   assert.equal(options.maxRuns, 40);
+  assert.equal(options.maxMinutes, 25);
   assert.equal(options.dataDir, './d');
   assert.equal(options.outDir, './s');
   assert.equal(options.csvPath, './e.csv');

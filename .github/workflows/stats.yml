@@ -100,6 +100,7 @@ jobs:
         run: npm test
 
       - name: Collect and aggregate
+        id: collect
         working-directory: code
         env:
           # Read-only access to public repositories is what this needs, and it is what lets
@@ -122,11 +123,15 @@ jobs:
           # docs/, not site/: deploying Pages from a branch only ever offers the repository
           # root or /docs as the folder, and the root would put the published data/ on top of
           # the collector's own data/ store.
-          ARGS=(--data-dir ../data/data --out ../data/docs --max-runs "$MAX_RUNS")
+          # The job is cancelled after 60 minutes: stop before, so what was stored is published.
+          ARGS=(--data-dir ../data/data --out ../data/docs --max-runs "$MAX_RUNS" --max-minutes 40)
           if [ -n "$ONLY_REPO" ]; then ARGS+=(--repo "$ONLY_REPO"); fi
           node tools/stats/dist/run.js "${ARGS[@]}"
 
       - name: Commit the new data
+        # Also after a failed or cancelled collection: the runs it stored are complete files,
+        # and without them the next invocation starts over.
+        if: ${{ always() && steps.collect.outcome != 'skipped' }}
         working-directory: data
         run: |
           # .nojekyll keeps GitHub Pages from filtering the generated files.
