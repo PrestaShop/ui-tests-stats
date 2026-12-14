@@ -1,0 +1,3489 @@
+{
+  "repo": "YanLieb/ga.tests.ui.pr",
+  "owner": "YanLieb",
+  "run_id": 47521334034,
+  "run_number": 1,
+  "run_attempt": 6,
+  "workflow": "pr_test_one.yml",
+  "status": "completed",
+  "conclusion": "failure",
+  "created_at": "2026-12-05T12:45:21Z",
+  "updated_at": "2026-12-05T19:16:57Z",
+  "html_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034",
+  "is_security": false,
+  "aborted": false,
+  "final": true,
+  "pr_number": 43703,
+  "db": "mysql",
+  "branch_key": "develop",
+  "branch_key_source": "resolved-log",
+  "base_branch": "develop",
+  "ps_version": "9.3.0",
+  "raw_job_rows": 276,
+  "executions": [
+    {
+      "campaign": "audit",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-05T13:50:27Z",
+      "completed_at": "2026-12-05T14:10:17Z",
+      "duration_s": 1190,
+      "failure_kind": "none",
+      "job_id": 145686458291,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145686458291"
+    },
+    {
+      "campaign": "cldr",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-05T13:56:25Z",
+      "completed_at": "2026-12-05T14:06:47Z",
+      "duration_s": 622,
+      "failure_kind": "none",
+      "job_id": 145686458309,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145686458309"
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-05T13:35:25Z",
+      "completed_at": "2026-12-05T14:26:24Z",
+      "duration_s": 3059,
+      "failure_kind": "none",
+      "job_id": 145686458307,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145686458307"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:01-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-05T14:01:55Z",
+      "completed_at": "2026-12-05T14:18:30Z",
+      "duration_s": 995,
+      "failure_kind": "none",
+      "job_id": 145686458325,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145686458325"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:07-10",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-05T13:50:47Z",
+      "completed_at": "2026-12-05T14:09:16Z",
+      "duration_s": 1109,
+      "failure_kind": "none",
+      "job_id": 145686458398,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145686458398"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:11-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-05T13:35:25Z",
+      "completed_at": "2026-12-05T13:42:04Z",
+      "duration_s": 399,
+      "failure_kind": "none",
+      "job_id": 145686458332,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145686458332"
+    },
+    {
+      "campaign": "functional:BO:catalog:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-05T14:13:59Z",
+      "completed_at": "2026-12-05T14:40:49Z",
+      "duration_s": 1610,
+      "failure_kind": "test",
+      "job_id": 145686458346,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145686458346",
+      "failing_tests": [
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Edit product",
+          "title": "should edit the created product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-modal-apply=\"Delete\" data-modal-cancel=\"Cancel\" data-original-title=\"Delete\" data-modal-title=\"Delete item\" class=\"tooltip-link delete-feature-value pl-0 pr-0 btn\" data-modal-message=\"Are you sure you want to delete this item?\" id=\"product_details_features_feature_collection_0_feature_values_0_delete\" name=\"product[details][features][feature_collection][0][feature_values][0][delete]\">…</button> aka getByRole('button', { name: 'delete' })",
+          "error": "Call log:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Edit product",
+          "title": "should check the product header details",
+          "error": "AssertionError: expected '€8.33 tax excl.' to equal '€16.36 tax excl.'",
+          "file": "campaigns/functional/BO/03_catalog/01_products/02_CRUDStandardProduct.ts",
+          "line": 212
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > View edited product",
+          "title": "should preview product",
+          "error": "page.waitForEvent: Timeout 30000ms exceeded while waiting for event \"popup\"",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > View edited product",
+          "title": "should check all product information",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/01_products/02_CRUDStandardProduct.ts",
+          "line": 240
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > View edited product",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'title')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/02_CRUDStandardProduct.ts",
+          "line": 254
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Delete product",
+          "title": "should delete product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/02_CRUDStandardProduct.ts",
+          "line": 264
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Edit product",
+          "title": "should edit the created product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-modal-apply=\"Delete\" data-modal-cancel=\"Cancel\" data-original-title=\"Delete\" data-modal-title=\"Delete item\" class=\"tooltip-link delete-feature-value pl-0 pr-0 btn\" data-modal-message=\"Are you sure you want to delete this item?\" id=\"product_details_features_feature_collection_0_feature_values_0_delete\" name=\"product[details][features][feature_collection][0][feature_values][0][delete]\">…</button> aka getByRole('button', { name: 'delete' })",
+          "error": "Call log:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Check product in FO",
+          "title": "should check all product information",
+          "error": "AssertionError: expected 42 to equal 35",
+          "file": "campaigns/functional/BO/03_catalog/01_products/03_CRUDProductWithCombinations.ts",
+          "line": 650
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Edit product",
+          "title": "should edit the created product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-modal-apply=\"Delete\" data-modal-cancel=\"Cancel\" data-original-title=\"Delete\" data-modal-title=\"Delete item\" class=\"tooltip-link delete-feature-value pl-0 pr-0 btn\" data-modal-message=\"Are you sure you want to delete this item?\" id=\"product_details_features_feature_collection_0_feature_values_0_delete\" name=\"product[details][features][feature_collection][0][feature_values][0][delete]\">…</button> aka getByRole('button', { name: 'delete' })",
+          "error": "Call log:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Check edited product in FO",
+          "title": "should preview product",
+          "error": "page.waitForEvent: Timeout 30000ms exceeded while waiting for event \"popup\"",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Check edited product in FO",
+          "title": "should check all product information",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/01_products/04_CRUDPackOfProducts.ts",
+          "line": 457
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Check edited product in FO",
+          "title": "should check the product 'Mug The best is yet to come' in the pack",
+          "error": "locator.getAttribute: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/01_products/04_CRUDPackOfProducts.ts",
+          "line": 476
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Check edited product in FO",
+          "title": "should check the product 'Mountain fox - Vector graphics' in the pack",
+          "error": "locator.getAttribute: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/01_products/04_CRUDPackOfProducts.ts",
+          "line": 476
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Check edited product in FO",
+          "title": "should check the product 'Brown bear - Vector graphics' in the pack",
+          "error": "locator.getAttribute: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/01_products/04_CRUDPackOfProducts.ts",
+          "line": 476
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Check edited product in FO",
+          "title": "should check the product 'Customizable mug' in the pack",
+          "error": "locator.getAttribute: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/01_products/04_CRUDPackOfProducts.ts",
+          "line": 476
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Delete product",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'title')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/04_CRUDPackOfProducts.ts",
+          "line": 495
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Delete product",
+          "title": "should delete product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/04_CRUDPackOfProducts.ts",
+          "line": 502
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > Edit product",
+          "title": "should edit the created product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-modal-apply=\"Delete\" data-modal-cancel=\"Cancel\" data-original-title=\"Delete\" data-modal-title=\"Delete item\" class=\"tooltip-link delete-feature-value pl-0 pr-0 btn\" data-modal-message=\"Are you sure you want to delete this item?\" id=\"product_details_features_feature_collection_0_feature_values_0_delete\" name=\"product[details][features][feature_collection][0][feature_values][0][delete]\">…</button> aka getByRole('button', { name: 'delete' })",
+          "error": "Call log:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > Edit product",
+          "title": "should check the product header details",
+          "error": "AssertionError: expected '€12.50 tax excl.' to equal '€15.45 tax excl.'",
+          "file": "campaigns/functional/BO/03_catalog/01_products/05_CRUDVirtualProduct.ts",
+          "line": 408
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > View edited product",
+          "title": "should preview product",
+          "error": "page.waitForEvent: Timeout 30000ms exceeded while waiting for event \"popup\"",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > View edited product",
+          "title": "should check all product information",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/01_products/05_CRUDVirtualProduct.ts",
+          "line": 436
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > View edited product",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'title')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/05_CRUDVirtualProduct.ts",
+          "line": 450
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > Delete product",
+          "title": "should delete product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/05_CRUDVirtualProduct.ts",
+          "line": 460
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > Check all options in Details tab",
+          "title": "should go to details tab and set References form with a wrong data and check the error message",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-modal-apply=\"Delete\" data-modal-cancel=\"Cancel\" data-original-title=\"Delete\" data-modal-title=\"Delete item\" class=\"tooltip-link delete-feature-value pl-0 pr-0 btn\" data-modal-message=\"Are you sure you want to delete this item?\" id=\"product_details_features_feature_collection_0_feature_values_0_delete\" name=\"product[details][features][feature_collection][0][feature_values][0][delete]\">…</button> aka getByRole('button', { name: 'delete' })",
+          "error": "Call log:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > Check all options in Details tab",
+          "title": "should add 2 features",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-modal-apply=\"Delete\" data-modal-cancel=\"Cancel\" data-original-title=\"Delete\" data-modal-title=\"Delete item\" class=\"tooltip-link delete-feature-value pl-0 pr-0 btn\" data-modal-message=\"Are you sure you want to delete this item?\" id=\"product_details_features_feature_collection_0_feature_values_0_delete\" name=\"product[details][features][feature_collection][0][feature_values][0][delete]\">…</button> aka getByRole('button', { name: 'delete' })",
+          "error": "Call log:",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 871,
+        "failing": 37,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:catalog:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-05T14:06:48Z",
+      "completed_at": "2026-12-05T14:26:40Z",
+      "duration_s": 1192,
+      "failure_kind": "none",
+      "job_id": 145686458358,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145686458358"
+    },
+    {
+      "campaign": "functional:BO:catalog:05-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-05T14:01:32Z",
+      "completed_at": "2026-12-05T14:12:11Z",
+      "duration_s": 639,
+      "failure_kind": "none",
+      "job_id": 145686458314,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145686458314"
+    },
+    {
+      "campaign": "functional:BO:catalog:07-08",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-05T13:35:23Z",
+      "completed_at": "2026-12-05T14:27:55Z",
+      "duration_s": 3152,
+      "failure_kind": "none",
+      "job_id": 145686458337,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145686458337"
+    },
+    {
+      "campaign": "functional:BO:community",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-05T13:53:58Z",
+      "completed_at": "2026-12-05T14:01:24Z",
+      "duration_s": 446,
+      "failure_kind": "none",
+      "job_id": 145686458341,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145686458341"
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-05T14:18:31Z",
+      "completed_at": "2026-12-05T14:29:58Z",
+      "duration_s": 687,
+      "failure_kind": "none",
+      "job_id": 145686458340,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145686458340"
+    },
+    {
+      "campaign": "functional:BO:customer:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-05T14:06:44Z",
+      "completed_at": "2026-12-05T14:19:23Z",
+      "duration_s": 759,
+      "failure_kind": "none",
+      "job_id": 145686458284,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145686458284"
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-05T13:49:01Z",
+      "completed_at": "2026-12-05T14:01:30Z",
+      "duration_s": 749,
+      "failure_kind": "none",
+      "job_id": 145686458299,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145686458299"
+    },
+    {
+      "campaign": "functional:BO:dashboard",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-05T13:35:24Z",
+      "completed_at": "2026-12-05T13:42:31Z",
+      "duration_s": 427,
+      "failure_kind": "none",
+      "job_id": 145686458273,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145686458273"
+    },
+    {
+      "campaign": "functional:BO:design",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-05T14:01:19Z",
+      "completed_at": "2026-12-05T14:20:35Z",
+      "duration_s": 1156,
+      "failure_kind": "none",
+      "job_id": 145686458328,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145686458328"
+    },
+    {
+      "campaign": "functional:BO:header",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-05T13:45:10Z",
+      "completed_at": "2026-12-05T14:08:16Z",
+      "duration_s": 1386,
+      "failure_kind": "none",
+      "job_id": 145686458376,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145686458376"
+    },
+    {
+      "campaign": "functional:BO:international:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-05T13:35:23Z",
+      "completed_at": "2026-12-05T13:50:46Z",
+      "duration_s": 923,
+      "failure_kind": "none",
+      "job_id": 145686458336,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145686458336"
+    },
+    {
+      "campaign": "functional:BO:international:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-05T13:51:21Z",
+      "completed_at": "2026-12-05T14:00:32Z",
+      "duration_s": 551,
+      "failure_kind": "none",
+      "job_id": 145686458386,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145686458386"
+    },
+    {
+      "campaign": "functional:BO:international:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-05T14:13:01Z",
+      "completed_at": "2026-12-05T14:25:08Z",
+      "duration_s": 727,
+      "failure_kind": "none",
+      "job_id": 145686458354,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145686458354"
+    },
+    {
+      "campaign": "functional:BO:login",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-05T14:00:13Z",
+      "completed_at": "2026-12-05T14:06:43Z",
+      "duration_s": 390,
+      "failure_kind": "none",
+      "job_id": 145686458260,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145686458260"
+    },
+    {
+      "campaign": "functional:BO:modules",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-05T13:40:13Z",
+      "completed_at": "2026-12-05T13:50:23Z",
+      "duration_s": 610,
+      "failure_kind": "none",
+      "job_id": 145686458338,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145686458338"
+    },
+    {
+      "campaign": "functional:BO:orders:01-create-orders",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-05T14:01:26Z",
+      "completed_at": "2026-12-05T14:19:44Z",
+      "duration_s": 1098,
+      "failure_kind": "none",
+      "job_id": 145686458303,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145686458303"
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-05T13:35:24Z",
+      "completed_at": "2026-12-05T13:55:55Z",
+      "duration_s": 1231,
+      "failure_kind": "none",
+      "job_id": 145686458275,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145686458275"
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-05T14:10:19Z",
+      "completed_at": "2026-12-05T14:23:34Z",
+      "duration_s": 795,
+      "failure_kind": "none",
+      "job_id": 145686458393,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145686458393"
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-05T13:52:35Z",
+      "completed_at": "2026-12-05T14:02:27Z",
+      "duration_s": 592,
+      "failure_kind": "none",
+      "job_id": 145686458261,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145686458261"
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-05T13:55:57Z",
+      "completed_at": "2026-12-05T14:16:20Z",
+      "duration_s": 1223,
+      "failure_kind": "none",
+      "job_id": 145686458296,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145686458296"
+    },
+    {
+      "campaign": "functional:BO:payment",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-05T13:49:10Z",
+      "completed_at": "2026-12-05T14:00:11Z",
+      "duration_s": 661,
+      "failure_kind": "none",
+      "job_id": 145686458333,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145686458333"
+    },
+    {
+      "campaign": "functional:BO:shipping",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-05T13:57:25Z",
+      "completed_at": "2026-12-05T14:13:57Z",
+      "duration_s": 992,
+      "failure_kind": "none",
+      "job_id": 145686458295,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145686458295"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-05T13:35:24Z",
+      "completed_at": "2026-12-05T13:52:32Z",
+      "duration_s": 1028,
+      "failure_kind": "none",
+      "job_id": 145686458348,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145686458348"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-05T13:50:24Z",
+      "completed_at": "2026-12-05T14:09:18Z",
+      "duration_s": 1134,
+      "failure_kind": "test",
+      "job_id": 145686458313,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145686458313",
+      "failing_tests": [
+        {
+          "suite": "BO - Shop Parameters - Product Settings : Enable/Disable force update friendly URL > Enable/Disable force update friendly URL",
+          "title": "should update the product name and check the friendly URL",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 657,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:05-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-05T14:00:33Z",
+      "completed_at": "2026-12-05T14:20:18Z",
+      "duration_s": 1185,
+      "failure_kind": "test",
+      "job_id": 145686458280,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145686458280",
+      "failing_tests": [
+        {
+          "suite": "BO - Shop Parameters - Search - Indexing: Set a cron job > Indexing",
+          "title": "should check Indexed products",
+          "error": "AssertionError: expected 21 to equal 22",
+          "file": "campaigns/functional/BO/13_shopParameters/07_search/01_search/04_indexingSetCronJob.ts",
+          "line": 153
+        }
+      ],
+      "test_counts": {
+        "passing": 792,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-05T13:36:32Z",
+      "completed_at": "2026-12-05T14:01:17Z",
+      "duration_s": 1485,
+      "failure_kind": "none",
+      "job_id": 145686458359,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145686458359"
+    },
+    {
+      "campaign": "functional:FO:classic:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-05T13:43:57Z",
+      "completed_at": "2026-12-05T14:01:54Z",
+      "duration_s": 1077,
+      "failure_kind": "none",
+      "job_id": 145686458403,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145686458403"
+    },
+    {
+      "campaign": "functional:FO:classic:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-05T14:11:51Z",
+      "completed_at": "2026-12-05T15:06:24Z",
+      "duration_s": 3273,
+      "failure_kind": "test",
+      "job_id": 145686458410,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145686458410",
+      "failing_tests": [
+        {
+          "suite": "FO - Checkout - Shipping methods : MultiCarrier > Pre-condition: Create 4 products",
+          "title": "should edit the duplicated product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 1445,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-05T14:12:13Z",
+      "completed_at": "2026-12-05T14:28:01Z",
+      "duration_s": 948,
+      "failure_kind": "none",
+      "job_id": 145686458441,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145686458441"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-05T14:15:12Z",
+      "completed_at": "2026-12-05T14:22:56Z",
+      "duration_s": 464,
+      "failure_kind": "none",
+      "job_id": 145686458489,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145686458489"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-05T14:09:20Z",
+      "completed_at": "2026-12-05T14:37:37Z",
+      "duration_s": 1697,
+      "failure_kind": "test",
+      "job_id": 145686458444,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145686458444",
+      "failing_tests": [
+        {
+          "suite": "FO - Checkout - Shipping methods : MultiCarrier > Pre-condition: Create 4 products",
+          "title": "should edit the duplicated product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 1089,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:WS",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-05T14:02:29Z",
+      "completed_at": "2026-12-05T14:11:49Z",
+      "duration_s": 560,
+      "failure_kind": "none",
+      "job_id": 145686458396,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145686458396"
+    },
+    {
+      "campaign": "modules:01-09",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-05T14:16:21Z",
+      "completed_at": "2026-12-05T14:32:46Z",
+      "duration_s": 985,
+      "failure_kind": "none",
+      "job_id": 145686458526,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145686458526"
+    },
+    {
+      "campaign": "modules:10-19",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-05T14:06:48Z",
+      "completed_at": "2026-12-05T14:15:11Z",
+      "duration_s": 503,
+      "failure_kind": "none",
+      "job_id": 145686458448,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145686458448"
+    },
+    {
+      "campaign": "modules:20-29",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-05T14:09:17Z",
+      "completed_at": "2026-12-05T14:32:22Z",
+      "duration_s": 1385,
+      "failure_kind": "none",
+      "job_id": 145686458452,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145686458452"
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-05T13:53:07Z",
+      "completed_at": "2026-12-05T14:04:20Z",
+      "duration_s": 673,
+      "failure_kind": "none",
+      "job_id": 145686458419,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145686458419"
+    },
+    {
+      "campaign": "regression",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-05T14:04:22Z",
+      "completed_at": "2026-12-05T14:12:59Z",
+      "duration_s": 517,
+      "failure_kind": "none",
+      "job_id": 145686458463,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145686458463"
+    },
+    {
+      "campaign": "sanity",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-05T14:08:17Z",
+      "completed_at": "2026-12-05T14:18:38Z",
+      "duration_s": 621,
+      "failure_kind": "test",
+      "job_id": 145686458537,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145686458537",
+      "failing_tests": [
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Edit product",
+          "title": "should edit the created product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-modal-apply=\"Delete\" data-modal-cancel=\"Cancel\" data-original-title=\"Delete\" data-modal-title=\"Delete item\" class=\"tooltip-link delete-feature-value pl-0 pr-0 btn\" data-modal-message=\"Are you sure you want to delete this item?\" id=\"product_details_features_feature_collection_0_feature_values_0_delete\" name=\"product[details][features][feature_collection][0][feature_values][0][delete]\">…</button> aka getByRole('button', { name: 'delete' })",
+          "error": "Call log:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Edit product",
+          "title": "should preview product",
+          "error": "page.waitForEvent: Timeout 30000ms exceeded while waiting for event \"popup\"",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Edit product",
+          "title": "should check all product information",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/02_CRUDStandardProduct.ts",
+          "line": 177
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Edit product",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'title')",
+          "file": "campaigns/sanity/03_productsBO/02_CRUDStandardProduct.ts",
+          "line": 191
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Delete product",
+          "title": "should delete product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/sanity/03_productsBO/02_CRUDStandardProduct.ts",
+          "line": 200
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Edit product",
+          "title": "should edit the created product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-modal-apply=\"Delete\" data-modal-cancel=\"Cancel\" data-original-title=\"Delete\" data-modal-title=\"Delete item\" class=\"tooltip-link delete-feature-value pl-0 pr-0 btn\" data-modal-message=\"Are you sure you want to delete this item?\" id=\"product_details_features_feature_collection_0_feature_values_0_delete\" name=\"product[details][features][feature_collection][0][feature_values][0][delete]\">…</button> aka getByRole('button', { name: 'delete' })",
+          "error": "Call log:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Edit product",
+          "title": "should check all product information",
+          "error": "AssertionError: expected 18 to equal 20",
+          "file": "campaigns/sanity/03_productsBO/03_CRUDProductWithCombinations.ts",
+          "line": 260
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > Edit product",
+          "title": "should edit the created product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 154,
+        "failing": 12,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:catalog:01-02",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-05T15:06:39Z",
+      "completed_at": "2026-12-05T15:32:43Z",
+      "duration_s": 1564,
+      "failure_kind": "test",
+      "job_id": 145718111603,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145718111603",
+      "failing_tests": [
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Edit product",
+          "title": "should edit the created product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-modal-apply=\"Delete\" data-modal-cancel=\"Cancel\" data-original-title=\"Delete\" data-modal-title=\"Delete item\" class=\"tooltip-link delete-feature-value pl-0 pr-0 btn\" data-modal-message=\"Are you sure you want to delete this item?\" id=\"product_details_features_feature_collection_0_feature_values_0_delete\" name=\"product[details][features][feature_collection][0][feature_values][0][delete]\">…</button> aka getByRole('button', { name: 'delete' })",
+          "error": "Call log:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Edit product",
+          "title": "should check the product header details",
+          "error": "AssertionError: expected '€9.17 tax excl.' to equal '€14.55 tax excl.'",
+          "file": "campaigns/functional/BO/03_catalog/01_products/02_CRUDStandardProduct.ts",
+          "line": 212
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > View edited product",
+          "title": "should preview product",
+          "error": "page.waitForEvent: Timeout 30000ms exceeded while waiting for event \"popup\"",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > View edited product",
+          "title": "should check all product information",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/01_products/02_CRUDStandardProduct.ts",
+          "line": 240
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > View edited product",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'title')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/02_CRUDStandardProduct.ts",
+          "line": 254
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Delete product",
+          "title": "should delete product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/02_CRUDStandardProduct.ts",
+          "line": 264
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Edit product",
+          "title": "should edit the created product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-modal-apply=\"Delete\" data-modal-cancel=\"Cancel\" data-original-title=\"Delete\" data-modal-title=\"Delete item\" class=\"tooltip-link delete-feature-value pl-0 pr-0 btn\" data-modal-message=\"Are you sure you want to delete this item?\" id=\"product_details_features_feature_collection_0_feature_values_0_delete\" name=\"product[details][features][feature_collection][0][feature_values][0][delete]\">…</button> aka getByRole('button', { name: 'delete' })",
+          "error": "Call log:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Check product in FO",
+          "title": "should check all product information",
+          "error": "AssertionError: expected 42 to equal 33",
+          "file": "campaigns/functional/BO/03_catalog/01_products/03_CRUDProductWithCombinations.ts",
+          "line": 650
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Edit product",
+          "title": "should edit the created product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-modal-apply=\"Delete\" data-modal-cancel=\"Cancel\" data-original-title=\"Delete\" data-modal-title=\"Delete item\" class=\"tooltip-link delete-feature-value pl-0 pr-0 btn\" data-modal-message=\"Are you sure you want to delete this item?\" id=\"product_details_features_feature_collection_0_feature_values_0_delete\" name=\"product[details][features][feature_collection][0][feature_values][0][delete]\">…</button> aka getByRole('button', { name: 'delete' })",
+          "error": "Call log:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Check edited product in FO",
+          "title": "should preview product",
+          "error": "page.waitForEvent: Timeout 30000ms exceeded while waiting for event \"popup\"",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Check edited product in FO",
+          "title": "should check all product information",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/01_products/04_CRUDPackOfProducts.ts",
+          "line": 457
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Check edited product in FO",
+          "title": "should check the product 'Mug The best is yet to come' in the pack",
+          "error": "locator.getAttribute: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/01_products/04_CRUDPackOfProducts.ts",
+          "line": 476
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Check edited product in FO",
+          "title": "should check the product 'Mountain fox - Vector graphics' in the pack",
+          "error": "locator.getAttribute: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/01_products/04_CRUDPackOfProducts.ts",
+          "line": 476
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Check edited product in FO",
+          "title": "should check the product 'Brown bear - Vector graphics' in the pack",
+          "error": "locator.getAttribute: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/01_products/04_CRUDPackOfProducts.ts",
+          "line": 476
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Check edited product in FO",
+          "title": "should check the product 'Customizable mug' in the pack",
+          "error": "locator.getAttribute: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/01_products/04_CRUDPackOfProducts.ts",
+          "line": 476
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Delete product",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'title')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/04_CRUDPackOfProducts.ts",
+          "line": 495
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Delete product",
+          "title": "should delete product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/04_CRUDPackOfProducts.ts",
+          "line": 502
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > Edit product",
+          "title": "should edit the created product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-modal-apply=\"Delete\" data-modal-cancel=\"Cancel\" data-original-title=\"Delete\" data-modal-title=\"Delete item\" class=\"tooltip-link delete-feature-value pl-0 pr-0 btn\" data-modal-message=\"Are you sure you want to delete this item?\" id=\"product_details_features_feature_collection_0_feature_values_0_delete\" name=\"product[details][features][feature_collection][0][feature_values][0][delete]\">…</button> aka getByRole('button', { name: 'delete' })",
+          "error": "Call log:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > Edit product",
+          "title": "should check the product header details",
+          "error": "AssertionError: expected '€12.50 tax excl.' to equal '€13.64 tax excl.'",
+          "file": "campaigns/functional/BO/03_catalog/01_products/05_CRUDVirtualProduct.ts",
+          "line": 408
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > View edited product",
+          "title": "should preview product",
+          "error": "page.waitForEvent: Timeout 30000ms exceeded while waiting for event \"popup\"",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > View edited product",
+          "title": "should check all product information",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/01_products/05_CRUDVirtualProduct.ts",
+          "line": 436
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > View edited product",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'title')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/05_CRUDVirtualProduct.ts",
+          "line": 450
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > Delete product",
+          "title": "should delete product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/05_CRUDVirtualProduct.ts",
+          "line": 460
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > Check all options in Details tab",
+          "title": "should go to details tab and set References form with a wrong data and check the error message",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-modal-apply=\"Delete\" data-modal-cancel=\"Cancel\" data-original-title=\"Delete\" data-modal-title=\"Delete item\" class=\"tooltip-link delete-feature-value pl-0 pr-0 btn\" data-modal-message=\"Are you sure you want to delete this item?\" id=\"product_details_features_feature_collection_0_feature_values_0_delete\" name=\"product[details][features][feature_collection][0][feature_values][0][delete]\">…</button> aka getByRole('button', { name: 'delete' })",
+          "error": "Call log:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > Check all options in Details tab",
+          "title": "should add 2 features",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-modal-apply=\"Delete\" data-modal-cancel=\"Cancel\" data-original-title=\"Delete\" data-modal-title=\"Delete item\" class=\"tooltip-link delete-feature-value pl-0 pr-0 btn\" data-modal-message=\"Are you sure you want to delete this item?\" id=\"product_details_features_feature_collection_0_feature_values_0_delete\" name=\"product[details][features][feature_collection][0][feature_values][0][delete]\">…</button> aka getByRole('button', { name: 'delete' })",
+          "error": "Call log:",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 871,
+        "failing": 37,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:03-04",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-05T15:06:39Z",
+      "completed_at": "2026-12-05T15:26:08Z",
+      "duration_s": 1169,
+      "failure_kind": "test",
+      "job_id": 145718111626,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145718111626",
+      "failing_tests": [
+        {
+          "suite": "BO - Shop Parameters - Product Settings : Enable/Disable force update friendly URL > Enable/Disable force update friendly URL",
+          "title": "should update the product name and check the friendly URL",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 657,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:05-07",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-05T15:06:39Z",
+      "completed_at": "2026-12-05T15:26:37Z",
+      "duration_s": 1198,
+      "failure_kind": "none",
+      "job_id": 145718111611,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145718111611"
+    },
+    {
+      "campaign": "functional:FO:classic:08-12",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-05T15:06:39Z",
+      "completed_at": "2026-12-05T16:00:57Z",
+      "duration_s": 3258,
+      "failure_kind": "test",
+      "job_id": 145718111592,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145718111592",
+      "failing_tests": [
+        {
+          "suite": "FO - Checkout - Shipping methods : MultiCarrier > Pre-condition: Create 4 products",
+          "title": "should edit the duplicated product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 1445,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:hummingbird:08-12",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-05T15:06:39Z",
+      "completed_at": "2026-12-05T15:34:54Z",
+      "duration_s": 1695,
+      "failure_kind": "test",
+      "job_id": 145718111629,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145718111629",
+      "failing_tests": [
+        {
+          "suite": "FO - Checkout - Shipping methods : MultiCarrier > Pre-condition: Create 4 products",
+          "title": "should edit the duplicated product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 1089,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "sanity",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-05T15:06:39Z",
+      "completed_at": "2026-12-05T15:17:58Z",
+      "duration_s": 679,
+      "failure_kind": "test",
+      "job_id": 145718111653,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145718111653",
+      "failing_tests": [
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Edit product",
+          "title": "should edit the created product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-modal-apply=\"Delete\" data-modal-cancel=\"Cancel\" data-original-title=\"Delete\" data-modal-title=\"Delete item\" class=\"tooltip-link delete-feature-value pl-0 pr-0 btn\" data-modal-message=\"Are you sure you want to delete this item?\" id=\"product_details_features_feature_collection_0_feature_values_0_delete\" name=\"product[details][features][feature_collection][0][feature_values][0][delete]\">…</button> aka getByRole('button', { name: 'delete' })",
+          "error": "Call log:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Edit product",
+          "title": "should preview product",
+          "error": "page.waitForEvent: Timeout 30000ms exceeded while waiting for event \"popup\"",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Edit product",
+          "title": "should check all product information",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/02_CRUDStandardProduct.ts",
+          "line": 177
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Edit product",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'title')",
+          "file": "campaigns/sanity/03_productsBO/02_CRUDStandardProduct.ts",
+          "line": 191
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Delete product",
+          "title": "should delete product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/sanity/03_productsBO/02_CRUDStandardProduct.ts",
+          "line": 200
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Edit product",
+          "title": "should edit the created product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-modal-apply=\"Delete\" data-modal-cancel=\"Cancel\" data-original-title=\"Delete\" data-modal-title=\"Delete item\" class=\"tooltip-link delete-feature-value pl-0 pr-0 btn\" data-modal-message=\"Are you sure you want to delete this item?\" id=\"product_details_features_feature_collection_0_feature_values_0_delete\" name=\"product[details][features][feature_collection][0][feature_values][0][delete]\">…</button> aka getByRole('button', { name: 'delete' })",
+          "error": "Call log:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Edit product",
+          "title": "should check all product information",
+          "error": "AssertionError: expected 14 to equal 15",
+          "file": "campaigns/sanity/03_productsBO/03_CRUDProductWithCombinations.ts",
+          "line": 260
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > Edit product",
+          "title": "should edit the created product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 154,
+        "failing": 12,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:catalog:01-02",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-05T16:01:10Z",
+      "completed_at": "2026-12-05T16:28:15Z",
+      "duration_s": 1625,
+      "failure_kind": "test",
+      "job_id": 145734413931,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145734413931",
+      "failing_tests": [
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Edit product",
+          "title": "should edit the created product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-modal-apply=\"Delete\" data-modal-cancel=\"Cancel\" data-original-title=\"Delete\" data-modal-title=\"Delete item\" class=\"tooltip-link delete-feature-value pl-0 pr-0 btn\" data-modal-message=\"Are you sure you want to delete this item?\" id=\"product_details_features_feature_collection_0_feature_values_0_delete\" name=\"product[details][features][feature_collection][0][feature_values][0][delete]\">…</button> aka getByRole('button', { name: 'delete' })",
+          "error": "Call log:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Edit product",
+          "title": "should check the product header details",
+          "error": "AssertionError: expected '€15.00 tax excl.' to equal '€10.00 tax excl.'",
+          "file": "campaigns/functional/BO/03_catalog/01_products/02_CRUDStandardProduct.ts",
+          "line": 212
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > View edited product",
+          "title": "should preview product",
+          "error": "page.waitForEvent: Timeout 30000ms exceeded while waiting for event \"popup\"",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > View edited product",
+          "title": "should check all product information",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/01_products/02_CRUDStandardProduct.ts",
+          "line": 240
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > View edited product",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'title')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/02_CRUDStandardProduct.ts",
+          "line": 254
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Delete product",
+          "title": "should delete product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/02_CRUDStandardProduct.ts",
+          "line": 264
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Edit product",
+          "title": "should edit the created product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-modal-apply=\"Delete\" data-modal-cancel=\"Cancel\" data-original-title=\"Delete\" data-modal-title=\"Delete item\" class=\"tooltip-link delete-feature-value pl-0 pr-0 btn\" data-modal-message=\"Are you sure you want to delete this item?\" id=\"product_details_features_feature_collection_0_feature_values_0_delete\" name=\"product[details][features][feature_collection][0][feature_values][0][delete]\">…</button> aka getByRole('button', { name: 'delete' })",
+          "error": "Call log:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Check product in FO",
+          "title": "should check all product information",
+          "error": "AssertionError: expected 42 to equal 38",
+          "file": "campaigns/functional/BO/03_catalog/01_products/03_CRUDProductWithCombinations.ts",
+          "line": 650
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Edit product",
+          "title": "should edit the created product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-modal-apply=\"Delete\" data-modal-cancel=\"Cancel\" data-original-title=\"Delete\" data-modal-title=\"Delete item\" class=\"tooltip-link delete-feature-value pl-0 pr-0 btn\" data-modal-message=\"Are you sure you want to delete this item?\" id=\"product_details_features_feature_collection_0_feature_values_0_delete\" name=\"product[details][features][feature_collection][0][feature_values][0][delete]\">…</button> aka getByRole('button', { name: 'delete' })",
+          "error": "Call log:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Check edited product in FO",
+          "title": "should preview product",
+          "error": "page.waitForEvent: Timeout 30000ms exceeded while waiting for event \"popup\"",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Check edited product in FO",
+          "title": "should check all product information",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/01_products/04_CRUDPackOfProducts.ts",
+          "line": 457
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Check edited product in FO",
+          "title": "should check the product 'Mug The best is yet to come' in the pack",
+          "error": "locator.getAttribute: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/01_products/04_CRUDPackOfProducts.ts",
+          "line": 476
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Check edited product in FO",
+          "title": "should check the product 'Mountain fox - Vector graphics' in the pack",
+          "error": "locator.getAttribute: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/01_products/04_CRUDPackOfProducts.ts",
+          "line": 476
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Check edited product in FO",
+          "title": "should check the product 'Brown bear - Vector graphics' in the pack",
+          "error": "locator.getAttribute: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/01_products/04_CRUDPackOfProducts.ts",
+          "line": 476
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Check edited product in FO",
+          "title": "should check the product 'Customizable mug' in the pack",
+          "error": "locator.getAttribute: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/01_products/04_CRUDPackOfProducts.ts",
+          "line": 476
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Delete product",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'title')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/04_CRUDPackOfProducts.ts",
+          "line": 495
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Delete product",
+          "title": "should delete product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/04_CRUDPackOfProducts.ts",
+          "line": 502
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > Edit product",
+          "title": "should edit the created product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-modal-apply=\"Delete\" data-modal-cancel=\"Cancel\" data-original-title=\"Delete\" data-modal-title=\"Delete item\" class=\"tooltip-link delete-feature-value pl-0 pr-0 btn\" data-modal-message=\"Are you sure you want to delete this item?\" id=\"product_details_features_feature_collection_0_feature_values_0_delete\" name=\"product[details][features][feature_collection][0][feature_values][0][delete]\">…</button> aka getByRole('button', { name: 'delete' })",
+          "error": "Call log:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > Edit product",
+          "title": "should check the product header details",
+          "error": "AssertionError: expected '€12.50 tax excl.' to equal '€16.36 tax excl.'",
+          "file": "campaigns/functional/BO/03_catalog/01_products/05_CRUDVirtualProduct.ts",
+          "line": 408
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > View edited product",
+          "title": "should preview product",
+          "error": "page.waitForEvent: Timeout 30000ms exceeded while waiting for event \"popup\"",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > View edited product",
+          "title": "should check all product information",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/01_products/05_CRUDVirtualProduct.ts",
+          "line": 436
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > View edited product",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'title')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/05_CRUDVirtualProduct.ts",
+          "line": 450
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > Delete product",
+          "title": "should delete product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/05_CRUDVirtualProduct.ts",
+          "line": 460
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > Check all options in Details tab",
+          "title": "should go to details tab and set References form with a wrong data and check the error message",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-modal-apply=\"Delete\" data-modal-cancel=\"Cancel\" data-original-title=\"Delete\" data-modal-title=\"Delete item\" class=\"tooltip-link delete-feature-value pl-0 pr-0 btn\" data-modal-message=\"Are you sure you want to delete this item?\" id=\"product_details_features_feature_collection_0_feature_values_0_delete\" name=\"product[details][features][feature_collection][0][feature_values][0][delete]\">…</button> aka getByRole('button', { name: 'delete' })",
+          "error": "Call log:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > Check all options in Details tab",
+          "title": "should add 2 features",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-modal-apply=\"Delete\" data-modal-cancel=\"Cancel\" data-original-title=\"Delete\" data-modal-title=\"Delete item\" class=\"tooltip-link delete-feature-value pl-0 pr-0 btn\" data-modal-message=\"Are you sure you want to delete this item?\" id=\"product_details_features_feature_collection_0_feature_values_0_delete\" name=\"product[details][features][feature_collection][0][feature_values][0][delete]\">…</button> aka getByRole('button', { name: 'delete' })",
+          "error": "Call log:",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 871,
+        "failing": 37,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:03-04",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-05T16:01:11Z",
+      "completed_at": "2026-12-05T16:21:56Z",
+      "duration_s": 1245,
+      "failure_kind": "test",
+      "job_id": 145734413953,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145734413953",
+      "failing_tests": [
+        {
+          "suite": "BO - Shop Parameters - Product Settings : Enable/Disable force update friendly URL > Enable/Disable force update friendly URL",
+          "title": "should update the product name and check the friendly URL",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 657,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:classic:08-12",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-05T16:01:10Z",
+      "completed_at": "2026-12-05T16:45:47Z",
+      "duration_s": 2677,
+      "failure_kind": "test",
+      "job_id": 145734413943,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145734413943",
+      "failing_tests": [
+        {
+          "suite": "FO - Checkout - Shipping methods : MultiCarrier > Pre-condition: Create 4 products",
+          "title": "should edit the duplicated product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 1445,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:hummingbird:08-12",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-05T16:01:11Z",
+      "completed_at": "2026-12-05T16:26:41Z",
+      "duration_s": 1530,
+      "failure_kind": "test",
+      "job_id": 145734413945,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145734413945",
+      "failing_tests": [
+        {
+          "suite": "FO - Checkout - Shipping methods : MultiCarrier > Pre-condition: Create 4 products",
+          "title": "should edit the duplicated product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 1089,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "sanity",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-05T16:01:10Z",
+      "completed_at": "2026-12-05T16:12:28Z",
+      "duration_s": 678,
+      "failure_kind": "test",
+      "job_id": 145734413894,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145734413894",
+      "failing_tests": [
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Edit product",
+          "title": "should edit the created product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-modal-apply=\"Delete\" data-modal-cancel=\"Cancel\" data-original-title=\"Delete\" data-modal-title=\"Delete item\" class=\"tooltip-link delete-feature-value pl-0 pr-0 btn\" data-modal-message=\"Are you sure you want to delete this item?\" id=\"product_details_features_feature_collection_0_feature_values_0_delete\" name=\"product[details][features][feature_collection][0][feature_values][0][delete]\">…</button> aka getByRole('button', { name: 'delete' })",
+          "error": "Call log:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Edit product",
+          "title": "should preview product",
+          "error": "page.waitForEvent: Timeout 30000ms exceeded while waiting for event \"popup\"",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Edit product",
+          "title": "should check all product information",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/02_CRUDStandardProduct.ts",
+          "line": 177
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Edit product",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'title')",
+          "file": "campaigns/sanity/03_productsBO/02_CRUDStandardProduct.ts",
+          "line": 191
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Delete product",
+          "title": "should delete product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/sanity/03_productsBO/02_CRUDStandardProduct.ts",
+          "line": 200
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Edit product",
+          "title": "should edit the created product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-modal-apply=\"Delete\" data-modal-cancel=\"Cancel\" data-original-title=\"Delete\" data-modal-title=\"Delete item\" class=\"tooltip-link delete-feature-value pl-0 pr-0 btn\" data-modal-message=\"Are you sure you want to delete this item?\" id=\"product_details_features_feature_collection_0_feature_values_0_delete\" name=\"product[details][features][feature_collection][0][feature_values][0][delete]\">…</button> aka getByRole('button', { name: 'delete' })",
+          "error": "Call log:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > Edit product",
+          "title": "should edit the created product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 155,
+        "failing": 11,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:catalog:01-02",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-05T16:46:01Z",
+      "completed_at": "2026-12-05T17:16:14Z",
+      "duration_s": 1813,
+      "failure_kind": "test",
+      "job_id": 145748066584,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145748066584",
+      "failing_tests": [
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Edit product",
+          "title": "should edit the created product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-modal-apply=\"Delete\" data-modal-cancel=\"Cancel\" data-original-title=\"Delete\" data-modal-title=\"Delete item\" class=\"tooltip-link delete-feature-value pl-0 pr-0 btn\" data-modal-message=\"Are you sure you want to delete this item?\" id=\"product_details_features_feature_collection_0_feature_values_0_delete\" name=\"product[details][features][feature_collection][0][feature_values][0][delete]\">…</button> aka getByRole('button', { name: 'delete' })",
+          "error": "Call log:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Edit product",
+          "title": "should check the product header details",
+          "error": "AssertionError: expected '€15.83 tax excl.' to equal '€14.55 tax excl.'",
+          "file": "campaigns/functional/BO/03_catalog/01_products/02_CRUDStandardProduct.ts",
+          "line": 212
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > View edited product",
+          "title": "should preview product",
+          "error": "page.waitForEvent: Timeout 30000ms exceeded while waiting for event \"popup\"",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > View edited product",
+          "title": "should check all product information",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/01_products/02_CRUDStandardProduct.ts",
+          "line": 240
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > View edited product",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'title')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/02_CRUDStandardProduct.ts",
+          "line": 254
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Delete product",
+          "title": "should delete product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/02_CRUDStandardProduct.ts",
+          "line": 264
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Edit product",
+          "title": "should edit the created product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-modal-apply=\"Delete\" data-modal-cancel=\"Cancel\" data-original-title=\"Delete\" data-modal-title=\"Delete item\" class=\"tooltip-link delete-feature-value pl-0 pr-0 btn\" data-modal-message=\"Are you sure you want to delete this item?\" id=\"product_details_features_feature_collection_0_feature_values_0_delete\" name=\"product[details][features][feature_collection][0][feature_values][0][delete]\">…</button> aka getByRole('button', { name: 'delete' })",
+          "error": "Call log:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Check product in FO",
+          "title": "should check all product information",
+          "error": "AssertionError: expected 42 to equal 30",
+          "file": "campaigns/functional/BO/03_catalog/01_products/03_CRUDProductWithCombinations.ts",
+          "line": 650
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Edit product",
+          "title": "should edit the created product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-modal-apply=\"Delete\" data-modal-cancel=\"Cancel\" data-original-title=\"Delete\" data-modal-title=\"Delete item\" class=\"tooltip-link delete-feature-value pl-0 pr-0 btn\" data-modal-message=\"Are you sure you want to delete this item?\" id=\"product_details_features_feature_collection_0_feature_values_0_delete\" name=\"product[details][features][feature_collection][0][feature_values][0][delete]\">…</button> aka getByRole('button', { name: 'delete' })",
+          "error": "Call log:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Check edited product in FO",
+          "title": "should preview product",
+          "error": "page.waitForEvent: Timeout 30000ms exceeded while waiting for event \"popup\"",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Check edited product in FO",
+          "title": "should check all product information",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/01_products/04_CRUDPackOfProducts.ts",
+          "line": 457
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Check edited product in FO",
+          "title": "should check the product 'Mug The best is yet to come' in the pack",
+          "error": "locator.getAttribute: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/01_products/04_CRUDPackOfProducts.ts",
+          "line": 476
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Check edited product in FO",
+          "title": "should check the product 'Mountain fox - Vector graphics' in the pack",
+          "error": "locator.getAttribute: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/01_products/04_CRUDPackOfProducts.ts",
+          "line": 476
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Check edited product in FO",
+          "title": "should check the product 'Brown bear - Vector graphics' in the pack",
+          "error": "locator.getAttribute: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/01_products/04_CRUDPackOfProducts.ts",
+          "line": 476
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Check edited product in FO",
+          "title": "should check the product 'Customizable mug' in the pack",
+          "error": "locator.getAttribute: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/01_products/04_CRUDPackOfProducts.ts",
+          "line": 476
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Delete product",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'title')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/04_CRUDPackOfProducts.ts",
+          "line": 495
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Delete product",
+          "title": "should delete product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/04_CRUDPackOfProducts.ts",
+          "line": 502
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > Edit product",
+          "title": "should edit the created product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-modal-apply=\"Delete\" data-modal-cancel=\"Cancel\" data-original-title=\"Delete\" data-modal-title=\"Delete item\" class=\"tooltip-link delete-feature-value pl-0 pr-0 btn\" data-modal-message=\"Are you sure you want to delete this item?\" id=\"product_details_features_feature_collection_0_feature_values_0_delete\" name=\"product[details][features][feature_collection][0][feature_values][0][delete]\">…</button> aka getByRole('button', { name: 'delete' })",
+          "error": "Call log:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > Edit product",
+          "title": "should check the product header details",
+          "error": "AssertionError: expected '€12.50 tax excl.' to equal '€10.91 tax excl.'",
+          "file": "campaigns/functional/BO/03_catalog/01_products/05_CRUDVirtualProduct.ts",
+          "line": 408
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > View edited product",
+          "title": "should preview product",
+          "error": "page.waitForEvent: Timeout 30000ms exceeded while waiting for event \"popup\"",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > View edited product",
+          "title": "should check all product information",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/01_products/05_CRUDVirtualProduct.ts",
+          "line": 436
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > View edited product",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'title')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/05_CRUDVirtualProduct.ts",
+          "line": 450
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > Delete product",
+          "title": "should delete product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/05_CRUDVirtualProduct.ts",
+          "line": 460
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > Check all options in Details tab",
+          "title": "should go to details tab and set References form with a wrong data and check the error message",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-modal-apply=\"Delete\" data-modal-cancel=\"Cancel\" data-original-title=\"Delete\" data-modal-title=\"Delete item\" class=\"tooltip-link delete-feature-value pl-0 pr-0 btn\" data-modal-message=\"Are you sure you want to delete this item?\" id=\"product_details_features_feature_collection_0_feature_values_0_delete\" name=\"product[details][features][feature_collection][0][feature_values][0][delete]\">…</button> aka getByRole('button', { name: 'delete' })",
+          "error": "Call log:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > Check all options in Details tab",
+          "title": "should add 2 features",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-modal-apply=\"Delete\" data-modal-cancel=\"Cancel\" data-original-title=\"Delete\" data-modal-title=\"Delete item\" class=\"tooltip-link delete-feature-value pl-0 pr-0 btn\" data-modal-message=\"Are you sure you want to delete this item?\" id=\"product_details_features_feature_collection_0_feature_values_0_delete\" name=\"product[details][features][feature_collection][0][feature_values][0][delete]\">…</button> aka getByRole('button', { name: 'delete' })",
+          "error": "Call log:",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 871,
+        "failing": 37,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:03-04",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-05T16:46:01Z",
+      "completed_at": "2026-12-05T17:06:28Z",
+      "duration_s": 1227,
+      "failure_kind": "test",
+      "job_id": 145748066614,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145748066614",
+      "failing_tests": [
+        {
+          "suite": "BO - Shop Parameters - Product Settings : Enable/Disable force update friendly URL > Enable/Disable force update friendly URL",
+          "title": "should update the product name and check the friendly URL",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 657,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:classic:08-12",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-05T16:46:01Z",
+      "completed_at": "2026-12-05T17:29:59Z",
+      "duration_s": 2638,
+      "failure_kind": "test",
+      "job_id": 145748066667,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145748066667",
+      "failing_tests": [
+        {
+          "suite": "FO - Checkout - Shipping methods : MultiCarrier > Pre-condition: Create 4 products",
+          "title": "should edit the duplicated product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 1445,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:hummingbird:08-12",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-05T16:46:01Z",
+      "completed_at": "2026-12-05T17:15:27Z",
+      "duration_s": 1766,
+      "failure_kind": "test",
+      "job_id": 145748066672,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145748066672",
+      "failing_tests": [
+        {
+          "suite": "FO - Checkout - Shipping methods : MultiCarrier > Pre-condition: Create 4 products",
+          "title": "should edit the duplicated product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 1089,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "sanity",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-05T16:46:01Z",
+      "completed_at": "2026-12-05T16:57:17Z",
+      "duration_s": 676,
+      "failure_kind": "test",
+      "job_id": 145748066617,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145748066617",
+      "failing_tests": [
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Edit product",
+          "title": "should edit the created product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-modal-apply=\"Delete\" data-modal-cancel=\"Cancel\" data-original-title=\"Delete\" data-modal-title=\"Delete item\" class=\"tooltip-link delete-feature-value pl-0 pr-0 btn\" data-modal-message=\"Are you sure you want to delete this item?\" id=\"product_details_features_feature_collection_0_feature_values_0_delete\" name=\"product[details][features][feature_collection][0][feature_values][0][delete]\">…</button> aka getByRole('button', { name: 'delete' })",
+          "error": "Call log:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Edit product",
+          "title": "should preview product",
+          "error": "page.waitForEvent: Timeout 30000ms exceeded while waiting for event \"popup\"",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Edit product",
+          "title": "should check all product information",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/02_CRUDStandardProduct.ts",
+          "line": 177
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Edit product",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'title')",
+          "file": "campaigns/sanity/03_productsBO/02_CRUDStandardProduct.ts",
+          "line": 191
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Delete product",
+          "title": "should delete product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/sanity/03_productsBO/02_CRUDStandardProduct.ts",
+          "line": 200
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Edit product",
+          "title": "should edit the created product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-modal-apply=\"Delete\" data-modal-cancel=\"Cancel\" data-original-title=\"Delete\" data-modal-title=\"Delete item\" class=\"tooltip-link delete-feature-value pl-0 pr-0 btn\" data-modal-message=\"Are you sure you want to delete this item?\" id=\"product_details_features_feature_collection_0_feature_values_0_delete\" name=\"product[details][features][feature_collection][0][feature_values][0][delete]\">…</button> aka getByRole('button', { name: 'delete' })",
+          "error": "Call log:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Edit product",
+          "title": "should check all product information",
+          "error": "AssertionError: expected 19 to equal 14",
+          "file": "campaigns/sanity/03_productsBO/03_CRUDProductWithCombinations.ts",
+          "line": 260
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > Edit product",
+          "title": "should edit the created product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 154,
+        "failing": 12,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:catalog:01-02",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-05T17:30:10Z",
+      "completed_at": "2026-12-05T17:55:51Z",
+      "duration_s": 1541,
+      "failure_kind": "test",
+      "job_id": 145761554678,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145761554678",
+      "failing_tests": [
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Edit product",
+          "title": "should edit the created product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-modal-apply=\"Delete\" data-modal-cancel=\"Cancel\" data-original-title=\"Delete\" data-modal-title=\"Delete item\" class=\"tooltip-link delete-feature-value pl-0 pr-0 btn\" data-modal-message=\"Are you sure you want to delete this item?\" id=\"product_details_features_feature_collection_0_feature_values_0_delete\" name=\"product[details][features][feature_collection][0][feature_values][0][delete]\">…</button> aka getByRole('button', { name: 'delete' })",
+          "error": "Call log:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Edit product",
+          "title": "should check the product header details",
+          "error": "AssertionError: expected '€10.83 tax excl.' to equal '€9.09 tax excl.'",
+          "file": "campaigns/functional/BO/03_catalog/01_products/02_CRUDStandardProduct.ts",
+          "line": 212
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > View edited product",
+          "title": "should preview product",
+          "error": "page.waitForEvent: Timeout 30000ms exceeded while waiting for event \"popup\"",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > View edited product",
+          "title": "should check all product information",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/01_products/02_CRUDStandardProduct.ts",
+          "line": 240
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > View edited product",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'title')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/02_CRUDStandardProduct.ts",
+          "line": 254
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Delete product",
+          "title": "should delete product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/02_CRUDStandardProduct.ts",
+          "line": 264
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Edit product",
+          "title": "should edit the created product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-modal-apply=\"Delete\" data-modal-cancel=\"Cancel\" data-original-title=\"Delete\" data-modal-title=\"Delete item\" class=\"tooltip-link delete-feature-value pl-0 pr-0 btn\" data-modal-message=\"Are you sure you want to delete this item?\" id=\"product_details_features_feature_collection_0_feature_values_0_delete\" name=\"product[details][features][feature_collection][0][feature_values][0][delete]\">…</button> aka getByRole('button', { name: 'delete' })",
+          "error": "Call log:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Check product in FO",
+          "title": "should check all product information",
+          "error": "AssertionError: expected 42 to equal 30",
+          "file": "campaigns/functional/BO/03_catalog/01_products/03_CRUDProductWithCombinations.ts",
+          "line": 650
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Edit product",
+          "title": "should edit the created product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-modal-apply=\"Delete\" data-modal-cancel=\"Cancel\" data-original-title=\"Delete\" data-modal-title=\"Delete item\" class=\"tooltip-link delete-feature-value pl-0 pr-0 btn\" data-modal-message=\"Are you sure you want to delete this item?\" id=\"product_details_features_feature_collection_0_feature_values_0_delete\" name=\"product[details][features][feature_collection][0][feature_values][0][delete]\">…</button> aka getByRole('button', { name: 'delete' })",
+          "error": "Call log:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Check edited product in FO",
+          "title": "should preview product",
+          "error": "page.waitForEvent: Timeout 30000ms exceeded while waiting for event \"popup\"",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Check edited product in FO",
+          "title": "should check all product information",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/01_products/04_CRUDPackOfProducts.ts",
+          "line": 457
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Check edited product in FO",
+          "title": "should check the product 'Mug The best is yet to come' in the pack",
+          "error": "locator.getAttribute: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/01_products/04_CRUDPackOfProducts.ts",
+          "line": 476
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Check edited product in FO",
+          "title": "should check the product 'Mountain fox - Vector graphics' in the pack",
+          "error": "locator.getAttribute: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/01_products/04_CRUDPackOfProducts.ts",
+          "line": 476
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Check edited product in FO",
+          "title": "should check the product 'Brown bear - Vector graphics' in the pack",
+          "error": "locator.getAttribute: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/01_products/04_CRUDPackOfProducts.ts",
+          "line": 476
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Check edited product in FO",
+          "title": "should check the product 'Customizable mug' in the pack",
+          "error": "locator.getAttribute: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/01_products/04_CRUDPackOfProducts.ts",
+          "line": 476
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Delete product",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'title')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/04_CRUDPackOfProducts.ts",
+          "line": 495
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Delete product",
+          "title": "should delete product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/04_CRUDPackOfProducts.ts",
+          "line": 502
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > Edit product",
+          "title": "should edit the created product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-modal-apply=\"Delete\" data-modal-cancel=\"Cancel\" data-original-title=\"Delete\" data-modal-title=\"Delete item\" class=\"tooltip-link delete-feature-value pl-0 pr-0 btn\" data-modal-message=\"Are you sure you want to delete this item?\" id=\"product_details_features_feature_collection_0_feature_values_0_delete\" name=\"product[details][features][feature_collection][0][feature_values][0][delete]\">…</button> aka getByRole('button', { name: 'delete' })",
+          "error": "Call log:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > Edit product",
+          "title": "should check the product header details",
+          "error": "AssertionError: expected '€12.50 tax excl.' to equal '€12.73 tax excl.'",
+          "file": "campaigns/functional/BO/03_catalog/01_products/05_CRUDVirtualProduct.ts",
+          "line": 408
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > View edited product",
+          "title": "should preview product",
+          "error": "page.waitForEvent: Timeout 30000ms exceeded while waiting for event \"popup\"",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > View edited product",
+          "title": "should check all product information",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/01_products/05_CRUDVirtualProduct.ts",
+          "line": 436
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > View edited product",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'title')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/05_CRUDVirtualProduct.ts",
+          "line": 450
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > Delete product",
+          "title": "should delete product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/05_CRUDVirtualProduct.ts",
+          "line": 460
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > Check all options in Details tab",
+          "title": "should go to details tab and set References form with a wrong data and check the error message",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-modal-apply=\"Delete\" data-modal-cancel=\"Cancel\" data-original-title=\"Delete\" data-modal-title=\"Delete item\" class=\"tooltip-link delete-feature-value pl-0 pr-0 btn\" data-modal-message=\"Are you sure you want to delete this item?\" id=\"product_details_features_feature_collection_0_feature_values_0_delete\" name=\"product[details][features][feature_collection][0][feature_values][0][delete]\">…</button> aka getByRole('button', { name: 'delete' })",
+          "error": "Call log:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > Check all options in Details tab",
+          "title": "should add 2 features",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-modal-apply=\"Delete\" data-modal-cancel=\"Cancel\" data-original-title=\"Delete\" data-modal-title=\"Delete item\" class=\"tooltip-link delete-feature-value pl-0 pr-0 btn\" data-modal-message=\"Are you sure you want to delete this item?\" id=\"product_details_features_feature_collection_0_feature_values_0_delete\" name=\"product[details][features][feature_collection][0][feature_values][0][delete]\">…</button> aka getByRole('button', { name: 'delete' })",
+          "error": "Call log:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > Check all options in Details tab",
+          "title": "should check the product features list",
+          "error": "AssertionError: expected 'Composition Cotton' to equal 'Composition Cotton Lorem Ipsum'",
+          "file": "campaigns/functional/BO/03_catalog/01_products/14_detailsTab.ts",
+          "line": 219
+        }
+      ],
+      "test_counts": {
+        "passing": 870,
+        "failing": 38,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:03-04",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-05T17:30:11Z",
+      "completed_at": "2026-12-05T17:51:19Z",
+      "duration_s": 1268,
+      "failure_kind": "test",
+      "job_id": 145761554613,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145761554613",
+      "failing_tests": [
+        {
+          "suite": "BO - Shop Parameters - Product Settings : Enable/Disable force update friendly URL > Enable/Disable force update friendly URL",
+          "title": "should update the product name and check the friendly URL",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 657,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:classic:08-12",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-05T17:30:10Z",
+      "completed_at": "2026-12-05T18:20:42Z",
+      "duration_s": 3032,
+      "failure_kind": "test",
+      "job_id": 145761554649,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145761554649",
+      "failing_tests": [
+        {
+          "suite": "FO - Checkout - Shipping methods : MultiCarrier > Pre-condition: Create 4 products",
+          "title": "should edit the duplicated product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 1445,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:hummingbird:08-12",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-05T17:30:10Z",
+      "completed_at": "2026-12-05T17:55:59Z",
+      "duration_s": 1549,
+      "failure_kind": "test",
+      "job_id": 145761554671,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145761554671",
+      "failing_tests": [
+        {
+          "suite": "FO - Checkout - Shipping methods : MultiCarrier > Pre-condition: Create 4 products",
+          "title": "should edit the duplicated product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 1089,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "sanity",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-05T17:30:10Z",
+      "completed_at": "2026-12-05T17:40:12Z",
+      "duration_s": 602,
+      "failure_kind": "test",
+      "job_id": 145761554660,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145761554660",
+      "failing_tests": [
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Edit product",
+          "title": "should edit the created product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-modal-apply=\"Delete\" data-modal-cancel=\"Cancel\" data-original-title=\"Delete\" data-modal-title=\"Delete item\" class=\"tooltip-link delete-feature-value pl-0 pr-0 btn\" data-modal-message=\"Are you sure you want to delete this item?\" id=\"product_details_features_feature_collection_0_feature_values_0_delete\" name=\"product[details][features][feature_collection][0][feature_values][0][delete]\">…</button> aka getByRole('button', { name: 'delete' })",
+          "error": "Call log:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Edit product",
+          "title": "should preview product",
+          "error": "page.waitForEvent: Timeout 30000ms exceeded while waiting for event \"popup\"",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Edit product",
+          "title": "should check all product information",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/02_CRUDStandardProduct.ts",
+          "line": 177
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Edit product",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'title')",
+          "file": "campaigns/sanity/03_productsBO/02_CRUDStandardProduct.ts",
+          "line": 191
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Delete product",
+          "title": "should delete product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/sanity/03_productsBO/02_CRUDStandardProduct.ts",
+          "line": 200
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Edit product",
+          "title": "should edit the created product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-modal-apply=\"Delete\" data-modal-cancel=\"Cancel\" data-original-title=\"Delete\" data-modal-title=\"Delete item\" class=\"tooltip-link delete-feature-value pl-0 pr-0 btn\" data-modal-message=\"Are you sure you want to delete this item?\" id=\"product_details_features_feature_collection_0_feature_values_0_delete\" name=\"product[details][features][feature_collection][0][feature_values][0][delete]\">…</button> aka getByRole('button', { name: 'delete' })",
+          "error": "Call log:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Edit product",
+          "title": "should check all product information",
+          "error": "AssertionError: expected 18 to equal 17",
+          "file": "campaigns/sanity/03_productsBO/03_CRUDProductWithCombinations.ts",
+          "line": 260
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > Edit product",
+          "title": "should edit the created product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 154,
+        "failing": 12,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:catalog:01-02",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-05T18:20:58Z",
+      "completed_at": "2026-12-05T18:50:58Z",
+      "duration_s": 1800,
+      "failure_kind": "test",
+      "job_id": 145777218588,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145777218588",
+      "failing_tests": [
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Edit product",
+          "title": "should edit the created product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-modal-apply=\"Delete\" data-modal-cancel=\"Cancel\" data-original-title=\"Delete\" data-modal-title=\"Delete item\" class=\"tooltip-link delete-feature-value pl-0 pr-0 btn\" data-modal-message=\"Are you sure you want to delete this item?\" id=\"product_details_features_feature_collection_0_feature_values_0_delete\" name=\"product[details][features][feature_collection][0][feature_values][0][delete]\">…</button> aka getByRole('button', { name: 'delete' })",
+          "error": "Call log:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Edit product",
+          "title": "should check the product header details",
+          "error": "AssertionError: expected '€15.83 tax excl.' to equal '€12.73 tax excl.'",
+          "file": "campaigns/functional/BO/03_catalog/01_products/02_CRUDStandardProduct.ts",
+          "line": 212
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > View edited product",
+          "title": "should preview product",
+          "error": "page.waitForEvent: Timeout 30000ms exceeded while waiting for event \"popup\"",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > View edited product",
+          "title": "should check all product information",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/01_products/02_CRUDStandardProduct.ts",
+          "line": 240
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > View edited product",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'title')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/02_CRUDStandardProduct.ts",
+          "line": 254
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Delete product",
+          "title": "should delete product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/02_CRUDStandardProduct.ts",
+          "line": 264
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Edit product",
+          "title": "should edit the created product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-modal-apply=\"Delete\" data-modal-cancel=\"Cancel\" data-original-title=\"Delete\" data-modal-title=\"Delete item\" class=\"tooltip-link delete-feature-value pl-0 pr-0 btn\" data-modal-message=\"Are you sure you want to delete this item?\" id=\"product_details_features_feature_collection_0_feature_values_0_delete\" name=\"product[details][features][feature_collection][0][feature_values][0][delete]\">…</button> aka getByRole('button', { name: 'delete' })",
+          "error": "Call log:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Check product in FO",
+          "title": "should check all product information",
+          "error": "AssertionError: expected 42 to equal 39",
+          "file": "campaigns/functional/BO/03_catalog/01_products/03_CRUDProductWithCombinations.ts",
+          "line": 650
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Edit product",
+          "title": "should edit the created product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-modal-apply=\"Delete\" data-modal-cancel=\"Cancel\" data-original-title=\"Delete\" data-modal-title=\"Delete item\" class=\"tooltip-link delete-feature-value pl-0 pr-0 btn\" data-modal-message=\"Are you sure you want to delete this item?\" id=\"product_details_features_feature_collection_0_feature_values_0_delete\" name=\"product[details][features][feature_collection][0][feature_values][0][delete]\">…</button> aka getByRole('button', { name: 'delete' })",
+          "error": "Call log:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Check edited product in FO",
+          "title": "should preview product",
+          "error": "page.waitForEvent: Timeout 30000ms exceeded while waiting for event \"popup\"",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Check edited product in FO",
+          "title": "should check all product information",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/01_products/04_CRUDPackOfProducts.ts",
+          "line": 457
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Check edited product in FO",
+          "title": "should check the product 'Mug The best is yet to come' in the pack",
+          "error": "locator.getAttribute: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/01_products/04_CRUDPackOfProducts.ts",
+          "line": 476
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Check edited product in FO",
+          "title": "should check the product 'Mountain fox - Vector graphics' in the pack",
+          "error": "locator.getAttribute: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/01_products/04_CRUDPackOfProducts.ts",
+          "line": 476
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Check edited product in FO",
+          "title": "should check the product 'Brown bear - Vector graphics' in the pack",
+          "error": "locator.getAttribute: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/01_products/04_CRUDPackOfProducts.ts",
+          "line": 476
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Check edited product in FO",
+          "title": "should check the product 'Customizable mug' in the pack",
+          "error": "locator.getAttribute: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/01_products/04_CRUDPackOfProducts.ts",
+          "line": 476
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Delete product",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'title')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/04_CRUDPackOfProducts.ts",
+          "line": 495
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD pack of products > Delete product",
+          "title": "should delete product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/04_CRUDPackOfProducts.ts",
+          "line": 502
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > Edit product",
+          "title": "should edit the created product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-modal-apply=\"Delete\" data-modal-cancel=\"Cancel\" data-original-title=\"Delete\" data-modal-title=\"Delete item\" class=\"tooltip-link delete-feature-value pl-0 pr-0 btn\" data-modal-message=\"Are you sure you want to delete this item?\" id=\"product_details_features_feature_collection_0_feature_values_0_delete\" name=\"product[details][features][feature_collection][0][feature_values][0][delete]\">…</button> aka getByRole('button', { name: 'delete' })",
+          "error": "Call log:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > Edit product",
+          "title": "should check the product header details",
+          "error": "AssertionError: expected '€12.50 tax excl.' to equal '€9.09 tax excl.'",
+          "file": "campaigns/functional/BO/03_catalog/01_products/05_CRUDVirtualProduct.ts",
+          "line": 408
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > View edited product",
+          "title": "should preview product",
+          "error": "page.waitForEvent: Timeout 30000ms exceeded while waiting for event \"popup\"",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > View edited product",
+          "title": "should check all product information",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/01_products/05_CRUDVirtualProduct.ts",
+          "line": 436
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > View edited product",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'title')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/05_CRUDVirtualProduct.ts",
+          "line": 450
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > Delete product",
+          "title": "should delete product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/05_CRUDVirtualProduct.ts",
+          "line": 460
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > Check all options in Details tab",
+          "title": "should go to details tab and set References form with a wrong data and check the error message",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-modal-apply=\"Delete\" data-modal-cancel=\"Cancel\" data-original-title=\"Delete\" data-modal-title=\"Delete item\" class=\"tooltip-link delete-feature-value pl-0 pr-0 btn\" data-modal-message=\"Are you sure you want to delete this item?\" id=\"product_details_features_feature_collection_0_feature_values_0_delete\" name=\"product[details][features][feature_collection][0][feature_values][0][delete]\">…</button> aka getByRole('button', { name: 'delete' })",
+          "error": "Call log:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > Check all options in Details tab",
+          "title": "should add 2 features",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-modal-apply=\"Delete\" data-modal-cancel=\"Cancel\" data-original-title=\"Delete\" data-modal-title=\"Delete item\" class=\"tooltip-link delete-feature-value pl-0 pr-0 btn\" data-modal-message=\"Are you sure you want to delete this item?\" id=\"product_details_features_feature_collection_0_feature_values_0_delete\" name=\"product[details][features][feature_collection][0][feature_values][0][delete]\">…</button> aka getByRole('button', { name: 'delete' })",
+          "error": "Call log:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > Check all options in Details tab",
+          "title": "should check the product features list",
+          "error": "AssertionError: expected 'Composition Cotton' to equal 'Composition Cotton Lorem Ipsum'",
+          "file": "campaigns/functional/BO/03_catalog/01_products/14_detailsTab.ts",
+          "line": 219
+        }
+      ],
+      "test_counts": {
+        "passing": 870,
+        "failing": 38,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:03-04",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-05T18:20:58Z",
+      "completed_at": "2026-12-05T18:41:54Z",
+      "duration_s": 1256,
+      "failure_kind": "test",
+      "job_id": 145777218661,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145777218661",
+      "failing_tests": [
+        {
+          "suite": "BO - Shop Parameters - Product Settings : Enable/Disable force update friendly URL > Enable/Disable force update friendly URL",
+          "title": "should update the product name and check the friendly URL",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 657,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:classic:08-12",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-05T18:20:58Z",
+      "completed_at": "2026-12-05T19:16:56Z",
+      "duration_s": 3358,
+      "failure_kind": "test",
+      "job_id": 145777218608,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145777218608",
+      "failing_tests": [
+        {
+          "suite": "FO - Checkout - Shipping methods : MultiCarrier > Pre-condition: Create 4 products",
+          "title": "should edit the duplicated product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 1445,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:hummingbird:08-12",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-05T18:20:58Z",
+      "completed_at": "2026-12-05T18:46:13Z",
+      "duration_s": 1515,
+      "failure_kind": "test",
+      "job_id": 145777218651,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145777218651",
+      "failing_tests": [
+        {
+          "suite": "FO - Checkout - Shipping methods : MultiCarrier > Pre-condition: Create 4 products",
+          "title": "should edit the duplicated product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 1089,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "sanity",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-05T18:20:58Z",
+      "completed_at": "2026-12-05T18:32:10Z",
+      "duration_s": 672,
+      "failure_kind": "test",
+      "job_id": 145777218575,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/47521334034/job/145777218575",
+      "failing_tests": [
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Edit product",
+          "title": "should edit the created product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-modal-apply=\"Delete\" data-modal-cancel=\"Cancel\" data-original-title=\"Delete\" data-modal-title=\"Delete item\" class=\"tooltip-link delete-feature-value pl-0 pr-0 btn\" data-modal-message=\"Are you sure you want to delete this item?\" id=\"product_details_features_feature_collection_0_feature_values_0_delete\" name=\"product[details][features][feature_collection][0][feature_values][0][delete]\">…</button> aka getByRole('button', { name: 'delete' })",
+          "error": "Call log:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Edit product",
+          "title": "should preview product",
+          "error": "page.waitForEvent: Timeout 30000ms exceeded while waiting for event \"popup\"",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Edit product",
+          "title": "should check all product information",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/02_CRUDStandardProduct.ts",
+          "line": 177
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Edit product",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'title')",
+          "file": "campaigns/sanity/03_productsBO/02_CRUDStandardProduct.ts",
+          "line": 191
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Delete product",
+          "title": "should delete product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/sanity/03_productsBO/02_CRUDStandardProduct.ts",
+          "line": 200
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Edit product",
+          "title": "should edit the created product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-original-title=\"Edit\" class=\"tooltip-link edit-feature-value pl-0 pr-0 btn\" id=\"product_details_features_feature_collection_0_feature_values_0_edit\" name=\"product[details][features][feature_collection][0][feature_values][0][edit]\">…</button> aka getByRole('button', { name: 'edit' })",
+          "error": "",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "",
+          "title": "<button type=\"button\" data-toggle=\"pstooltip\" data-modal-apply=\"Delete\" data-modal-cancel=\"Cancel\" data-original-title=\"Delete\" data-modal-title=\"Delete item\" class=\"tooltip-link delete-feature-value pl-0 pr-0 btn\" data-modal-message=\"Are you sure you want to delete this item?\" id=\"product_details_features_feature_collection_0_feature_values_0_delete\" name=\"product[details][features][feature_collection][0][feature_values][0][delete]\">…</button> aka getByRole('button', { name: 'delete' })",
+          "error": "Call log:",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Edit product",
+          "title": "should check all product information",
+          "error": "AssertionError: expected 17 to equal 13",
+          "file": "campaigns/sanity/03_productsBO/03_CRUDProductWithCombinations.ts",
+          "line": 260
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > Edit product",
+          "title": "should edit the created product",
+          "error": "locator.click: Error: strict mode violation: locator('#product_details_features_feature_collection tbody tr:nth-child(2) td.feature-actions button') resolved to 2 elements:",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 154,
+        "failing": 12,
+        "pending": 0
+      }
+    }
+  ]
+}

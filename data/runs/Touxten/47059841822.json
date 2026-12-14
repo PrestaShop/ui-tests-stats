@@ -1,0 +1,2423 @@
+{
+  "repo": "Touxten/ga.tests.ui.pr",
+  "owner": "Touxten",
+  "run_id": 47059841822,
+  "run_number": 32,
+  "run_attempt": 7,
+  "workflow": "pr_test_one.yml",
+  "status": "completed",
+  "conclusion": "failure",
+  "created_at": "2026-12-03T07:40:18Z",
+  "updated_at": "2026-12-03T11:13:42Z",
+  "html_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822",
+  "is_security": false,
+  "aborted": false,
+  "final": true,
+  "pr_number": 43201,
+  "db": "mysql",
+  "branch_key": "9.2.x",
+  "branch_key_source": "resolved-log",
+  "base_branch": "9.2.x",
+  "ps_version": "9.2.1",
+  "raw_job_rows": 322,
+  "executions": [
+    {
+      "campaign": "audit",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T07:40:39Z",
+      "completed_at": "2026-12-03T08:00:01Z",
+      "duration_s": 1162,
+      "failure_kind": "none",
+      "job_id": 144092444393,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144092444393"
+    },
+    {
+      "campaign": "cldr",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T07:51:40Z",
+      "completed_at": "2026-12-03T08:00:26Z",
+      "duration_s": 526,
+      "failure_kind": "none",
+      "job_id": 144092444549,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144092444549"
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T08:01:21Z",
+      "completed_at": "2026-12-03T08:11:45Z",
+      "duration_s": 624,
+      "failure_kind": "test",
+      "job_id": 144092444325,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144092444325",
+      "failing_tests": [
+        {
+          "suite": "API : Internal Auth Server - Authorization Endpoint > API Client : Fetch the client secret",
+          "title": "should login in BO",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/API/01_clientCredentialGrantFlow/01_internalAuthServer/01_authorizationEndpoint.ts",
+          "line": 51
+        }
+      ],
+      "test_counts": {
+        "passing": 2,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:01-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T07:47:55Z",
+      "completed_at": "2026-12-03T08:09:39Z",
+      "duration_s": 1304,
+      "failure_kind": "none",
+      "job_id": 144092444496,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144092444496"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:07-10",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T08:01:59Z",
+      "completed_at": "2026-12-03T08:20:31Z",
+      "duration_s": 1112,
+      "failure_kind": "none",
+      "job_id": 144092444643,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144092444643"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:11-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T07:40:40Z",
+      "completed_at": "2026-12-03T07:48:19Z",
+      "duration_s": 459,
+      "failure_kind": "none",
+      "job_id": 144092444580,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144092444580"
+    },
+    {
+      "campaign": "functional:BO:catalog:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T07:40:40Z",
+      "completed_at": "2026-12-03T08:01:56Z",
+      "duration_s": 1276,
+      "failure_kind": "none",
+      "job_id": 144092444356,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144092444356"
+    },
+    {
+      "campaign": "functional:BO:catalog:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T07:40:39Z",
+      "completed_at": "2026-12-03T07:58:03Z",
+      "duration_s": 1044,
+      "failure_kind": "none",
+      "job_id": 144092444305,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144092444305"
+    },
+    {
+      "campaign": "functional:BO:catalog:05-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T07:50:48Z",
+      "completed_at": "2026-12-03T08:01:57Z",
+      "duration_s": 669,
+      "failure_kind": "none",
+      "job_id": 144092444324,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144092444324"
+    },
+    {
+      "campaign": "functional:BO:catalog:07-08",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T07:57:49Z",
+      "completed_at": "2026-12-03T08:51:05Z",
+      "duration_s": 3196,
+      "failure_kind": "none",
+      "job_id": 144092444583,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144092444583"
+    },
+    {
+      "campaign": "functional:BO:community",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T07:52:07Z",
+      "completed_at": "2026-12-03T07:56:18Z",
+      "duration_s": 251,
+      "failure_kind": "test",
+      "job_id": 144092444606,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144092444606",
+      "failing_tests": [
+        {
+          "suite": "BO - Community - Wall of Fame",
+          "title": "should login in BO",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/16_wallOfFame/01_OurCommunity.ts",
+          "line": 36
+        }
+      ],
+      "test_counts": {
+        "passing": 0,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T07:40:39Z",
+      "completed_at": "2026-12-03T07:52:05Z",
+      "duration_s": 686,
+      "failure_kind": "test",
+      "job_id": 144092444471,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144092444471",
+      "failing_tests": [
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the header of the return PDF",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 310
+        }
+      ],
+      "test_counts": {
+        "passing": 296,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T07:55:47Z",
+      "completed_at": "2026-12-03T08:07:47Z",
+      "duration_s": 720,
+      "failure_kind": "none",
+      "job_id": 144092444626,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144092444626"
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T07:40:40Z",
+      "completed_at": "2026-12-03T07:50:36Z",
+      "duration_s": 596,
+      "failure_kind": "test",
+      "job_id": 144092444516,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144092444516",
+      "failing_tests": [
+        {
+          "suite": "BO - Customers - Outstanding : View invoice > View invoice from the outstanding page",
+          "title": "should check reference in the invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/04_customers/03_outstanding/03_viewInvoice.ts",
+          "line": 161
+        }
+      ],
+      "test_counts": {
+        "passing": 143,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:dashboard",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T07:40:40Z",
+      "completed_at": "2026-12-03T07:47:38Z",
+      "duration_s": 418,
+      "failure_kind": "none",
+      "job_id": 144092444318,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144092444318"
+    },
+    {
+      "campaign": "functional:BO:design",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T07:40:40Z",
+      "completed_at": "2026-12-03T08:01:38Z",
+      "duration_s": 1258,
+      "failure_kind": "none",
+      "job_id": 144092444435,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144092444435"
+    },
+    {
+      "campaign": "functional:BO:header",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T08:01:57Z",
+      "completed_at": "2026-12-03T08:24:44Z",
+      "duration_s": 1367,
+      "failure_kind": "none",
+      "job_id": 144092444562,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144092444562"
+    },
+    {
+      "campaign": "functional:BO:international:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T07:48:41Z",
+      "completed_at": "2026-12-03T08:01:20Z",
+      "duration_s": 759,
+      "failure_kind": "none",
+      "job_id": 144092444525,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144092444525"
+    },
+    {
+      "campaign": "functional:BO:international:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T07:58:05Z",
+      "completed_at": "2026-12-03T08:08:38Z",
+      "duration_s": 633,
+      "failure_kind": "none",
+      "job_id": 144092444620,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144092444620"
+    },
+    {
+      "campaign": "functional:BO:international:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T07:40:40Z",
+      "completed_at": "2026-12-03T07:51:39Z",
+      "duration_s": 659,
+      "failure_kind": "none",
+      "job_id": 144092444430,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144092444430"
+    },
+    {
+      "campaign": "functional:BO:login",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T07:40:39Z",
+      "completed_at": "2026-12-03T07:46:17Z",
+      "duration_s": 338,
+      "failure_kind": "none",
+      "job_id": 144092444268,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144092444268"
+    },
+    {
+      "campaign": "functional:BO:modules",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T07:40:39Z",
+      "completed_at": "2026-12-03T07:50:46Z",
+      "duration_s": 607,
+      "failure_kind": "none",
+      "job_id": 144092444437,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144092444437"
+    },
+    {
+      "campaign": "functional:BO:orders:01-create-orders",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T07:40:40Z",
+      "completed_at": "2026-12-03T07:59:12Z",
+      "duration_s": 1112,
+      "failure_kind": "none",
+      "job_id": 144092444362,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144092444362"
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T07:40:40Z",
+      "completed_at": "2026-12-03T07:55:46Z",
+      "duration_s": 906,
+      "failure_kind": "test",
+      "job_id": 144092444306,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144092444306",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - View and edit order : Check payment Block > Click on payment accepted and check result",
+          "title": "should download the invoice and check payment method and amount",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/viewAndEditOrder/08_paymentBlock.ts",
+          "line": 507
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should download the invoice and check payment method and amount\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 514,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T07:40:40Z",
+      "completed_at": "2026-12-03T07:48:19Z",
+      "duration_s": 459,
+      "failure_kind": "test",
+      "job_id": 144092444359,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144092444359",
+      "failing_tests": [
+        {
+          "suite": "BO - orders : Update order status > Change orders status in BO then check it in FO > Change orders status to 'Payment accepted' in BO",
+          "title": "should check invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/04_updateStatus.ts",
+          "line": 178
+        }
+      ],
+      "test_counts": {
+        "passing": 76,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T07:40:40Z",
+      "completed_at": "2026-12-03T07:49:11Z",
+      "duration_s": 511,
+      "failure_kind": "test",
+      "job_id": 144092444379,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144092444379",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Invoices : Enable/Disable tax breakdown > Enable tax breakdown then check it in the invoice > Generate the invoice and check the tax breakdown",
+          "title": "should check the tax breakdown",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/02_invoices/03_invoiceOptions/02_enableDisableTaxBreakdown.ts",
+          "line": 337
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the tax breakdown\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 65,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T07:40:40Z",
+      "completed_at": "2026-12-03T07:55:13Z",
+      "duration_s": 873,
+      "failure_kind": "test",
+      "job_id": 144092444292,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144092444292",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Delivery slips : Enable/Disable product image > Enable product image in delivery slip then check the file created > Generate the delivery slip and check that there is a product image displayed",
+          "title": "should check that there is a product image displayed in the PDF File",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/04_deliverySlips/02_deliverySlipOptions/03_enableDisableProductImage.ts",
+          "line": 243
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check that there is a product image displayed in the PDF File\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 281,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:payment",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T07:47:41Z",
+      "completed_at": "2026-12-03T07:56:34Z",
+      "duration_s": 533,
+      "failure_kind": "none",
+      "job_id": 144092444498,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144092444498"
+    },
+    {
+      "campaign": "functional:BO:shipping",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T07:46:19Z",
+      "completed_at": "2026-12-03T08:04:32Z",
+      "duration_s": 1093,
+      "failure_kind": "none",
+      "job_id": 144092444523,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144092444523"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T07:49:14Z",
+      "completed_at": "2026-12-03T08:06:41Z",
+      "duration_s": 1047,
+      "failure_kind": "none",
+      "job_id": 144092444491,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144092444491"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T08:03:21Z",
+      "completed_at": "2026-12-03T08:20:53Z",
+      "duration_s": 1052,
+      "failure_kind": "none",
+      "job_id": 144092444568,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144092444568"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:05-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T07:40:39Z",
+      "completed_at": "2026-12-03T08:03:19Z",
+      "duration_s": 1360,
+      "failure_kind": "none",
+      "job_id": 144092444427,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144092444427"
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T07:50:38Z",
+      "completed_at": "2026-12-03T08:04:23Z",
+      "duration_s": 825,
+      "failure_kind": "test",
+      "job_id": 144092444553,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144092444553",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 326
+        }
+      ],
+      "test_counts": {
+        "passing": 257,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:classic:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T07:48:21Z",
+      "completed_at": "2026-12-03T08:05:17Z",
+      "duration_s": 1016,
+      "failure_kind": "none",
+      "job_id": 144092444602,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144092444602"
+    },
+    {
+      "campaign": "functional:FO:classic:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T07:40:39Z",
+      "completed_at": "2026-12-03T08:29:38Z",
+      "duration_s": 2939,
+      "failure_kind": "none",
+      "job_id": 144092444548,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144092444548"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T07:48:20Z",
+      "completed_at": "2026-12-03T07:57:47Z",
+      "duration_s": 567,
+      "failure_kind": "test",
+      "job_id": 144092444647,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144092444647",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 323
+        }
+      ],
+      "test_counts": {
+        "passing": 196,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:hummingbird:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T07:59:14Z",
+      "completed_at": "2026-12-03T08:07:09Z",
+      "duration_s": 475,
+      "failure_kind": "none",
+      "job_id": 144092444625,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144092444625"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T07:55:15Z",
+      "completed_at": "2026-12-03T08:23:26Z",
+      "duration_s": 1691,
+      "failure_kind": "none",
+      "job_id": 144092444617,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144092444617"
+    },
+    {
+      "campaign": "functional:WS",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T07:56:37Z",
+      "completed_at": "2026-12-03T08:07:02Z",
+      "duration_s": 625,
+      "failure_kind": "none",
+      "job_id": 144092444664,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144092444664"
+    },
+    {
+      "campaign": "modules:01-09",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T08:00:28Z",
+      "completed_at": "2026-12-03T08:14:49Z",
+      "duration_s": 861,
+      "failure_kind": "none",
+      "job_id": 144092444561,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144092444561"
+    },
+    {
+      "campaign": "modules:10-19",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T08:01:40Z",
+      "completed_at": "2026-12-03T08:12:09Z",
+      "duration_s": 629,
+      "failure_kind": "none",
+      "job_id": 144092444650,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144092444650"
+    },
+    {
+      "campaign": "modules:20-29",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T07:56:20Z",
+      "completed_at": "2026-12-03T08:22:09Z",
+      "duration_s": 1549,
+      "failure_kind": "none",
+      "job_id": 144092444594,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144092444594"
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T08:00:03Z",
+      "completed_at": "2026-12-03T08:12:22Z",
+      "duration_s": 739,
+      "failure_kind": "test",
+      "job_id": 144092444623,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144092444623",
+      "failing_tests": [
+        {
+          "suite": "BO - Modules - GDPR: Customer activity tracking > Customer activity tracking",
+          "title": "should click on the \"PDF\" button",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/modules/37_psgdpr/02_configuration/04_customerActivityTracking.ts",
+          "line": 365
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should click on the \"PDF\" button\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 164,
+        "failing": 2,
+        "pending": 1
+      }
+    },
+    {
+      "campaign": "regression",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T07:40:40Z",
+      "completed_at": "2026-12-03T07:48:40Z",
+      "duration_s": 480,
+      "failure_kind": "none",
+      "job_id": 144092444599,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144092444599"
+    },
+    {
+      "campaign": "sanity",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T07:40:40Z",
+      "completed_at": "2026-12-03T07:47:53Z",
+      "duration_s": 433,
+      "failure_kind": "none",
+      "job_id": 144092444509,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144092444509"
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T08:51:25Z",
+      "completed_at": "2026-12-03T09:35:06Z",
+      "duration_s": 2621,
+      "failure_kind": "none",
+      "job_id": 144127835345,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144127835345"
+    },
+    {
+      "campaign": "functional:BO:community",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-03T08:51:24Z",
+      "completed_at": "2026-12-03T08:58:16Z",
+      "duration_s": 412,
+      "failure_kind": "none",
+      "job_id": 144127835474,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144127835474"
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T08:51:24Z",
+      "completed_at": "2026-12-03T09:01:02Z",
+      "duration_s": 578,
+      "failure_kind": "test",
+      "job_id": 144127835445,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144127835445",
+      "failing_tests": [
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the header of the return PDF",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 310
+        }
+      ],
+      "test_counts": {
+        "passing": 296,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T08:51:24Z",
+      "completed_at": "2026-12-03T09:01:12Z",
+      "duration_s": 588,
+      "failure_kind": "test",
+      "job_id": 144127835456,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144127835456",
+      "failing_tests": [
+        {
+          "suite": "BO - Customers - Outstanding : View invoice > View invoice from the outstanding page",
+          "title": "should check reference in the invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/04_customers/03_outstanding/03_viewInvoice.ts",
+          "line": 161
+        }
+      ],
+      "test_counts": {
+        "passing": 143,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T08:51:24Z",
+      "completed_at": "2026-12-03T09:00:22Z",
+      "duration_s": 538,
+      "failure_kind": "test",
+      "job_id": 144127835490,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144127835490",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - View and edit order : Check product block in view order page > Check product block > Update price and quantity of the first ordered product in the list",
+          "title": "should update the price",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 158,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T08:51:25Z",
+      "completed_at": "2026-12-03T08:57:37Z",
+      "duration_s": 372,
+      "failure_kind": "test",
+      "job_id": 144127835416,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144127835416",
+      "failing_tests": [
+        {
+          "suite": "BO - orders : Update order status > Change orders status in BO then check it in FO > Change orders status to 'Payment accepted' in BO",
+          "title": "should check invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/04_updateStatus.ts",
+          "line": 178
+        }
+      ],
+      "test_counts": {
+        "passing": 76,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T08:51:24Z",
+      "completed_at": "2026-12-03T08:58:19Z",
+      "duration_s": 415,
+      "failure_kind": "test",
+      "job_id": 144127835573,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144127835573",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Invoices : Enable/Disable tax breakdown > Enable tax breakdown then check it in the invoice > Generate the invoice and check the tax breakdown",
+          "title": "should check the tax breakdown",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/02_invoices/03_invoiceOptions/02_enableDisableTaxBreakdown.ts",
+          "line": 337
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the tax breakdown\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 65,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T08:51:24Z",
+      "completed_at": "2026-12-03T09:04:13Z",
+      "duration_s": 769,
+      "failure_kind": "test",
+      "job_id": 144127835427,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144127835427",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Delivery slips : Enable/Disable product image > Enable product image in delivery slip then check the file created > Generate the delivery slip and check that there is a product image displayed",
+          "title": "should check that there is a product image displayed in the PDF File",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/04_deliverySlips/02_deliverySlipOptions/03_enableDisableProductImage.ts",
+          "line": 243
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check that there is a product image displayed in the PDF File\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 281,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T08:51:25Z",
+      "completed_at": "2026-12-03T09:02:02Z",
+      "duration_s": 637,
+      "failure_kind": "test",
+      "job_id": 144127835591,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144127835591",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 326
+        }
+      ],
+      "test_counts": {
+        "passing": 257,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T08:51:24Z",
+      "completed_at": "2026-12-03T08:58:28Z",
+      "duration_s": 424,
+      "failure_kind": "test",
+      "job_id": 144127835687,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144127835687",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 323
+        }
+      ],
+      "test_counts": {
+        "passing": 196,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T08:51:24Z",
+      "completed_at": "2026-12-03T09:00:53Z",
+      "duration_s": 569,
+      "failure_kind": "test",
+      "job_id": 144127835665,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144127835665",
+      "failing_tests": [
+        {
+          "suite": "BO - Modules - GDPR: Customer activity tracking > Customer activity tracking",
+          "title": "should click on the \"PDF\" button",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/modules/37_psgdpr/02_configuration/04_customerActivityTracking.ts",
+          "line": 365
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should click on the \"PDF\" button\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 164,
+        "failing": 2,
+        "pending": 1
+      }
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T09:35:24Z",
+      "completed_at": "2026-12-03T09:44:54Z",
+      "duration_s": 570,
+      "failure_kind": "test",
+      "job_id": 144152499363,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144152499363",
+      "failing_tests": [
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the header of the return PDF",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 310
+        }
+      ],
+      "test_counts": {
+        "passing": 296,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T09:35:23Z",
+      "completed_at": "2026-12-03T09:43:03Z",
+      "duration_s": 460,
+      "failure_kind": "test",
+      "job_id": 144152499316,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144152499316",
+      "failing_tests": [
+        {
+          "suite": "BO - Customers - Outstanding : View invoice > View invoice from the outstanding page",
+          "title": "should check reference in the invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/04_customers/03_outstanding/03_viewInvoice.ts",
+          "line": 161
+        }
+      ],
+      "test_counts": {
+        "passing": 143,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T09:35:23Z",
+      "completed_at": "2026-12-03T09:51:54Z",
+      "duration_s": 991,
+      "failure_kind": "test",
+      "job_id": 144152499318,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144152499318",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - View and edit order : Check payment Block > Click on payment accepted and check result",
+          "title": "should download the invoice and check payment method and amount",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/viewAndEditOrder/08_paymentBlock.ts",
+          "line": 507
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should download the invoice and check payment method and amount\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 514,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T09:35:24Z",
+      "completed_at": "2026-12-03T09:42:45Z",
+      "duration_s": 441,
+      "failure_kind": "test",
+      "job_id": 144152499264,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144152499264",
+      "failing_tests": [
+        {
+          "suite": "BO - orders : Update order status > Change orders status in BO then check it in FO > Change orders status to 'Payment accepted' in BO",
+          "title": "should check invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/04_updateStatus.ts",
+          "line": 178
+        }
+      ],
+      "test_counts": {
+        "passing": 76,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T09:35:24Z",
+      "completed_at": "2026-12-03T09:43:54Z",
+      "duration_s": 510,
+      "failure_kind": "test",
+      "job_id": 144152499418,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144152499418",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Invoices : Enable/Disable tax breakdown > Enable tax breakdown then check it in the invoice > Generate the invoice and check the tax breakdown",
+          "title": "should check the tax breakdown",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/02_invoices/03_invoiceOptions/02_enableDisableTaxBreakdown.ts",
+          "line": 337
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the tax breakdown\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 65,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T09:35:24Z",
+      "completed_at": "2026-12-03T09:45:11Z",
+      "duration_s": 587,
+      "failure_kind": "test",
+      "job_id": 144152499307,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144152499307",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Credit slips : Create, filter and check credit slips file > Create 2 credit slips for the same order",
+          "title": "should login in BO",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/02_orders/03_creditSlips/01_createFilterCreditSlips.ts",
+          "line": 74
+        }
+      ],
+      "test_counts": {
+        "passing": 7,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T09:35:24Z",
+      "completed_at": "2026-12-03T09:48:27Z",
+      "duration_s": 783,
+      "failure_kind": "test",
+      "job_id": 144152499445,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144152499445",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 326
+        }
+      ],
+      "test_counts": {
+        "passing": 257,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T09:35:23Z",
+      "completed_at": "2026-12-03T09:45:40Z",
+      "duration_s": 617,
+      "failure_kind": "test",
+      "job_id": 144152499329,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144152499329",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 323
+        }
+      ],
+      "test_counts": {
+        "passing": 196,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T09:35:24Z",
+      "completed_at": "2026-12-03T09:46:32Z",
+      "duration_s": 668,
+      "failure_kind": "test",
+      "job_id": 144152499406,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144152499406",
+      "failing_tests": [
+        {
+          "suite": "BO - Modules - GDPR: Customer activity tracking > Customer activity tracking",
+          "title": "should click on the \"PDF\" button",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/modules/37_psgdpr/02_configuration/04_customerActivityTracking.ts",
+          "line": 365
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should click on the \"PDF\" button\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 164,
+        "failing": 2,
+        "pending": 1
+      }
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T09:52:12Z",
+      "completed_at": "2026-12-03T10:02:26Z",
+      "duration_s": 614,
+      "failure_kind": "test",
+      "job_id": 144162203277,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144162203277",
+      "failing_tests": [
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the header of the return PDF",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 310
+        }
+      ],
+      "test_counts": {
+        "passing": 296,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T09:52:11Z",
+      "completed_at": "2026-12-03T10:01:23Z",
+      "duration_s": 552,
+      "failure_kind": "test",
+      "job_id": 144162203196,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144162203196",
+      "failing_tests": [
+        {
+          "suite": "BO - Customers - Outstanding : View invoice > View invoice from the outstanding page",
+          "title": "should check reference in the invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/04_customers/03_outstanding/03_viewInvoice.ts",
+          "line": 161
+        }
+      ],
+      "test_counts": {
+        "passing": 143,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T09:52:11Z",
+      "completed_at": "2026-12-03T10:08:06Z",
+      "duration_s": 955,
+      "failure_kind": "test",
+      "job_id": 144162203227,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144162203227",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - View and edit order : Check payment Block > Click on payment accepted and check result",
+          "title": "should download the invoice and check payment method and amount",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/viewAndEditOrder/08_paymentBlock.ts",
+          "line": 507
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should download the invoice and check payment method and amount\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 514,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T09:52:11Z",
+      "completed_at": "2026-12-03T09:58:03Z",
+      "duration_s": 352,
+      "failure_kind": "test",
+      "job_id": 144162203309,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144162203309",
+      "failing_tests": [
+        {
+          "suite": "BO - orders : Update order status > Change orders status in BO then check it in FO > Change orders status to 'Payment accepted' in BO",
+          "title": "should check invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/04_updateStatus.ts",
+          "line": 178
+        }
+      ],
+      "test_counts": {
+        "passing": 76,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T09:52:12Z",
+      "completed_at": "2026-12-03T09:59:16Z",
+      "duration_s": 424,
+      "failure_kind": "test",
+      "job_id": 144162203341,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144162203341",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Invoices : Enable/Disable tax breakdown > Enable tax breakdown then check it in the invoice > Generate the invoice and check the tax breakdown",
+          "title": "should check the tax breakdown",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/02_invoices/03_invoiceOptions/02_enableDisableTaxBreakdown.ts",
+          "line": 337
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the tax breakdown\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 65,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T09:52:12Z",
+      "completed_at": "2026-12-03T10:04:10Z",
+      "duration_s": 718,
+      "failure_kind": "test",
+      "job_id": 144162203305,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144162203305",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Delivery slips : Enable/Disable product image > Enable product image in delivery slip then check the file created > Generate the delivery slip and check that there is a product image displayed",
+          "title": "should check that there is a product image displayed in the PDF File",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/04_deliverySlips/02_deliverySlipOptions/03_enableDisableProductImage.ts",
+          "line": 243
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check that there is a product image displayed in the PDF File\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 281,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T09:52:11Z",
+      "completed_at": "2026-12-03T10:05:52Z",
+      "duration_s": 821,
+      "failure_kind": "test",
+      "job_id": 144162203367,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144162203367",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 326
+        }
+      ],
+      "test_counts": {
+        "passing": 257,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T09:52:12Z",
+      "completed_at": "2026-12-03T10:02:33Z",
+      "duration_s": 621,
+      "failure_kind": "test",
+      "job_id": 144162203347,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144162203347",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 323
+        }
+      ],
+      "test_counts": {
+        "passing": 196,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T09:52:11Z",
+      "completed_at": "2026-12-03T10:02:49Z",
+      "duration_s": 638,
+      "failure_kind": "test",
+      "job_id": 144162203610,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144162203610",
+      "failing_tests": [
+        {
+          "suite": "BO - Modules - GDPR: Customer activity tracking > Customer activity tracking",
+          "title": "should click on the \"PDF\" button",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/modules/37_psgdpr/02_configuration/04_customerActivityTracking.ts",
+          "line": 365
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should click on the \"PDF\" button\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 164,
+        "failing": 2,
+        "pending": 1
+      }
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T10:08:25Z",
+      "completed_at": "2026-12-03T10:13:44Z",
+      "duration_s": 319,
+      "failure_kind": "test",
+      "job_id": 144171694239,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144171694239",
+      "failing_tests": [
+        {
+          "suite": "BO - Customer Service : View message > BO : View message",
+          "title": "should login in BO",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/05_customerService/01_customerService/01_viewMessage.ts",
+          "line": 81
+        }
+      ],
+      "test_counts": {
+        "passing": 3,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T10:08:25Z",
+      "completed_at": "2026-12-03T10:18:02Z",
+      "duration_s": 577,
+      "failure_kind": "test",
+      "job_id": 144171694194,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144171694194",
+      "failing_tests": [
+        {
+          "suite": "BO - Customers - Outstanding : View invoice > View invoice from the outstanding page",
+          "title": "should check reference in the invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/04_customers/03_outstanding/03_viewInvoice.ts",
+          "line": 161
+        }
+      ],
+      "test_counts": {
+        "passing": 143,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T10:08:24Z",
+      "completed_at": "2026-12-03T10:24:10Z",
+      "duration_s": 946,
+      "failure_kind": "test",
+      "job_id": 144171694421,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144171694421",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - View and edit order : Check payment Block > Click on payment accepted and check result",
+          "title": "should download the invoice and check payment method and amount",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/viewAndEditOrder/08_paymentBlock.ts",
+          "line": 507
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should download the invoice and check payment method and amount\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 514,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T10:08:24Z",
+      "completed_at": "2026-12-03T10:14:57Z",
+      "duration_s": 393,
+      "failure_kind": "test",
+      "job_id": 144171694220,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144171694220",
+      "failing_tests": [
+        {
+          "suite": "BO - orders : Update order status > Change orders status in BO then check it in FO > Change orders status to 'Payment accepted' in BO",
+          "title": "should check invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/04_updateStatus.ts",
+          "line": 178
+        }
+      ],
+      "test_counts": {
+        "passing": 76,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T10:08:24Z",
+      "completed_at": "2026-12-03T10:17:14Z",
+      "duration_s": 530,
+      "failure_kind": "test",
+      "job_id": 144171694135,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144171694135",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Invoices : Enable/Disable tax breakdown > Enable tax breakdown then check it in the invoice > Generate the invoice and check the tax breakdown",
+          "title": "should check the tax breakdown",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/02_invoices/03_invoiceOptions/02_enableDisableTaxBreakdown.ts",
+          "line": 337
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the tax breakdown\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 65,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T10:08:25Z",
+      "completed_at": "2026-12-03T10:22:29Z",
+      "duration_s": 844,
+      "failure_kind": "test",
+      "job_id": 144171694436,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144171694436",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Delivery slips : Enable/Disable product image > Enable product image in delivery slip then check the file created > Generate the delivery slip and check that there is a product image displayed",
+          "title": "should check that there is a product image displayed in the PDF File",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/04_deliverySlips/02_deliverySlipOptions/03_enableDisableProductImage.ts",
+          "line": 243
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check that there is a product image displayed in the PDF File\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 281,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T10:08:24Z",
+      "completed_at": "2026-12-03T10:21:24Z",
+      "duration_s": 780,
+      "failure_kind": "test",
+      "job_id": 144171694269,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144171694269",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 326
+        }
+      ],
+      "test_counts": {
+        "passing": 257,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T10:08:25Z",
+      "completed_at": "2026-12-03T10:17:57Z",
+      "duration_s": 572,
+      "failure_kind": "test",
+      "job_id": 144171694319,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144171694319",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 323
+        }
+      ],
+      "test_counts": {
+        "passing": 196,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T10:08:25Z",
+      "completed_at": "2026-12-03T10:19:42Z",
+      "duration_s": 677,
+      "failure_kind": "test",
+      "job_id": 144171694412,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144171694412",
+      "failing_tests": [
+        {
+          "suite": "BO - Modules - GDPR: Customer activity tracking > Customer activity tracking",
+          "title": "should click on the \"PDF\" button",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/modules/37_psgdpr/02_configuration/04_customerActivityTracking.ts",
+          "line": 365
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should click on the \"PDF\" button\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 164,
+        "failing": 2,
+        "pending": 1
+      }
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T10:24:27Z",
+      "completed_at": "2026-12-03T10:36:28Z",
+      "duration_s": 721,
+      "failure_kind": "test",
+      "job_id": 144181100610,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144181100610",
+      "failing_tests": [
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the header of the return PDF",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 310
+        }
+      ],
+      "test_counts": {
+        "passing": 296,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T10:24:27Z",
+      "completed_at": "2026-12-03T10:33:44Z",
+      "duration_s": 557,
+      "failure_kind": "test",
+      "job_id": 144181100540,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144181100540",
+      "failing_tests": [
+        {
+          "suite": "BO - Customers - Outstanding : View invoice > View invoice from the outstanding page",
+          "title": "should check reference in the invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/04_customers/03_outstanding/03_viewInvoice.ts",
+          "line": 161
+        }
+      ],
+      "test_counts": {
+        "passing": 143,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T10:24:27Z",
+      "completed_at": "2026-12-03T10:33:47Z",
+      "duration_s": 560,
+      "failure_kind": "test",
+      "job_id": 144181100628,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144181100628",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - View and edit order : Check product block in view order page > Check product block > Update price and quantity of the first ordered product in the list",
+          "title": "should update the price",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 158,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T10:24:27Z",
+      "completed_at": "2026-12-03T10:31:50Z",
+      "duration_s": 443,
+      "failure_kind": "test",
+      "job_id": 144181100565,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144181100565",
+      "failing_tests": [
+        {
+          "suite": "BO - orders : Update order status > Change orders status in BO then check it in FO > Change orders status to 'Payment accepted' in BO",
+          "title": "should check invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/04_updateStatus.ts",
+          "line": 178
+        }
+      ],
+      "test_counts": {
+        "passing": 76,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T10:24:27Z",
+      "completed_at": "2026-12-03T10:33:00Z",
+      "duration_s": 513,
+      "failure_kind": "test",
+      "job_id": 144181100503,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144181100503",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Invoices : Enable/Disable tax breakdown > Enable tax breakdown then check it in the invoice > Generate the invoice and check the tax breakdown",
+          "title": "should check the tax breakdown",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/02_invoices/03_invoiceOptions/02_enableDisableTaxBreakdown.ts",
+          "line": 337
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the tax breakdown\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 65,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T10:24:27Z",
+      "completed_at": "2026-12-03T10:38:33Z",
+      "duration_s": 846,
+      "failure_kind": "test",
+      "job_id": 144181100462,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144181100462",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Delivery slips : Enable/Disable product image > Enable product image in delivery slip then check the file created > Generate the delivery slip and check that there is a product image displayed",
+          "title": "should check that there is a product image displayed in the PDF File",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/04_deliverySlips/02_deliverySlipOptions/03_enableDisableProductImage.ts",
+          "line": 243
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check that there is a product image displayed in the PDF File\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 281,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T10:24:27Z",
+      "completed_at": "2026-12-03T10:38:14Z",
+      "duration_s": 827,
+      "failure_kind": "test",
+      "job_id": 144181100563,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144181100563",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 326
+        }
+      ],
+      "test_counts": {
+        "passing": 257,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T10:24:28Z",
+      "completed_at": "2026-12-03T10:32:26Z",
+      "duration_s": 478,
+      "failure_kind": "test",
+      "job_id": 144181100633,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144181100633",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 323
+        }
+      ],
+      "test_counts": {
+        "passing": 196,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T10:24:27Z",
+      "completed_at": "2026-12-03T10:35:06Z",
+      "duration_s": 639,
+      "failure_kind": "test",
+      "job_id": 144181100718,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144181100718",
+      "failing_tests": [
+        {
+          "suite": "BO - Modules - GDPR: Customer activity tracking > Customer activity tracking",
+          "title": "should click on the \"PDF\" button",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/modules/37_psgdpr/02_configuration/04_customerActivityTracking.ts",
+          "line": 365
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should click on the \"PDF\" button\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 164,
+        "failing": 2,
+        "pending": 1
+      }
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 7,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T10:55:43Z",
+      "completed_at": "2026-12-03T11:07:55Z",
+      "duration_s": 732,
+      "failure_kind": "test",
+      "job_id": 144199260085,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144199260085",
+      "failing_tests": [
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the header of the return PDF",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 310
+        }
+      ],
+      "test_counts": {
+        "passing": 296,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 7,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T10:55:43Z",
+      "completed_at": "2026-12-03T11:03:07Z",
+      "duration_s": 444,
+      "failure_kind": "test",
+      "job_id": 144199260305,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144199260305",
+      "failing_tests": [
+        {
+          "suite": "BO - Customers - Outstanding : View invoice > View invoice from the outstanding page",
+          "title": "should check reference in the invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/04_customers/03_outstanding/03_viewInvoice.ts",
+          "line": 161
+        }
+      ],
+      "test_counts": {
+        "passing": 143,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 7,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T10:55:43Z",
+      "completed_at": "2026-12-03T11:13:41Z",
+      "duration_s": 1078,
+      "failure_kind": "test",
+      "job_id": 144199260046,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144199260046",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - View and edit order : Check payment Block > Click on payment accepted and check result",
+          "title": "should download the invoice and check payment method and amount",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/viewAndEditOrder/08_paymentBlock.ts",
+          "line": 507
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should download the invoice and check payment method and amount\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 514,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 7,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T10:55:43Z",
+      "completed_at": "2026-12-03T11:03:49Z",
+      "duration_s": 486,
+      "failure_kind": "test",
+      "job_id": 144199260096,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144199260096",
+      "failing_tests": [
+        {
+          "suite": "BO - orders : Update order status > Change orders status in BO then check it in FO > Change orders status to 'Payment accepted' in BO",
+          "title": "should check invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/04_updateStatus.ts",
+          "line": 178
+        }
+      ],
+      "test_counts": {
+        "passing": 76,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 7,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T10:55:42Z",
+      "completed_at": "2026-12-03T11:04:11Z",
+      "duration_s": 509,
+      "failure_kind": "test",
+      "job_id": 144199260164,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144199260164",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Invoices : Enable/Disable tax breakdown > Enable tax breakdown then check it in the invoice > Generate the invoice and check the tax breakdown",
+          "title": "should check the tax breakdown",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/02_invoices/03_invoiceOptions/02_enableDisableTaxBreakdown.ts",
+          "line": 337
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the tax breakdown\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 65,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 7,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T10:55:43Z",
+      "completed_at": "2026-12-03T11:07:22Z",
+      "duration_s": 699,
+      "failure_kind": "test",
+      "job_id": 144199260275,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144199260275",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Delivery slips : Enable/Disable product image > Enable product image in delivery slip then check the file created > Generate the delivery slip and check that there is a product image displayed",
+          "title": "should check that there is a product image displayed in the PDF File",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/04_deliverySlips/02_deliverySlipOptions/03_enableDisableProductImage.ts",
+          "line": 243
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check that there is a product image displayed in the PDF File\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 281,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 7,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T10:55:42Z",
+      "completed_at": "2026-12-03T11:08:59Z",
+      "duration_s": 797,
+      "failure_kind": "test",
+      "job_id": 144199260228,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144199260228",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 326
+        }
+      ],
+      "test_counts": {
+        "passing": 257,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 7,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T10:55:42Z",
+      "completed_at": "2026-12-03T11:05:15Z",
+      "duration_s": 573,
+      "failure_kind": "test",
+      "job_id": 144199260176,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144199260176",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 323
+        }
+      ],
+      "test_counts": {
+        "passing": 196,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 7,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-03T10:55:42Z",
+      "completed_at": "2026-12-03T11:05:54Z",
+      "duration_s": 612,
+      "failure_kind": "test",
+      "job_id": 144199260124,
+      "job_url": "https://github.com/Touxten/ga.tests.ui.pr/actions/runs/47059841822/job/144199260124",
+      "failing_tests": [
+        {
+          "suite": "BO - Modules - GDPR: Customer activity tracking > Customer activity tracking",
+          "title": "should click on the \"PDF\" button",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/modules/37_psgdpr/02_configuration/04_customerActivityTracking.ts",
+          "line": 365
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should click on the \"PDF\" button\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 164,
+        "failing": 2,
+        "pending": 1
+      }
+    }
+  ]
+}

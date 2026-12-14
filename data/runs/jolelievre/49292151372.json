@@ -1,0 +1,51 @@
+{
+  "repo": "jolelievre/PrestaShop",
+  "owner": "jolelievre",
+  "run_id": 49292151372,
+  "run_number": 5,
+  "run_attempt": 1,
+  "workflow": "ui_tests.yml",
+  "status": "completed",
+  "conclusion": "success",
+  "created_at": "2026-12-14T13:01:10Z",
+  "updated_at": "2026-12-14T13:57:05Z",
+  "html_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49292151372",
+  "is_security": false,
+  "aborted": false,
+  "final": true,
+  "pr_number": 43895,
+  "db": "mysql",
+  "branch_key": "9.2.x",
+  "branch_key_source": "resolved-log",
+  "base_branch": "9.2.x",
+  "ps_version": "9.2.2",
+  "raw_job_rows": 4,
+  "executions": [
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-14T13:05:27Z",
+      "completed_at": "2026-12-14T13:56:59Z",
+      "duration_s": 3092,
+      "failure_kind": "none",
+      "job_id": 151663355526,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49292151372/job/151663355526"
+    },
+    {
+      "campaign": "sanity",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-14T13:03:47Z",
+      "completed_at": "2026-12-14T13:13:21Z",
+      "duration_s": 574,
+      "failure_kind": "none",
+      "job_id": 151663355516,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/49292151372/job/151663355516"
+    }
+  ]
+}

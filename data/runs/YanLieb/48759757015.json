@@ -1,0 +1,2531 @@
+{
+  "repo": "YanLieb/ga.tests.ui.pr",
+  "owner": "YanLieb",
+  "run_id": 48759757015,
+  "run_number": 11,
+  "run_attempt": 1,
+  "workflow": "pr_test.yml",
+  "status": "completed",
+  "conclusion": "cancelled",
+  "created_at": "2026-12-11T10:02:07Z",
+  "updated_at": "2026-12-11T15:08:59Z",
+  "html_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015",
+  "is_security": false,
+  "aborted": false,
+  "final": true,
+  "pr_number": null,
+  "db": null,
+  "branch_key": "unknown",
+  "branch_key_source": "none",
+  "base_branch": null,
+  "ps_version": null,
+  "raw_job_rows": 50,
+  "executions": [
+    {
+      "campaign": "audit",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-11T10:06:58Z",
+      "completed_at": "2026-12-11T15:08:42Z",
+      "duration_s": 18104,
+      "failure_kind": "none",
+      "job_id": 149899023180,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015/job/149899023180"
+    },
+    {
+      "campaign": "cldr",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-11T10:06:58Z",
+      "completed_at": "2026-12-11T15:08:42Z",
+      "duration_s": 18104,
+      "failure_kind": "none",
+      "job_id": 149899021320,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015/job/149899021320"
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-11T10:06:58Z",
+      "completed_at": "2026-12-11T15:08:42Z",
+      "duration_s": 18104,
+      "failure_kind": "none",
+      "job_id": 149899023260,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015/job/149899023260"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:01-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-11T10:06:58Z",
+      "completed_at": "2026-12-11T15:08:42Z",
+      "duration_s": 18104,
+      "failure_kind": "none",
+      "job_id": 149899022042,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015/job/149899022042"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:07-10",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-11T14:47:13Z",
+      "completed_at": "2026-12-11T15:08:58Z",
+      "duration_s": 1305,
+      "failure_kind": "none",
+      "job_id": 149899018336,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015/job/149899018336"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:11-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-11T10:06:58Z",
+      "completed_at": "2026-12-11T15:08:42Z",
+      "duration_s": 18104,
+      "failure_kind": "none",
+      "job_id": 149899022663,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015/job/149899022663"
+    },
+    {
+      "campaign": "functional:BO:catalog:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-11T10:06:58Z",
+      "completed_at": "2026-12-11T15:08:42Z",
+      "duration_s": 18104,
+      "failure_kind": "none",
+      "job_id": 149899019132,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015/job/149899019132"
+    },
+    {
+      "campaign": "functional:BO:catalog:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-11T14:58:19Z",
+      "completed_at": "2026-12-11T15:08:57Z",
+      "duration_s": 638,
+      "failure_kind": "none",
+      "job_id": 149899018987,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015/job/149899018987"
+    },
+    {
+      "campaign": "functional:BO:catalog:05-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-11T10:06:58Z",
+      "completed_at": "2026-12-11T15:08:42Z",
+      "duration_s": 18104,
+      "failure_kind": "none",
+      "job_id": 149899021905,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015/job/149899021905"
+    },
+    {
+      "campaign": "functional:BO:catalog:07-08",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-11T13:46:35Z",
+      "completed_at": "2026-12-11T15:08:57Z",
+      "duration_s": 4942,
+      "failure_kind": "none",
+      "job_id": 149899018165,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015/job/149899018165"
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-11T10:06:58Z",
+      "completed_at": "2026-12-11T15:08:43Z",
+      "duration_s": 18105,
+      "failure_kind": "none",
+      "job_id": 149899023356,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015/job/149899023356"
+    },
+    {
+      "campaign": "functional:BO:customer:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-11T10:06:58Z",
+      "completed_at": "2026-12-11T15:08:42Z",
+      "duration_s": 18104,
+      "failure_kind": "none",
+      "job_id": 149899023230,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015/job/149899023230"
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-11T10:06:58Z",
+      "completed_at": "2026-12-11T15:08:42Z",
+      "duration_s": 18104,
+      "failure_kind": "none",
+      "job_id": 149899023254,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015/job/149899023254"
+    },
+    {
+      "campaign": "functional:BO:dashboard",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-11T10:06:58Z",
+      "completed_at": "2026-12-11T15:08:42Z",
+      "duration_s": 18104,
+      "failure_kind": "none",
+      "job_id": 149899021940,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015/job/149899021940"
+    },
+    {
+      "campaign": "functional:BO:design",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-11T13:13:24Z",
+      "completed_at": "2026-12-11T15:08:58Z",
+      "duration_s": 6934,
+      "failure_kind": "none",
+      "job_id": 149899018463,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015/job/149899018463"
+    },
+    {
+      "campaign": "functional:BO:header",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-11T13:00:57Z",
+      "completed_at": "2026-12-11T14:06:31Z",
+      "duration_s": 3934,
+      "failure_kind": "test",
+      "job_id": 149899017674,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015/job/149899017674",
+      "failing_tests": [
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should login in BO",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Dashboard • PrestaShop'",
+          "file": "campaigns/functional/BO/15_header/01_leftMenu.ts",
+          "line": 36
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminOrders' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminInvoices' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminSlip' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminDeliverySlip' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminCarts' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminCustomers' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminAddresses' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminCustomerThreads' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminOrderMessage' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminReturn' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminModulesSf' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminThemesParent' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminParentMailTheme' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminCmsContent' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminModulesPositions' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminImages' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminLinkWidget' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminCarriers' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminShipping' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminPayment' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminPaymentPreferences' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminParentLocalization' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminParentCountries' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminParentTaxes' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminTranslations' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminParentPreferences' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminParentOrderPreferences' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminPPreferences' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminParentCustomerPreferences' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminParentStores' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminParentMeta' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminParentSearchConf' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminInformation' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminPerformance' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminAdminPreferences' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminEmails' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminImport' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminParentEmployees' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminParentRequestSql' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminLogs' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminWebservice' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminFeatureFlag' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminParentSecurity' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should close the menu",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminOrders' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminInvoices' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminSlip' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminDeliverySlip' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminCarts' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminCustomers' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminAddresses' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminCustomerThreads' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminOrderMessage' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminReturn' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminModulesSf' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminThemesParent' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminParentMailTheme' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminCmsContent' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminModulesPositions' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminImages' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminLinkWidget' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminCarriers' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminShipping' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminPayment' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminPaymentPreferences' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminParentLocalization' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminParentCountries' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminParentTaxes' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminTranslations' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminParentPreferences' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminParentOrderPreferences' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminPPreferences' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminParentCustomerPreferences' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminParentStores' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminParentMeta' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminParentSearchConf' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminInformation' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminPerformance' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminAdminPreferences' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminEmails' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminImport' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminParentEmployees' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminParentRequestSql' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminLogs' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminWebservice' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminFeatureFlag' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check that the child menu '#subtab-AdminParentSecurity' is displayed and works",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check the menu in mobile context",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Left menu",
+          "title": "should check the menu in desktop context",
+          "error": "AssertionError: expected false to equal true",
+          "file": "campaigns/functional/BO/15_header/01_leftMenu.ts",
+          "line": 119
+        },
+        {
+          "suite": "BO - Header : Quick access links > Check quick access links",
+          "title": "should login in BO",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Dashboard • PrestaShop'",
+          "file": "campaigns/functional/BO/15_header/02_quickAccess.ts",
+          "line": 51
+        },
+        {
+          "suite": "BO - Header : Quick access links > Check quick access links",
+          "title": "should check 'Catalog evaluation' link from Quick access",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "campaigns/functional/BO/15_header/02_quickAccess.ts",
+          "line": 74
+        },
+        {
+          "suite": "BO - Header : Quick access links > Check quick access links",
+          "title": "should check 'Installed modules' link from Quick access",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "campaigns/functional/BO/15_header/02_quickAccess.ts",
+          "line": 74
+        },
+        {
+          "suite": "BO - Header : Quick access links > Check quick access links",
+          "title": "should check 'New category' link from Quick access",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "campaigns/functional/BO/15_header/02_quickAccess.ts",
+          "line": 74
+        },
+        {
+          "suite": "BO - Header : Quick access links > Check quick access links",
+          "title": "should check 'New product' link from Quick access",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "campaigns/functional/BO/15_header/02_quickAccess.ts",
+          "line": 66
+        },
+        {
+          "suite": "BO - Header : Quick access links > Check quick access links",
+          "title": "should check 'Orders' link from Quick access",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "campaigns/functional/BO/15_header/02_quickAccess.ts",
+          "line": 74
+        },
+        {
+          "suite": "BO - Header : Quick access links > Check quick access links",
+          "title": "should check 'New voucher' link from Quick access",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "campaigns/functional/BO/15_header/02_quickAccess.ts",
+          "line": 74
+        },
+        {
+          "suite": "BO - Header : Quick access links > Check quick access links",
+          "title": "should remove the last link 'New voucher' from Quick access",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "campaigns/functional/BO/15_header/02_quickAccess.ts",
+          "line": 85
+        },
+        {
+          "suite": "BO - Header : Quick access links > Check quick access links",
+          "title": "should reload, try to add the current page with an empty name and check the inline error",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Quick access links > Check quick access links",
+          "title": "should refresh the page and add current page to Quick access",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Quick access links > Check quick access links",
+          "title": "should go to 'Manage quick access' page",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "campaigns/functional/BO/15_header/02_quickAccess.ts",
+          "line": 112
+        },
+        {
+          "suite": "BO - Header : Quick access links > Check quick access links",
+          "title": "should go to 'Add new quick access' page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/15_header/02_quickAccess.ts",
+          "line": 121
+        },
+        {
+          "suite": "BO - Header : Quick access links > Check quick access links",
+          "title": "should create new quick access link",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/15_header/02_quickAccess.ts",
+          "line": 130
+        },
+        {
+          "suite": "BO - Header : Quick access links > Check quick access links",
+          "title": "should check the new link from Quick access",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "campaigns/functional/BO/15_header/02_quickAccess.ts",
+          "line": 137
+        },
+        {
+          "suite": "BO - Header : Quick access links > Check quick access links",
+          "title": "should go to 'Manage quick access' page",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "campaigns/functional/BO/15_header/02_quickAccess.ts",
+          "line": 151
+        },
+        {
+          "suite": "BO - Header : Quick access links > Check quick access links",
+          "title": "should filter quick access table by link name",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/15_header/02_quickAccess.ts",
+          "line": 160
+        },
+        {
+          "suite": "BO - Header : Quick access links > Check quick access links",
+          "title": "should delete the created quick access link by bulk actions",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/15_header/02_quickAccess.ts",
+          "line": 169
+        },
+        {
+          "suite": "BO - Header : Quick access links > Check quick access links",
+          "title": "should reset the filter",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Quick access links > Check quick access links",
+          "title": "should delete all quick access link by bulk actions",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/15_header/02_quickAccess.ts",
+          "line": 185
+        },
+        {
+          "suite": "BO - Header : Quick access links > Check quick access links",
+          "title": "should return to dashboard page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/15_header/02_quickAccess.ts",
+          "line": 192
+        },
+        {
+          "suite": "BO - Header : Search bar",
+          "title": "should login in BO",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Dashboard • PrestaShop'",
+          "file": "campaigns/functional/BO/15_header/03_searchBar.ts",
+          "line": 36
+        },
+        {
+          "suite": "BO - Header : Search bar",
+          "title": "should search for \"orders\"",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/15_header/03_searchBar.ts",
+          "line": 42
+        },
+        {
+          "suite": "BO - Header : Search bar",
+          "title": "should check results for \"orders\"",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/15_header/03_searchBar.ts",
+          "line": 51
+        },
+        {
+          "suite": "BO - Header : Search bar",
+          "title": "should search for \"John Doe\"",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/15_header/03_searchBar.ts",
+          "line": 73
+        },
+        {
+          "suite": "BO - Header : Search bar",
+          "title": "should check results for \"John Doe\"",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/15_header/03_searchBar.ts",
+          "line": 82
+        },
+        {
+          "suite": "BO - Header : View My Shop",
+          "title": "should login in BO",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Dashboard • PrestaShop'",
+          "file": "campaigns/functional/BO/15_header/05_viewMyShop.ts",
+          "line": 42
+        },
+        {
+          "suite": "BO - Header : View My Shop",
+          "title": "should click on View my shop",
+          "error": "page.waitForEvent: Timeout 30000ms exceeded while waiting for event \"popup\"",
+          "file": "campaigns/functional/BO/15_header/05_viewMyShop.ts",
+          "line": 48
+        },
+        {
+          "suite": "BO - Header : My profile > PRE-TEST: Create employee",
+          "title": "should login in BO",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Dashboard • PrestaShop'",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Header : My profile > PRE-TEST: Create employee",
+          "title": "should go to 'Advanced Parameters > Team' page",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : My profile > PRE-TEST: Create employee",
+          "title": "should reset all filters and get number of employees",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : My profile > PRE-TEST: Create employee",
+          "title": "should go to add new employee page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : My profile > PRE-TEST: Create employee",
+          "title": "should create employee and check result",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : My profile > PRE-TEST: Set permissions to a profile",
+          "title": "should login in BO",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Dashboard • PrestaShop'",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Header : My profile > PRE-TEST: Set permissions to a profile",
+          "title": "should go to 'Advanced Parameters > Team' page",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : My profile > PRE-TEST: Set permissions to a profile",
+          "title": "should go to 'Permissions' tab",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : My profile > PRE-TEST: Set permissions to a profile",
+          "title": "should click on the defined profile",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/versions/develop/pages/BO/advancedParameters/team/permissions.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : My profile > PRE-TEST: Set permissions to a profile",
+          "title": "should set the permission all on the AdminEmployees",
+          "error": "locator.isChecked: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : My profile > PRE-TEST: Set permissions to a profile",
+          "title": "should set the permission all on the AdminParentEmployees",
+          "error": "locator.isChecked: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : My profile > Go to employee page",
+          "title": "should login by new employee account",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Products'",
+          "file": "campaigns/functional/BO/15_header/07_myProfile.ts",
+          "line": 73
+        },
+        {
+          "suite": "BO - Header : My profile > Go to employee page",
+          "title": "should go to 'Your profile' page",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Header : My profile > Edit the profile",
+          "title": "should update firstname and lastname with invalid values and check error message",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/15_header/07_myProfile.ts",
+          "line": 94
+        },
+        {
+          "suite": "BO - Header : My profile > Edit the profile",
+          "title": "should update with valid firstname and invalid lastname and check error message",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/15_header/07_myProfile.ts",
+          "line": 111
+        },
+        {
+          "suite": "BO - Header : My profile > Edit the profile",
+          "title": "should update firstname and lastname with valid values",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/15_header/07_myProfile.ts",
+          "line": 129
+        },
+        {
+          "suite": "BO - Header : My profile > Edit the profile",
+          "title": "should upload an invalid format image and check error message",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/15_header/07_myProfile.ts",
+          "line": 150
+        },
+        {
+          "suite": "BO - Header : My profile > Edit the profile",
+          "title": "should upload a valid format image",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/15_header/07_myProfile.ts",
+          "line": 165
+        },
+        {
+          "suite": "BO - Header : My profile > Edit the profile",
+          "title": "should enable Gravatar",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/15_header/07_myProfile.ts",
+          "line": 180
+        },
+        {
+          "suite": "BO - Header : My profile > Edit the profile",
+          "title": "should update all others fields",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/15_header/07_myProfile.ts",
+          "line": 202
+        },
+        {
+          "suite": "BO - Header : My profile > Edit the profile",
+          "title": "should logout from BO",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Header : My profile > Edit the profile",
+          "title": "should check the password and the default page",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Credit slips • PrestaShop'",
+          "file": "campaigns/functional/BO/15_header/07_myProfile.ts",
+          "line": 224
+        },
+        {
+          "suite": "BO - Header : My profile > Edit the profile",
+          "title": "should reset the language",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Header : My profile > Delete the account and check error",
+          "title": "should go to 'Advanced Parameters > Team' page",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : My profile > Delete the account and check error",
+          "title": "should filter list by email",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/15_header/07_myProfile.ts",
+          "line": 258
+        },
+        {
+          "suite": "BO - Header : My profile > Delete the account and check error",
+          "title": "should delete employee and check error message",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/15_header/07_myProfile.ts",
+          "line": 267
+        },
+        {
+          "suite": "BO - Header : My profile > POST-TEST: Delete employee",
+          "title": "should login in BO",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Dashboard • PrestaShop'",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Header : My profile > POST-TEST: Delete employee",
+          "title": "should go to 'Advanced Parameters > Team' page",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : My profile > POST-TEST: Delete employee",
+          "title": "should filter list of employees by email",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : My profile > POST-TEST: Delete employee",
+          "title": "should delete employee",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : My profile > POST-TEST: Delete employee",
+          "title": "should reset filter and check the number of employees",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Check notifications > Send message from FO then check the notification in BO",
+          "title": "should login in BO",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Dashboard • PrestaShop'",
+          "file": "campaigns/functional/BO/15_header/08_checkNotifications.ts",
+          "line": 101
+        },
+        {
+          "suite": "BO - Header : Check notifications > Send message from FO then check the notification in BO",
+          "title": "should check notifications number",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Check notifications > Send message from FO then check the notification in BO",
+          "title": "should click on notifications icon",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "campaigns/functional/BO/15_header/08_checkNotifications.ts",
+          "line": 114
+        },
+        {
+          "suite": "BO - Header : Check notifications > Send message from FO then check the notification in BO",
+          "title": "should refresh the page and check the notifications number",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Check notifications > Send message from FO then check the notification in BO",
+          "title": "should view my shop",
+          "error": "page.waitForEvent: Timeout 30000ms exceeded while waiting for event \"popup\"",
+          "file": "campaigns/functional/BO/15_header/08_checkNotifications.ts",
+          "line": 133
+        },
+        {
+          "suite": "BO - Header : Check notifications > Send message from FO then check the notification in BO",
+          "title": "should go to login page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Header : Check notifications > Send message from FO then check the notification in BO",
+          "title": "should sign in with default customer",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/15_header/08_checkNotifications.ts",
+          "line": 152
+        },
+        {
+          "suite": "BO - Header : Check notifications > Send message from FO then check the notification in BO",
+          "title": "should go to order history page",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/15_header/08_checkNotifications.ts",
+          "line": 161
+        },
+        {
+          "suite": "BO - Header : Check notifications > Send message from FO then check the notification in BO",
+          "title": "Go to order details and send message",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/15_header/08_checkNotifications.ts",
+          "line": 171
+        },
+        {
+          "suite": "BO - Header : Check notifications > Send message from FO then check the notification in BO",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'reload')",
+          "file": "campaigns/functional/BO/15_header/08_checkNotifications.ts",
+          "line": 183
+        },
+        {
+          "suite": "BO - Header : Check notifications > Send message from FO then check the notification in BO",
+          "title": "should check notifications number",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForTimeout')",
+          "file": "campaigns/functional/BO/15_header/08_checkNotifications.ts",
+          "line": 192
+        },
+        {
+          "suite": "BO - Header : Check notifications > Send message from FO then check the notification in BO",
+          "title": "should click on notifications icon",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/15_header/08_checkNotifications.ts",
+          "line": 199
+        },
+        {
+          "suite": "BO - Header : Check notifications > Send message from FO then check the notification in BO",
+          "title": "should click on Messages tab",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/15_header/08_checkNotifications.ts",
+          "line": 206
+        },
+        {
+          "suite": "BO - Header : Check notifications > Send message from FO then check the notification in BO",
+          "title": "should click on the first notification and check that the messages table is opened",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/15_header/08_checkNotifications.ts",
+          "line": 215
+        },
+        {
+          "suite": "BO - Header : Check notifications > Check customers and orders notifications in BO",
+          "title": "should click on notifications icon",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/15_header/08_checkNotifications.ts",
+          "line": 229
+        },
+        {
+          "suite": "BO - Header : Check notifications > Check customers and orders notifications in BO",
+          "title": "should check notifications number",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForTimeout')",
+          "file": "campaigns/functional/BO/15_header/08_checkNotifications.ts",
+          "line": 238
+        },
+        {
+          "suite": "BO - Header : Check notifications > Check customers and orders notifications in BO",
+          "title": "should click on the first notification in orders tab",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/15_header/08_checkNotifications.ts",
+          "line": 245
+        },
+        {
+          "suite": "BO - Header : Check notifications > Check customers and orders notifications in BO",
+          "title": "should click on customers tab",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/15_header/08_checkNotifications.ts",
+          "line": 254
+        },
+        {
+          "suite": "BO - Header : Check notifications > Check customers and orders notifications in BO",
+          "title": "should click on the first notification and check that the customers table is opened",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/15_header/08_checkNotifications.ts",
+          "line": 265
+        }
+      ],
+      "test_counts": {
+        "passing": 13,
+        "failing": 167,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:international:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-11T10:06:58Z",
+      "completed_at": "2026-12-11T15:08:43Z",
+      "duration_s": 18105,
+      "failure_kind": "none",
+      "job_id": 149899023021,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015/job/149899023021"
+    },
+    {
+      "campaign": "functional:BO:international:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-11T10:06:58Z",
+      "completed_at": "2026-12-11T15:08:43Z",
+      "duration_s": 18105,
+      "failure_kind": "none",
+      "job_id": 149899023118,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015/job/149899023118"
+    },
+    {
+      "campaign": "functional:BO:international:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-11T10:06:58Z",
+      "completed_at": "2026-12-11T15:08:43Z",
+      "duration_s": 18105,
+      "failure_kind": "none",
+      "job_id": 149899022753,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015/job/149899022753"
+    },
+    {
+      "campaign": "functional:BO:login",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-11T10:06:58Z",
+      "completed_at": "2026-12-11T15:08:42Z",
+      "duration_s": 18104,
+      "failure_kind": "none",
+      "job_id": 149899022046,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015/job/149899022046"
+    },
+    {
+      "campaign": "functional:BO:modules",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-11T10:06:58Z",
+      "completed_at": "2026-12-11T15:08:43Z",
+      "duration_s": 18105,
+      "failure_kind": "none",
+      "job_id": 149899023009,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015/job/149899023009"
+    },
+    {
+      "campaign": "functional:BO:orders:01-create-orders",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-11T10:06:58Z",
+      "completed_at": "2026-12-11T15:08:43Z",
+      "duration_s": 18105,
+      "failure_kind": "none",
+      "job_id": 149899021619,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015/job/149899021619"
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-11T14:10:41Z",
+      "completed_at": "2026-12-11T15:08:57Z",
+      "duration_s": 3496,
+      "failure_kind": "none",
+      "job_id": 149899018269,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015/job/149899018269"
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-11T10:06:58Z",
+      "completed_at": "2026-12-11T15:08:43Z",
+      "duration_s": 18105,
+      "failure_kind": "none",
+      "job_id": 149899022240,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015/job/149899022240"
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-11T10:06:58Z",
+      "completed_at": "2026-12-11T15:08:43Z",
+      "duration_s": 18105,
+      "failure_kind": "none",
+      "job_id": 149899022395,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015/job/149899022395"
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-11T14:53:17Z",
+      "completed_at": "2026-12-11T15:08:57Z",
+      "duration_s": 940,
+      "failure_kind": "none",
+      "job_id": 149899018738,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015/job/149899018738"
+    },
+    {
+      "campaign": "functional:BO:payment",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-11T10:06:58Z",
+      "completed_at": "2026-12-11T15:08:43Z",
+      "duration_s": 18105,
+      "failure_kind": "none",
+      "job_id": 149899021457,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015/job/149899021457"
+    },
+    {
+      "campaign": "functional:BO:shipping",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-11T10:06:58Z",
+      "completed_at": "2026-12-11T15:08:43Z",
+      "duration_s": 18105,
+      "failure_kind": "none",
+      "job_id": 149899023062,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015/job/149899023062"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-11T14:51:23Z",
+      "completed_at": "2026-12-11T15:08:57Z",
+      "duration_s": 1054,
+      "failure_kind": "none",
+      "job_id": 149899018338,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015/job/149899018338"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-11T13:03:15Z",
+      "completed_at": "2026-12-11T15:08:57Z",
+      "duration_s": 7542,
+      "failure_kind": "none",
+      "job_id": 149899017869,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015/job/149899017869"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:05-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-11T10:06:58Z",
+      "completed_at": "2026-12-11T15:08:43Z",
+      "duration_s": 18105,
+      "failure_kind": "none",
+      "job_id": 149899022648,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015/job/149899022648"
+    },
+    {
+      "campaign": "functional:FO:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-11T10:06:58Z",
+      "completed_at": "2026-12-11T15:08:43Z",
+      "duration_s": 18105,
+      "failure_kind": "none",
+      "job_id": 149899022967,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015/job/149899022967"
+    },
+    {
+      "campaign": "functional:FO:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-11T10:06:58Z",
+      "completed_at": "2026-12-11T15:08:43Z",
+      "duration_s": 18105,
+      "failure_kind": "none",
+      "job_id": 149899021477,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015/job/149899021477"
+    },
+    {
+      "campaign": "functional:FO:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-11T10:06:58Z",
+      "completed_at": "2026-12-11T15:08:43Z",
+      "duration_s": 18105,
+      "failure_kind": "none",
+      "job_id": 149899022821,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015/job/149899022821"
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-11T13:32:17Z",
+      "completed_at": "2026-12-11T15:08:57Z",
+      "duration_s": 5800,
+      "failure_kind": "none",
+      "job_id": 149899018059,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015/job/149899018059"
+    },
+    {
+      "campaign": "functional:FO:classic:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-11T10:06:58Z",
+      "completed_at": "2026-12-11T15:08:43Z",
+      "duration_s": 18105,
+      "failure_kind": "none",
+      "job_id": 149899023344,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015/job/149899023344"
+    },
+    {
+      "campaign": "functional:FO:classic:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-11T14:03:54Z",
+      "completed_at": "2026-12-11T15:08:57Z",
+      "duration_s": 3903,
+      "failure_kind": "none",
+      "job_id": 149899018325,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015/job/149899018325"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-11T13:53:58Z",
+      "completed_at": "2026-12-11T15:08:57Z",
+      "duration_s": 4499,
+      "failure_kind": "none",
+      "job_id": 149899018273,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015/job/149899018273"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-11T10:06:58Z",
+      "completed_at": "2026-12-11T15:08:43Z",
+      "duration_s": 18105,
+      "failure_kind": "none",
+      "job_id": 149899022716,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015/job/149899022716"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-11T15:04:10Z",
+      "completed_at": "2026-12-11T15:08:57Z",
+      "duration_s": 287,
+      "failure_kind": "none",
+      "job_id": 149899018312,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015/job/149899018312"
+    },
+    {
+      "campaign": "functional:productV2",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-11T10:06:58Z",
+      "completed_at": "2026-12-11T15:08:43Z",
+      "duration_s": 18105,
+      "failure_kind": "none",
+      "job_id": 149899022383,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015/job/149899022383"
+    },
+    {
+      "campaign": "functional:WS",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-11T10:06:58Z",
+      "completed_at": "2026-12-11T15:08:44Z",
+      "duration_s": 18106,
+      "failure_kind": "none",
+      "job_id": 149899022000,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015/job/149899022000"
+    },
+    {
+      "campaign": "modules:01-09",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-11T10:06:58Z",
+      "completed_at": "2026-12-11T15:08:44Z",
+      "duration_s": 18106,
+      "failure_kind": "none",
+      "job_id": 149899021240,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015/job/149899021240"
+    },
+    {
+      "campaign": "modules:10-19",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-11T10:06:58Z",
+      "completed_at": "2026-12-11T15:08:44Z",
+      "duration_s": 18106,
+      "failure_kind": "none",
+      "job_id": 149899022616,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015/job/149899022616"
+    },
+    {
+      "campaign": "modules:20-29",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-11T10:06:58Z",
+      "completed_at": "2026-12-11T15:08:44Z",
+      "duration_s": 18106,
+      "failure_kind": "none",
+      "job_id": 149899021728,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015/job/149899021728"
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-11T10:06:58Z",
+      "completed_at": "2026-12-11T15:08:44Z",
+      "duration_s": 18106,
+      "failure_kind": "none",
+      "job_id": 149899022126,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015/job/149899022126"
+    },
+    {
+      "campaign": "regression",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-11T10:06:58Z",
+      "completed_at": "2026-12-11T15:08:44Z",
+      "duration_s": 18106,
+      "failure_kind": "none",
+      "job_id": 149899021622,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015/job/149899021622"
+    },
+    {
+      "campaign": "sanity",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-11T10:02:11Z",
+      "completed_at": "2026-12-11T10:35:55Z",
+      "duration_s": 2024,
+      "failure_kind": "test",
+      "job_id": 149896339258,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015/job/149896339258",
+      "failing_tests": [
+        {
+          "suite": "Install Prestashop",
+          "title": "should installation step 'Install theme' be finished",
+          "error": "Fail to finish the step Install theme",
+          "file": "campaigns/sanity/01_installShop/01_installShop.ts",
+          "line": 211
+        },
+        {
+          "suite": "Install Prestashop",
+          "title": "should installation step 'Install fixtures' be finished",
+          "error": "Fail to finish the step Install fixtures",
+          "file": "campaigns/sanity/01_installShop/01_installShop.ts",
+          "line": 211
+        },
+        {
+          "suite": "Install Prestashop",
+          "title": "should installation step 'Post installation scripts' be finished",
+          "error": "Fail to finish the step Post installation scripts",
+          "file": "campaigns/sanity/01_installShop/01_installShop.ts",
+          "line": 211
+        },
+        {
+          "suite": "Install Prestashop",
+          "title": "should installation be successful",
+          "error": "AssertionError: expected false to equal true",
+          "file": "campaigns/sanity/01_installShop/01_installShop.ts",
+          "line": 219
+        },
+        {
+          "suite": "Install Prestashop",
+          "title": "should go to FO and check that Prestashop logo exists",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/sanity/01_installShop/01_installShop.ts",
+          "line": 228
+        },
+        {
+          "suite": "BO - Orders - Orders : Filter the Orders table by ID, REFERENCE, STATUS",
+          "title": "should reset all filters and get number of orders",
+          "error": "AssertionError: expected +0 to be above +0",
+          "file": "campaigns/sanity/02_ordersBO/01_filterOrders.ts",
+          "line": 65
+        },
+        {
+          "suite": "BO - Orders - Orders : Filter the Orders table by ID, REFERENCE, STATUS",
+          "title": "should filter the Orders table by 'id_order' and check the result",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Orders - Orders : Filter the Orders table by ID, REFERENCE, STATUS",
+          "title": "should filter the Orders table by 'reference' and check the result",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Orders - Orders : Filter the Orders table by ID, REFERENCE, STATUS",
+          "title": "should filter the Orders table by 'osname' and check the result",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Orders - Orders : Edit Order BO",
+          "title": "should go to the first order page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/sanity/02_ordersBO/02_editOrder.ts",
+          "line": 66
+        },
+        {
+          "suite": "BO - Orders - Orders : Edit Order BO",
+          "title": "should modify the product quantity and check the validation",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Orders - Orders : Edit Order BO",
+          "title": "should modify the order status and check the validation",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "campaigns/sanity/02_ordersBO/02_editOrder.ts",
+          "line": 82
+        },
+        {
+          "suite": "BO - Catalog - Products : Filter in Products Page > Filter products table by : ID, Name, Reference, Category, Price, Quantity and Status",
+          "title": "should get number of products",
+          "error": "AssertionError: expected +0 to be above +0",
+          "file": "campaigns/sanity/03_productsBO/01_filterProducts.ts",
+          "line": 68
+        },
+        {
+          "suite": "BO - Catalog - Products : Filter in Products Page > Filter products table by : ID, Name, Reference, Category, Price, Quantity and Status",
+          "title": "should filter list by 'id_product' and check result",
+          "error": "locator.fill: Timeout 30000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/01_filterProducts.ts",
+          "line": 132
+        },
+        {
+          "suite": "BO - Catalog - Products : Filter in Products Page > Filter products table by : ID, Name, Reference, Category, Price, Quantity and Status",
+          "title": "should filter list by 'product_name' and check result",
+          "error": "locator.fill: Timeout 30000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/01_filterProducts.ts",
+          "line": 132
+        },
+        {
+          "suite": "BO - Catalog - Products : Filter in Products Page > Filter products table by : ID, Name, Reference, Category, Price, Quantity and Status",
+          "title": "should filter list by 'reference' and check result",
+          "error": "locator.fill: Timeout 30000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/01_filterProducts.ts",
+          "line": 132
+        },
+        {
+          "suite": "BO - Catalog - Products : Filter in Products Page > Filter products table by : ID, Name, Reference, Category, Price, Quantity and Status",
+          "title": "should filter list by 'category' and check result",
+          "error": "locator.fill: Timeout 30000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/01_filterProducts.ts",
+          "line": 132
+        },
+        {
+          "suite": "BO - Catalog - Products : Filter in Products Page > Filter products table by : ID, Name, Reference, Category, Price, Quantity and Status",
+          "title": "should filter list by 'price' and check result",
+          "error": "locator.fill: Timeout 30000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/01_filterProducts.ts",
+          "line": 132
+        },
+        {
+          "suite": "BO - Catalog - Products : Filter in Products Page > Filter products table by : ID, Name, Reference, Category, Price, Quantity and Status",
+          "title": "should filter list by 'quantity' and check result",
+          "error": "locator.fill: Timeout 30000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/01_filterProducts.ts",
+          "line": 132
+        },
+        {
+          "suite": "BO - Catalog - Products : Filter in Products Page > Filter products table by : ID, Name, Reference, Category, Price, Quantity and Status",
+          "title": "should filter list by 'active' and check result",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/01_filterProducts.ts",
+          "line": 132
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Create product",
+          "title": "should create standard product",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Create product",
+          "title": "should check that the save button is changed to 'Save and publish'",
+          "error": "AssertionError: expected 'Save' to equal 'Save and publish'",
+          "file": "campaigns/sanity/03_productsBO/02_CRUDStandardProduct.ts",
+          "line": 114
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Create product",
+          "title": "should preview product",
+          "error": "page.waitForEvent: Timeout 30000ms exceeded while waiting for event \"popup\"",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Create product",
+          "title": "should check all product information",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/02_CRUDStandardProduct.ts",
+          "line": 132
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Create product",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'title')",
+          "file": "campaigns/sanity/03_productsBO/02_CRUDStandardProduct.ts",
+          "line": 147
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Edit product",
+          "title": "should edit the created product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/sanity/03_productsBO/02_CRUDStandardProduct.ts",
+          "line": 156
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Edit product",
+          "title": "should preview product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/sanity/03_productsBO/02_CRUDStandardProduct.ts",
+          "line": 164
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Edit product",
+          "title": "should check all product information",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/sanity/03_productsBO/02_CRUDStandardProduct.ts",
+          "line": 177
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Edit product",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'close')",
+          "file": "campaigns/sanity/03_productsBO/02_CRUDStandardProduct.ts",
+          "line": 189
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD standard product > Delete product",
+          "title": "should delete product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/sanity/03_productsBO/02_CRUDStandardProduct.ts",
+          "line": 200
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Create product",
+          "title": "should create product",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Create product",
+          "title": "should check that the save button is changed to 'Save and publish'",
+          "error": "AssertionError: expected 'Save' to equal 'Save and publish'",
+          "file": "campaigns/sanity/03_productsBO/03_CRUDProductWithCombinations.ts",
+          "line": 126
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Create product",
+          "title": "should create combinations and check generate combinations button",
+          "error": "AssertionError: expected 'Generate combinations' to equal 'Generate 4 combinations'",
+          "file": "campaigns/sanity/03_productsBO/03_CRUDProductWithCombinations.ts",
+          "line": 136
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Create product",
+          "title": "should click on generate combinations button",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Create product",
+          "title": "should check that combinations generation modal is closed",
+          "error": "AssertionError: expected false to equal true",
+          "file": "campaigns/sanity/03_productsBO/03_CRUDProductWithCombinations.ts",
+          "line": 150
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Create product",
+          "title": "should save the product",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/03_CRUDProductWithCombinations.ts",
+          "line": 156
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Create product",
+          "title": "should preview product",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Create product",
+          "title": "should check all product information",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/03_CRUDProductWithCombinations.ts",
+          "line": 175
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Create product",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'title')",
+          "file": "campaigns/sanity/03_productsBO/03_CRUDProductWithCombinations.ts",
+          "line": 198
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Edit product",
+          "title": "should edit the created product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/sanity/03_productsBO/03_CRUDProductWithCombinations.ts",
+          "line": 207
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Edit product",
+          "title": "should add combinations and check generate combinations button",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/sanity/03_productsBO/03_CRUDProductWithCombinations.ts",
+          "line": 214
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Edit product",
+          "title": "should click on generate combinations button",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/sanity/03_productsBO/03_CRUDProductWithCombinations.ts",
+          "line": 224
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Edit product",
+          "title": "should check that combinations generation modal is closed",
+          "error": "AssertionError: expected false to equal true",
+          "file": "campaigns/sanity/03_productsBO/03_CRUDProductWithCombinations.ts",
+          "line": 232
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Edit product",
+          "title": "should save the product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "campaigns/sanity/03_productsBO/03_CRUDProductWithCombinations.ts",
+          "line": 238
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Edit product",
+          "title": "should preview product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/sanity/03_productsBO/03_CRUDProductWithCombinations.ts",
+          "line": 246
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Edit product",
+          "title": "should check all product information",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/sanity/03_productsBO/03_CRUDProductWithCombinations.ts",
+          "line": 257
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Edit product",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'close')",
+          "file": "campaigns/sanity/03_productsBO/03_CRUDProductWithCombinations.ts",
+          "line": 276
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Delete product",
+          "title": "should delete product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/sanity/03_productsBO/03_CRUDProductWithCombinations.ts",
+          "line": 287
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > Create product",
+          "title": "should create virtual product",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > Create product",
+          "title": "should check that the save button is changed to 'Save and publish'",
+          "error": "AssertionError: expected 'Save' to equal 'Save and publish'",
+          "file": "campaigns/sanity/03_productsBO/04_CRUDVirtualProduct.ts",
+          "line": 115
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > Create product",
+          "title": "should preview product",
+          "error": "page.waitForEvent: Timeout 30000ms exceeded while waiting for event \"popup\"",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > Create product",
+          "title": "should check all product information",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/04_CRUDVirtualProduct.ts",
+          "line": 133
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > Create product",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'title')",
+          "file": "campaigns/sanity/03_productsBO/04_CRUDVirtualProduct.ts",
+          "line": 148
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > Edit product",
+          "title": "should edit the created product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/sanity/03_productsBO/04_CRUDVirtualProduct.ts",
+          "line": 157
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > Edit product",
+          "title": "should preview product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/sanity/03_productsBO/04_CRUDVirtualProduct.ts",
+          "line": 165
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > Edit product",
+          "title": "should check all product information",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/sanity/03_productsBO/04_CRUDVirtualProduct.ts",
+          "line": 178
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > Edit product",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'close')",
+          "file": "campaigns/sanity/03_productsBO/04_CRUDVirtualProduct.ts",
+          "line": 190
+        },
+        {
+          "suite": "BO - Catalog - Products : CRUD virtual product > Delete product",
+          "title": "should delete product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/sanity/03_productsBO/04_CRUDVirtualProduct.ts",
+          "line": 201
+        },
+        {
+          "suite": "BO - Catalog - Products : Delete product > Create product",
+          "title": "should create standard product",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Products : Delete product > Delete product",
+          "title": "should click on 'Go to catalog' button",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/05_deleteProduct.ts",
+          "line": 111
+        },
+        {
+          "suite": "BO - Catalog - Products : Delete product > Delete product",
+          "title": "should filter list by 'Reference' and check result",
+          "error": "locator.fill: Timeout 30000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/05_deleteProduct.ts",
+          "line": 120
+        },
+        {
+          "suite": "BO - Catalog - Products : Delete product > Delete product",
+          "title": "should click on delete product button",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/05_deleteProduct.ts",
+          "line": 132
+        },
+        {
+          "suite": "BO - Catalog - Products : Delete product > Delete product",
+          "title": "should delete product",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/05_deleteProduct.ts",
+          "line": 139
+        },
+        {
+          "suite": "BO - Catalog - Products : Delete product > Delete product",
+          "title": "should reset filter",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Products : Delete products with bulk actions > Create first product",
+          "title": "should create standard product",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Products : Delete products with bulk actions > Create second product",
+          "title": "should click on 'New product' button and check new product modal",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : Delete products with bulk actions > Create second product",
+          "title": "should choose 'Standard product'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/06_deleteProductsWithBulkActions.ts",
+          "line": 129
+        },
+        {
+          "suite": "BO - Catalog - Products : Delete products with bulk actions > Create second product",
+          "title": "should create product",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Products : Delete products with bulk actions > Bulk delete created products",
+          "title": "should click on 'Go to catalog' button",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/06_deleteProductsWithBulkActions.ts",
+          "line": 149
+        },
+        {
+          "suite": "BO - Catalog - Products : Delete products with bulk actions > Bulk delete created products",
+          "title": "should filter list by 'Name' and check result",
+          "error": "locator.fill: Timeout 30000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/06_deleteProductsWithBulkActions.ts",
+          "line": 158
+        },
+        {
+          "suite": "BO - Catalog - Products : Delete products with bulk actions > Bulk delete created products",
+          "title": "should select the 2 products",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/06_deleteProductsWithBulkActions.ts",
+          "line": 170
+        },
+        {
+          "suite": "BO - Catalog - Products : Delete products with bulk actions > Bulk delete created products",
+          "title": "should click on bulk actions button",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/06_deleteProductsWithBulkActions.ts",
+          "line": 177
+        },
+        {
+          "suite": "BO - Catalog - Products : Delete products with bulk actions > Bulk delete created products",
+          "title": "should bulk delete products",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/06_deleteProductsWithBulkActions.ts",
+          "line": 184
+        },
+        {
+          "suite": "BO - Catalog - Products : Delete products with bulk actions > Bulk delete created products",
+          "title": "should close progress modal",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "campaigns/sanity/03_productsBO/06_deleteProductsWithBulkActions.ts",
+          "line": 191
+        },
+        {
+          "suite": "BO - Catalog - Products : Delete products with bulk actions > Bulk delete created products",
+          "title": "should reset filter",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "FO - Catalog : Filter Products by categories in Home page > Catalog FO: Filter products from catalog",
+          "title": "should check and get the products number",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/sanity/04_catalogFO/01_filterProducts.ts",
+          "line": 49
+        },
+        {
+          "suite": "FO - Catalog : Filter Products by categories in Home page > Catalog FO: Filter products from catalog",
+          "title": "should filter products by the category 'Accessories' and check result",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "FO - Catalog : Filter Products by categories in Home page > Catalog FO: Filter products from catalog",
+          "title": "should filter products by the subcategory 'Stationery' and check result",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "FO - Catalog : Check the Product page > Catalog FO: Check products from catalog",
+          "title": "should go to the first product page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/sanity/04_catalogFO/02_checkProduct.ts",
+          "line": 48
+        },
+        {
+          "suite": "FO - Catalog : Check the Product page > Catalog FO: Check products from catalog",
+          "title": "should check the product page",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/sanity/04_catalogFO/02_checkProduct.ts",
+          "line": 57
+        },
+        {
+          "suite": "FO - Cart : Check Cart in FO > Cart FO: edit check cart",
+          "title": "should go to the first product page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/sanity/05_cartFO/01_editCheckCart.ts",
+          "line": 54
+        },
+        {
+          "suite": "FO - Cart : Check Cart in FO > Cart FO: edit check cart",
+          "title": "should add product to cart and check that the number of products was updated in cart header",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "FO - Cart : Check Cart in FO > Cart FO: edit check cart",
+          "title": "should go to the second product page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/sanity/05_cartFO/01_editCheckCart.ts",
+          "line": 81
+        },
+        {
+          "suite": "FO - Cart : Check Cart in FO > Cart FO: edit check cart",
+          "title": "should add product to cart and check that the number of products was updated in cart header",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "FO - Cart : Check Cart in FO > Cart FO: edit check cart",
+          "title": "should check the first product details",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/sanity/05_cartFO/01_editCheckCart.ts",
+          "line": 100
+        },
+        {
+          "suite": "FO - Cart : Check Cart in FO > Cart FO: edit check cart",
+          "title": "should check the second product details",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/sanity/05_cartFO/01_editCheckCart.ts",
+          "line": 111
+        },
+        {
+          "suite": "FO - Cart : Check Cart in FO > Cart FO: edit check cart",
+          "title": "should get the ATI price",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "FO - Cart : Check Cart in FO > Cart FO: edit check cart",
+          "title": "should get the product number and check that is equal to 2",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "FO - Cart : Check Cart in FO > Cart FO: edit check cart",
+          "title": "should edit the quantity of the first product ordered",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/sanity/05_cartFO/01_editCheckCart.ts",
+          "line": 140
+        },
+        {
+          "suite": "FO - Cart : Check Cart in FO > Cart FO: edit check cart",
+          "title": "should edit the quantity of the second product ordered",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/sanity/05_cartFO/01_editCheckCart.ts",
+          "line": 154
+        },
+        {
+          "suite": "BO - Checkout : Order a product and check order confirmation",
+          "title": "should sign In in FO with default account",
+          "error": "Customer is not connected in FO",
+          "file": "campaigns/sanity/06_checkoutFO/01_orderProduct.ts",
+          "line": 64
+        },
+        {
+          "suite": "BO - Checkout : Order a product and check order confirmation",
+          "title": "should quick view the first product",
+          "error": "locator.hover: Timeout 30000ms exceeded.",
+          "file": "campaigns/sanity/06_checkoutFO/01_orderProduct.ts",
+          "line": 83
+        },
+        {
+          "suite": "BO - Checkout : Order a product and check order confirmation",
+          "title": "should add first product to cart and Proceed to checkout",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/sanity/06_checkoutFO/01_orderProduct.ts",
+          "line": 92
+        },
+        {
+          "suite": "BO - Checkout : Order a product and check order confirmation",
+          "title": "should check the cart details",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/sanity/06_checkoutFO/01_orderProduct.ts",
+          "line": 102
+        },
+        {
+          "suite": "BO - Checkout : Order a product and check order confirmation",
+          "title": "should proceed to checkout and check Step Address",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/sanity/06_checkoutFO/01_orderProduct.ts",
+          "line": 113
+        },
+        {
+          "suite": "BO - Checkout : Order a product and check order confirmation",
+          "title": "should validate Step Address and go to Delivery Step",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/sanity/06_checkoutFO/01_orderProduct.ts",
+          "line": 128
+        },
+        {
+          "suite": "BO - Checkout : Order a product and check order confirmation",
+          "title": "should validate Step Delivery and go to Payment Step",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/sanity/06_checkoutFO/01_orderProduct.ts",
+          "line": 135
+        },
+        {
+          "suite": "BO - Checkout : Order a product and check order confirmation",
+          "title": "should Pay by back wire and confirm order",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 68,
+        "failing": 98,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "sanity:productV2",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-11T10:06:58Z",
+      "completed_at": "2026-12-11T15:08:44Z",
+      "duration_s": 18106,
+      "failure_kind": "none",
+      "job_id": 149899021228,
+      "job_url": "https://github.com/YanLieb/ga.tests.ui.pr/actions/runs/48759757015/job/149899021228"
+    }
+  ]
+}
