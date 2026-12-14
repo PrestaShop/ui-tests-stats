@@ -2,8 +2,8 @@ name: Statistics tool tests
 
 # Unit tests for tools/stats, the puller behind the UI test statistics dashboard.
 #
-# Scoped to its own paths: this repository exists to run PrestaShop UI test campaigns, and
-# a pull request that only touches those workflows has no reason to pay for this.
+# Scoped to its own paths: a pull request that only touches the documentation has no reason
+# to pay for this.
 #
 # The suite is offline. It runs against recorded API responses and real job logs committed
 # under tools/stats/fixtures, so it needs no token, no network and no rate limit.

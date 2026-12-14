@@ -85,7 +85,7 @@ export class GitHub {
     const h: Record<string, string> = {
       accept: 'application/vnd.github+json',
       'x-github-api-version': '2022-11-28',
-      'user-agent': 'ga.tests.ui.pr-stats',
+      'user-agent': 'ui-tests-stats',
       ...extra,
     };
     if (this.token) h.authorization = `Bearer ${this.token}`;

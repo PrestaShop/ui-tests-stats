@@ -1,6 +1,6 @@
 # UI test campaign statistics
 
-**→ [build.prestashop-project.org/ga.tests.ui.pr](https://build.prestashop-project.org/ga.tests.ui.pr/)**
+**→ [build.prestashop-project.org/ui-tests-stats](https://build.prestashop-project.org/ui-tests-stats/)**
 
 Finds the flaky campaigns: which ones fail, how often a retry rescues them, and across how
 many unrelated pull requests. Covers every fork, not just runs started by the core team.
@@ -12,8 +12,8 @@ push results to a central store. GitHub's own Actions metrics and third-party fl
 services have the same blind spot, since they only see repositories inside the organisation.
 
 Code lives on the default branch. Data and the dashboard live on the orphan `stats` branch,
-so the forks of this repository carry none of it: `data/` is the collector's store, one JSON
-file per run, and `docs/` is the published page that GitHub Pages serves.
+so a clone of the code carries none of it: `data/` is the collector's store, one JSON file
+per run, and `docs/` is the published page that GitHub Pages serves.
 
 ## What it looks like
 
@@ -364,7 +364,7 @@ exist yet**, and the `stats` branch is created by the first successful collectio
    the site's `data/` directly on top of the collector's own `data/` store.
 
    The site then answers on the organisation's verified domain,
-   <https://build.prestashop-project.org/ga.tests.ui.pr/>. The `prestashop.github.io` form
+   <https://build.prestashop-project.org/ui-tests-stats/>. The `prestashop.github.io` form
    redirects there, so either works, but that is the one to link to.
 
 4. **Drain the backlog.** About 1800 runs at roughly 4.4 API requests each, so about 8000

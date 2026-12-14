@@ -1,6 +1,6 @@
 name: UI test statistics
 
-# Collects the results of every UI test campaign run through this repository and its forks,
+# Collects the results of every UI test campaign run through ga.tests.ui.pr and its forks,
 # and publishes flaky-test statistics to GitHub Pages.
 #
 # Nothing is added to the test workflows themselves: everything is read back from the
@@ -9,7 +9,7 @@ name: UI test statistics
 # anywhere central).
 #
 # Code lives on the default branch, data and the dashboard live on the orphan `stats`
-# branch, so the forks of this repository carry none of it.
+# branch, so a clone of the code carries none of it.
 #
 # Reading the backlog: the first invocations have ~1800 runs queued and process `max_runs`
 # of them each, so run this manually a few times (or just wait for the daily schedule to
@@ -42,7 +42,7 @@ jobs:
   collect:
     name: Collect campaign results and rebuild the dashboard
     # Forks inherit this file; it must do nothing there.
-    if: github.repository == 'PrestaShop/ga.tests.ui.pr'
+    if: github.repository == 'PrestaShop/ui-tests-stats'
     runs-on: ubuntu-latest
     timeout-minutes: 60
 
