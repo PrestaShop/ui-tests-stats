@@ -1,0 +1,195 @@
+{
+  "repo": "mattgoud/ga.tests.ui.pr",
+  "owner": "mattgoud",
+  "run_id": 49356614853,
+  "run_number": 12,
+  "run_attempt": 1,
+  "workflow": "pr_test_single_campaign.yml",
+  "status": "completed",
+  "conclusion": "failure",
+  "created_at": "2026-12-14T18:09:17Z",
+  "updated_at": "2026-12-14T18:23:27Z",
+  "html_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/49356614853",
+  "is_security": false,
+  "aborted": false,
+  "final": false,
+  "pr_number": null,
+  "db": null,
+  "branch_key": "unknown",
+  "branch_key_source": "none",
+  "base_branch": null,
+  "ps_version": null,
+  "raw_job_rows": 4,
+  "unclassified_job_names": [
+    "Run sanity campaign"
+  ],
+  "executions": [
+    {
+      "campaign": "functional:BO:login",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-14T18:13:45Z",
+      "completed_at": "2026-12-14T18:23:26Z",
+      "duration_s": 581,
+      "failure_kind": "test",
+      "job_id": 151895332296,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/49356614853/job/151895332296",
+      "failing_tests": [
+        {
+          "suite": "BO - Login : Password reminder > PRE-TEST: Setup SMTP config",
+          "title": "should login in BO",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Dashboard • PrestaShop'",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Login : Password reminder > PRE-TEST: Setup SMTP config",
+          "title": "should go to 'Advanced Parameters > E-mail' page",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Login : Password reminder > PRE-TEST: Setup SMTP config",
+          "title": "should fill the smtp parameters form fields",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/versions/develop/pages/BO/advancedParameters/email.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Login : Password reminder > Go to BO and create a new employee",
+          "title": "should login in BO",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Dashboard • PrestaShop'",
+          "file": "campaigns/functional/BO/00_login/01_passwordReminder.ts",
+          "line": 79
+        },
+        {
+          "suite": "BO - Login : Password reminder > Go to BO and create a new employee",
+          "title": "should go to 'Advanced Parameters > Team' page",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Login : Password reminder > Go to BO and create a new employee",
+          "title": "should reset all filters and get number of employees",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Login : Password reminder > Go to BO and create a new employee",
+          "title": "should go to add new employee page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/00_login/01_passwordReminder.ts",
+          "line": 105
+        },
+        {
+          "suite": "BO - Login : Password reminder > Go to BO and create a new employee",
+          "title": "should create employee and check result",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/00_login/01_passwordReminder.ts",
+          "line": 114
+        },
+        {
+          "suite": "BO - Login : Password reminder > Go to BO and create a new employee",
+          "title": "should logout from BO",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Login : Password reminder > Go to BO login page and use password reminder link",
+          "title": "should check if reset password mail is in mailbox",
+          "error": "TypeError: Cannot read properties of undefined (reading 'subject')",
+          "file": "campaigns/functional/BO/00_login/01_passwordReminder.ts",
+          "line": 150
+        },
+        {
+          "suite": "BO - Login : Password reminder > Go to BO and delete previously created employee",
+          "title": "should login in BO",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Dashboard • PrestaShop'",
+          "file": "campaigns/functional/BO/00_login/01_passwordReminder.ts",
+          "line": 162
+        },
+        {
+          "suite": "BO - Login : Password reminder > Go to BO and delete previously created employee",
+          "title": "should go to 'Advanced Parameters > Team' page",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Login : Password reminder > Go to BO and delete previously created employee",
+          "title": "should filter list of employees by email",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/00_login/01_passwordReminder.ts",
+          "line": 181
+        },
+        {
+          "suite": "BO - Login : Password reminder > Go to BO and delete previously created employee",
+          "title": "should delete employee",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/00_login/01_passwordReminder.ts",
+          "line": 195
+        },
+        {
+          "suite": "BO - Login : Password reminder > Go to BO and delete previously created employee",
+          "title": "should reset filter and check the number of employees",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Login : Password reminder > POST-TEST: Reset SMTP config",
+          "title": "should login in BO",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Dashboard • PrestaShop'",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Login : Password reminder > POST-TEST: Reset SMTP config",
+          "title": "should go to 'Advanced Parameters > E-mail' page",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Login : Password reminder > POST-TEST: Reset SMTP config",
+          "title": "should reset parameters",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/versions/develop/pages/BO/advancedParameters/email.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Login : Login in BO",
+          "title": "should enter a valid credentials",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - logout : log out from BO",
+          "title": "should login in BO",
+          "error": "AssertionError: expected 'PrestaShop' to include 'Dashboard • PrestaShop'",
+          "file": "campaigns/functional/BO/00_login/03_logout.ts",
+          "line": 43
+        },
+        {
+          "suite": "BO - logout : log out from BO",
+          "title": "should logout from BO",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 16,
+        "failing": 21,
+        "pending": 0
+      }
+    }
+  ]
+}

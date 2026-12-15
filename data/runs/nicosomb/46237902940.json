@@ -1,0 +1,4247 @@
+{
+  "repo": "nicosomb/ga.tests.ui.pr",
+  "owner": "nicosomb",
+  "run_id": 46237902940,
+  "run_number": 269,
+  "run_attempt": 9,
+  "workflow": "pr_test_one.yml",
+  "status": "completed",
+  "conclusion": "failure",
+  "created_at": "2026-11-29T07:25:06Z",
+  "updated_at": "2026-11-30T21:10:07Z",
+  "html_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940",
+  "is_security": false,
+  "aborted": false,
+  "final": true,
+  "pr_number": 43681,
+  "db": "mysql",
+  "branch_key": "9.2.x",
+  "branch_key_source": "resolved-log",
+  "base_branch": "9.2.x",
+  "ps_version": "9.2.2",
+  "raw_job_rows": 414,
+  "executions": [
+    {
+      "campaign": "audit",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T07:25:23Z",
+      "completed_at": "2026-11-29T07:44:17Z",
+      "duration_s": 1134,
+      "failure_kind": "none",
+      "job_id": 141267961044,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141267961044"
+    },
+    {
+      "campaign": "cldr",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T07:25:23Z",
+      "completed_at": "2026-11-29T07:32:40Z",
+      "duration_s": 437,
+      "failure_kind": "none",
+      "job_id": 141267961033,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141267961033"
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T07:48:01Z",
+      "completed_at": "2026-11-29T08:32:13Z",
+      "duration_s": 2652,
+      "failure_kind": "none",
+      "job_id": 141267961003,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141267961003"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:01-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T07:44:19Z",
+      "completed_at": "2026-11-29T08:00:57Z",
+      "duration_s": 998,
+      "failure_kind": "none",
+      "job_id": 141267961145,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141267961145"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:07-10",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T07:48:44Z",
+      "completed_at": "2026-11-29T08:07:23Z",
+      "duration_s": 1119,
+      "failure_kind": "none",
+      "job_id": 141267961123,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141267961123"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:11-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T07:25:23Z",
+      "completed_at": "2026-11-29T07:32:06Z",
+      "duration_s": 403,
+      "failure_kind": "none",
+      "job_id": 141267961027,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141267961027"
+    },
+    {
+      "campaign": "functional:BO:catalog:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T07:25:24Z",
+      "completed_at": "2026-11-29T07:51:16Z",
+      "duration_s": 1552,
+      "failure_kind": "none",
+      "job_id": 141267961037,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141267961037"
+    },
+    {
+      "campaign": "functional:BO:catalog:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T07:25:26Z",
+      "completed_at": "2026-11-29T07:42:58Z",
+      "duration_s": 1052,
+      "failure_kind": "none",
+      "job_id": 141267961021,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141267961021"
+    },
+    {
+      "campaign": "functional:BO:catalog:05-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T07:32:49Z",
+      "completed_at": "2026-11-29T07:42:54Z",
+      "duration_s": 605,
+      "failure_kind": "none",
+      "job_id": 141267961057,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141267961057"
+    },
+    {
+      "campaign": "functional:BO:catalog:07-08",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T07:25:23Z",
+      "completed_at": "2026-11-29T08:15:36Z",
+      "duration_s": 3013,
+      "failure_kind": "none",
+      "job_id": 141267961034,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141267961034"
+    },
+    {
+      "campaign": "functional:BO:community",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T07:48:12Z",
+      "completed_at": "2026-11-29T07:53:23Z",
+      "duration_s": 311,
+      "failure_kind": "test",
+      "job_id": 141267961114,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141267961114",
+      "failing_tests": [
+        {
+          "suite": "BO - Wall of Fame : How to contribute",
+          "title": "should check that the 'How to contribute' section is visible",
+          "error": "The 'How to contribute' section is visible",
+          "file": "campaigns/functional/BO/16_wallOfFame/05_howToContribute.ts",
+          "line": 52
+        }
+      ],
+      "test_counts": {
+        "passing": 45,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T07:35:47Z",
+      "completed_at": "2026-11-29T07:48:42Z",
+      "duration_s": 775,
+      "failure_kind": "test",
+      "job_id": 141267961083,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141267961083",
+      "failing_tests": [
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the header of the return PDF",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 310
+        },
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the billing address in the PDF",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 317
+        },
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the return number",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 340
+        },
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the returned product details",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 350
+        }
+      ],
+      "test_counts": {
+        "passing": 325,
+        "failing": 4,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T07:37:41Z",
+      "completed_at": "2026-11-29T07:47:59Z",
+      "duration_s": 618,
+      "failure_kind": "none",
+      "job_id": 141267961013,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141267961013"
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T07:25:23Z",
+      "completed_at": "2026-11-29T07:38:37Z",
+      "duration_s": 794,
+      "failure_kind": "test",
+      "job_id": 141267961063,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141267961063",
+      "failing_tests": [
+        {
+          "suite": "BO - Customers - Outstanding : View invoice > View invoice from the outstanding page",
+          "title": "should check reference in the invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/04_customers/03_outstanding/03_viewInvoice.ts",
+          "line": 161
+        }
+      ],
+      "test_counts": {
+        "passing": 377,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:dashboard",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T07:25:23Z",
+      "completed_at": "2026-11-29T07:32:47Z",
+      "duration_s": 444,
+      "failure_kind": "none",
+      "job_id": 141267960988,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141267960988"
+    },
+    {
+      "campaign": "functional:BO:design",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T07:44:37Z",
+      "completed_at": "2026-11-29T08:05:24Z",
+      "duration_s": 1247,
+      "failure_kind": "none",
+      "job_id": 141267961117,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141267961117"
+    },
+    {
+      "campaign": "functional:BO:header",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T07:25:23Z",
+      "completed_at": "2026-11-29T07:48:10Z",
+      "duration_s": 1367,
+      "failure_kind": "none",
+      "job_id": 141267961026,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141267961026"
+    },
+    {
+      "campaign": "functional:BO:international:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T07:36:36Z",
+      "completed_at": "2026-11-29T07:48:18Z",
+      "duration_s": 702,
+      "failure_kind": "none",
+      "job_id": 141267961056,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141267961056"
+    },
+    {
+      "campaign": "functional:BO:international:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T07:25:23Z",
+      "completed_at": "2026-11-29T07:35:44Z",
+      "duration_s": 621,
+      "failure_kind": "none",
+      "job_id": 141267961061,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141267961061"
+    },
+    {
+      "campaign": "functional:BO:international:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T07:25:24Z",
+      "completed_at": "2026-11-29T07:35:16Z",
+      "duration_s": 592,
+      "failure_kind": "none",
+      "job_id": 141267961046,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141267961046"
+    },
+    {
+      "campaign": "functional:BO:login",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T07:32:09Z",
+      "completed_at": "2026-11-29T07:37:38Z",
+      "duration_s": 329,
+      "failure_kind": "none",
+      "job_id": 141267961042,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141267961042"
+    },
+    {
+      "campaign": "functional:BO:modules",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T07:38:40Z",
+      "completed_at": "2026-11-29T07:48:24Z",
+      "duration_s": 584,
+      "failure_kind": "none",
+      "job_id": 141267961100,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141267961100"
+    },
+    {
+      "campaign": "functional:BO:orders:01-create-orders",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T07:25:23Z",
+      "completed_at": "2026-11-29T07:43:58Z",
+      "duration_s": 1115,
+      "failure_kind": "none",
+      "job_id": 141267961069,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141267961069"
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T07:25:24Z",
+      "completed_at": "2026-11-29T07:42:08Z",
+      "duration_s": 1004,
+      "failure_kind": "test",
+      "job_id": 141267961012,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141267961012",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - View and edit order : Check payment Block > Click on payment accepted and check result",
+          "title": "should download the invoice and check payment method and amount",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/viewAndEditOrder/08_paymentBlock.ts",
+          "line": 507
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should download the invoice and check payment method and amount\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 514,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T07:25:23Z",
+      "completed_at": "2026-11-29T07:36:34Z",
+      "duration_s": 671,
+      "failure_kind": "test",
+      "job_id": 141267961005,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141267961005",
+      "failing_tests": [
+        {
+          "suite": "BO - orders : Update order status > Change orders status in BO then check it in FO > Change orders status to 'Payment accepted' in BO",
+          "title": "should check invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/04_updateStatus.ts",
+          "line": 178
+        }
+      ],
+      "test_counts": {
+        "passing": 324,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T07:25:23Z",
+      "completed_at": "2026-11-29T07:34:01Z",
+      "duration_s": 518,
+      "failure_kind": "test",
+      "job_id": 141267961018,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141267961018",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Invoices : Enable/Disable tax breakdown > Enable tax breakdown then check it in the invoice > Generate the invoice and check the tax breakdown",
+          "title": "should check the tax breakdown",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/02_invoices/03_invoiceOptions/02_enableDisableTaxBreakdown.ts",
+          "line": 337
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the tax breakdown\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 65,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T07:48:27Z",
+      "completed_at": "2026-11-29T08:02:16Z",
+      "duration_s": 829,
+      "failure_kind": "test",
+      "job_id": 141267961082,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141267961082",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Delivery slips : Enable/Disable product image > Enable product image in delivery slip then check the file created > Generate the delivery slip and check that there is a product image displayed",
+          "title": "should check that there is a product image displayed in the PDF File",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/04_deliverySlips/02_deliverySlipOptions/03_enableDisableProductImage.ts",
+          "line": 243
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check that there is a product image displayed in the PDF File\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 281,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:payment",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T07:48:20Z",
+      "completed_at": "2026-11-29T07:56:34Z",
+      "duration_s": 494,
+      "failure_kind": "none",
+      "job_id": 141267961048,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141267961048"
+    },
+    {
+      "campaign": "functional:BO:shipping",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T07:25:23Z",
+      "completed_at": "2026-11-29T07:43:44Z",
+      "duration_s": 1101,
+      "failure_kind": "none",
+      "job_id": 141267961070,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141267961070"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T07:34:03Z",
+      "completed_at": "2026-11-29T07:51:50Z",
+      "duration_s": 1067,
+      "failure_kind": "none",
+      "job_id": 141267961103,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141267961103"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T07:25:23Z",
+      "completed_at": "2026-11-29T07:45:11Z",
+      "duration_s": 1188,
+      "failure_kind": "none",
+      "job_id": 141267961090,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141267961090"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:05-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T07:25:24Z",
+      "completed_at": "2026-11-29T07:48:20Z",
+      "duration_s": 1376,
+      "failure_kind": "none",
+      "job_id": 141267961059,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141267961059"
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T07:35:19Z",
+      "completed_at": "2026-11-29T07:57:55Z",
+      "duration_s": 1356,
+      "failure_kind": "test",
+      "job_id": 141267961119,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141267961119",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 326
+        },
+        {
+          "suite": "FO - Account - Order details : Download invoice > Download invoice",
+          "title": "should download the invoice",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/02_orderHistory/01_orderDetails/02_downloadInvoice.ts",
+          "line": 188
+        },
+        {
+          "suite": "FO - Account - Order history : download invoice > Download invoice",
+          "title": "should download the invoice and check the invoice ID",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/02_orderHistory/03_downloadInvoice.ts",
+          "line": 182
+        },
+        {
+          "suite": "FO - Account : Check order return PDF > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the PDF Header",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 416
+        },
+        {
+          "suite": "FO - Account : Check order return PDF > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the Billing & delivery address",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 423
+        },
+        {
+          "suite": "FO - Account : Check order return PDF > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the number of returned days",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 434
+        },
+        {
+          "suite": "FO - Account : Check order return PDF > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the returned product",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 442
+        },
+        {
+          "suite": "FO - Account : Get GDPR data in PDF > Check GDPR PDF file after create customer and first login > Check GDPR data in PDF",
+          "title": "should check the date and the customer name",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/04_getGDPRDataInPDF.ts",
+          "line": 254
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the date and the customer name\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 793,
+        "failing": 9,
+        "pending": 1
+      }
+    },
+    {
+      "campaign": "functional:FO:classic:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T07:25:23Z",
+      "completed_at": "2026-11-29T07:41:01Z",
+      "duration_s": 938,
+      "failure_kind": "none",
+      "job_id": 141267961066,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141267961066"
+    },
+    {
+      "campaign": "functional:FO:classic:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T07:41:03Z",
+      "completed_at": "2026-11-29T08:35:36Z",
+      "duration_s": 3273,
+      "failure_kind": "none",
+      "job_id": 141267961091,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141267961091"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T07:46:28Z",
+      "completed_at": "2026-11-29T08:03:44Z",
+      "duration_s": 1036,
+      "failure_kind": "test",
+      "job_id": 141267961132,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141267961132",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 323
+        },
+        {
+          "suite": "FO - User account - Order history - Order details : Download invoice from order details > Download invoice",
+          "title": "should download the invoice",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/02_orderHistory/01_orderDetails/02_downloadInvoice.ts",
+          "line": 182
+        },
+        {
+          "suite": "FO - User account - Order history : Download invoice from orders list > Download invoice",
+          "title": "should download the invoice and check the invoice ID",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/02_orderHistory/03_downloadInvoice.ts",
+          "line": 176
+        },
+        {
+          "suite": "FO - User account - Merchandise Returns : Check PDF order return > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the PDF Header",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 411
+        },
+        {
+          "suite": "FO - User account - Merchandise Returns : Check PDF order return > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the Billing & delivery address",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 418
+        },
+        {
+          "suite": "FO - User account - Merchandise Returns : Check PDF order return > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the number of returned days",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 429
+        },
+        {
+          "suite": "FO - User account - Merchandise Returns : Check PDF order return > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the returned product",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 437
+        },
+        {
+          "suite": "FO - Account : Get GDPR data in PDF > Check GDPR PDF file after create customer and first login > Check GDPR data in PDF",
+          "title": "should check the date and the customer name",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/04_getGDPRDataInPDF.ts",
+          "line": 248
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the date and the customer name\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 631,
+        "failing": 9,
+        "pending": 1
+      }
+    },
+    {
+      "campaign": "functional:FO:hummingbird:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T07:42:56Z",
+      "completed_at": "2026-11-29T07:51:51Z",
+      "duration_s": 535,
+      "failure_kind": "none",
+      "job_id": 141267961097,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141267961097"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T07:48:23Z",
+      "completed_at": "2026-11-29T08:14:01Z",
+      "duration_s": 1538,
+      "failure_kind": "none",
+      "job_id": 141267961110,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141267961110"
+    },
+    {
+      "campaign": "functional:WS",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T07:42:10Z",
+      "completed_at": "2026-11-29T07:52:19Z",
+      "duration_s": 609,
+      "failure_kind": "none",
+      "job_id": 141267961107,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141267961107"
+    },
+    {
+      "campaign": "modules:01-09",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T07:32:42Z",
+      "completed_at": "2026-11-29T07:44:35Z",
+      "duration_s": 713,
+      "failure_kind": "none",
+      "job_id": 141267961108,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141267961108"
+    },
+    {
+      "campaign": "modules:10-19",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T07:44:01Z",
+      "completed_at": "2026-11-29T07:52:01Z",
+      "duration_s": 480,
+      "failure_kind": "none",
+      "job_id": 141267961115,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141267961115"
+    },
+    {
+      "campaign": "modules:20-29",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T07:25:23Z",
+      "completed_at": "2026-11-29T07:46:25Z",
+      "duration_s": 1262,
+      "failure_kind": "none",
+      "job_id": 141267961094,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141267961094"
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T07:43:00Z",
+      "completed_at": "2026-11-29T07:52:33Z",
+      "duration_s": 573,
+      "failure_kind": "test",
+      "job_id": 141267961098,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141267961098",
+      "failing_tests": [
+        {
+          "suite": "BO - Modules - GDPR: Customer activity tracking > Customer activity tracking",
+          "title": "should click on the \"PDF\" button",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/modules/37_psgdpr/02_configuration/04_customerActivityTracking.ts",
+          "line": 365
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should click on the \"PDF\" button\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 164,
+        "failing": 2,
+        "pending": 1
+      }
+    },
+    {
+      "campaign": "regression",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T07:43:47Z",
+      "completed_at": "2026-11-29T07:51:25Z",
+      "duration_s": 458,
+      "failure_kind": "none",
+      "job_id": 141267961095,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141267961095"
+    },
+    {
+      "campaign": "sanity",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T07:45:13Z",
+      "completed_at": "2026-11-29T07:54:51Z",
+      "duration_s": 578,
+      "failure_kind": "none",
+      "job_id": 141267961150,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141267961150"
+    },
+    {
+      "campaign": "functional:BO:community",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T08:35:49Z",
+      "completed_at": "2026-11-29T08:43:03Z",
+      "duration_s": 434,
+      "failure_kind": "none",
+      "job_id": 141284887762,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141284887762"
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T08:35:49Z",
+      "completed_at": "2026-11-29T08:47:56Z",
+      "duration_s": 727,
+      "failure_kind": "test",
+      "job_id": 141284887755,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141284887755",
+      "failing_tests": [
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the header of the return PDF",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 310
+        },
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the billing address in the PDF",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 317
+        },
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the return number",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 340
+        },
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the returned product details",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 350
+        }
+      ],
+      "test_counts": {
+        "passing": 325,
+        "failing": 4,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T08:35:49Z",
+      "completed_at": "2026-11-29T08:48:11Z",
+      "duration_s": 742,
+      "failure_kind": "test",
+      "job_id": 141284887740,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141284887740",
+      "failing_tests": [
+        {
+          "suite": "BO - Customers - Outstanding : View invoice > View invoice from the outstanding page",
+          "title": "should check reference in the invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/04_customers/03_outstanding/03_viewInvoice.ts",
+          "line": 161
+        }
+      ],
+      "test_counts": {
+        "passing": 377,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T08:35:50Z",
+      "completed_at": "2026-11-29T08:53:31Z",
+      "duration_s": 1061,
+      "failure_kind": "test",
+      "job_id": 141284887760,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141284887760",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - View and edit order : Check payment Block > Click on payment accepted and check result",
+          "title": "should download the invoice and check payment method and amount",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/viewAndEditOrder/08_paymentBlock.ts",
+          "line": 507
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should download the invoice and check payment method and amount\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 514,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T08:35:49Z",
+      "completed_at": "2026-11-29T08:47:45Z",
+      "duration_s": 716,
+      "failure_kind": "test",
+      "job_id": 141284887753,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141284887753",
+      "failing_tests": [
+        {
+          "suite": "BO - orders : Update order status > Change orders status in BO then check it in FO > Change orders status to 'Payment accepted' in BO",
+          "title": "should check invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/04_updateStatus.ts",
+          "line": 178
+        }
+      ],
+      "test_counts": {
+        "passing": 324,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T08:35:49Z",
+      "completed_at": "2026-11-29T08:42:48Z",
+      "duration_s": 419,
+      "failure_kind": "test",
+      "job_id": 141284887756,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141284887756",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Invoices : Enable/Disable tax breakdown > Enable tax breakdown then check it in the invoice > Generate the invoice and check the tax breakdown",
+          "title": "should check the tax breakdown",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/02_invoices/03_invoiceOptions/02_enableDisableTaxBreakdown.ts",
+          "line": 337
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the tax breakdown\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 65,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T08:35:49Z",
+      "completed_at": "2026-11-29T08:48:29Z",
+      "duration_s": 760,
+      "failure_kind": "test",
+      "job_id": 141284887715,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141284887715",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Delivery slips : Enable/Disable product image > Enable product image in delivery slip then check the file created > Generate the delivery slip and check that there is a product image displayed",
+          "title": "should check that there is a product image displayed in the PDF File",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/04_deliverySlips/02_deliverySlipOptions/03_enableDisableProductImage.ts",
+          "line": 243
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check that there is a product image displayed in the PDF File\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 281,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T08:35:49Z",
+      "completed_at": "2026-11-29T09:03:28Z",
+      "duration_s": 1659,
+      "failure_kind": "test",
+      "job_id": 141284887801,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141284887801",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 326
+        },
+        {
+          "suite": "FO - Account - Order details : Download invoice > Download invoice",
+          "title": "should download the invoice",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/02_orderHistory/01_orderDetails/02_downloadInvoice.ts",
+          "line": 188
+        },
+        {
+          "suite": "FO - Account - Order history : download invoice > Download invoice",
+          "title": "should download the invoice and check the invoice ID",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/02_orderHistory/03_downloadInvoice.ts",
+          "line": 182
+        },
+        {
+          "suite": "FO - Account : Check order return PDF > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the PDF Header",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 416
+        },
+        {
+          "suite": "FO - Account : Check order return PDF > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the Billing & delivery address",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 423
+        },
+        {
+          "suite": "FO - Account : Check order return PDF > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the number of returned days",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 434
+        },
+        {
+          "suite": "FO - Account : Check order return PDF > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the returned product",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 442
+        },
+        {
+          "suite": "FO - Account : Get GDPR data in PDF > Check GDPR PDF file after create customer and first login > Check GDPR data in PDF",
+          "title": "should check the date and the customer name",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/04_getGDPRDataInPDF.ts",
+          "line": 254
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the date and the customer name\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 793,
+        "failing": 9,
+        "pending": 1
+      }
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T08:35:49Z",
+      "completed_at": "2026-11-29T08:51:21Z",
+      "duration_s": 932,
+      "failure_kind": "test",
+      "job_id": 141284887764,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141284887764",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 323
+        },
+        {
+          "suite": "FO - User account - Order history - Order details : Download invoice from order details > Download invoice",
+          "title": "should download the invoice",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/02_orderHistory/01_orderDetails/02_downloadInvoice.ts",
+          "line": 182
+        },
+        {
+          "suite": "FO - User account - Order history : Download invoice from orders list > Download invoice",
+          "title": "should download the invoice and check the invoice ID",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/02_orderHistory/03_downloadInvoice.ts",
+          "line": 176
+        },
+        {
+          "suite": "FO - User account - Merchandise Returns : Check PDF order return > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the PDF Header",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 411
+        },
+        {
+          "suite": "FO - User account - Merchandise Returns : Check PDF order return > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the Billing & delivery address",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 418
+        },
+        {
+          "suite": "FO - User account - Merchandise Returns : Check PDF order return > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the number of returned days",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 429
+        },
+        {
+          "suite": "FO - User account - Merchandise Returns : Check PDF order return > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the returned product",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 437
+        },
+        {
+          "suite": "FO - Account : Get GDPR data in PDF > Check GDPR PDF file after create customer and first login > Check GDPR data in PDF",
+          "title": "should check the date and the customer name",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/04_getGDPRDataInPDF.ts",
+          "line": 248
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the date and the customer name\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 631,
+        "failing": 9,
+        "pending": 1
+      }
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T08:35:49Z",
+      "completed_at": "2026-11-29T08:47:40Z",
+      "duration_s": 711,
+      "failure_kind": "test",
+      "job_id": 141284887787,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141284887787",
+      "failing_tests": [
+        {
+          "suite": "BO - Modules - GDPR: Customer activity tracking > Customer activity tracking",
+          "title": "should click on the \"PDF\" button",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/modules/37_psgdpr/02_configuration/04_customerActivityTracking.ts",
+          "line": 365
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should click on the \"PDF\" button\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 164,
+        "failing": 2,
+        "pending": 1
+      }
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T09:03:44Z",
+      "completed_at": "2026-11-29T09:14:35Z",
+      "duration_s": 651,
+      "failure_kind": "test",
+      "job_id": 141291684438,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141291684438",
+      "failing_tests": [
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the header of the return PDF",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 310
+        },
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the billing address in the PDF",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 317
+        },
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the return number",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 340
+        },
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the returned product details",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 350
+        }
+      ],
+      "test_counts": {
+        "passing": 325,
+        "failing": 4,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T09:03:45Z",
+      "completed_at": "2026-11-29T09:16:11Z",
+      "duration_s": 746,
+      "failure_kind": "test",
+      "job_id": 141291684363,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141291684363",
+      "failing_tests": [
+        {
+          "suite": "BO - Customers - Outstanding : View invoice > View invoice from the outstanding page",
+          "title": "should check reference in the invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/04_customers/03_outstanding/03_viewInvoice.ts",
+          "line": 161
+        }
+      ],
+      "test_counts": {
+        "passing": 377,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T09:03:44Z",
+      "completed_at": "2026-11-29T09:20:04Z",
+      "duration_s": 980,
+      "failure_kind": "test",
+      "job_id": 141291684400,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141291684400",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - View and edit order : Check payment Block > Click on payment accepted and check result",
+          "title": "should download the invoice and check payment method and amount",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/viewAndEditOrder/08_paymentBlock.ts",
+          "line": 507
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should download the invoice and check payment method and amount\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 514,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T09:03:44Z",
+      "completed_at": "2026-11-29T09:14:51Z",
+      "duration_s": 667,
+      "failure_kind": "test",
+      "job_id": 141291684359,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141291684359",
+      "failing_tests": [
+        {
+          "suite": "BO - orders : Update order status > Change orders status in BO then check it in FO > Change orders status to 'Payment accepted' in BO",
+          "title": "should check invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/04_updateStatus.ts",
+          "line": 178
+        }
+      ],
+      "test_counts": {
+        "passing": 324,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T09:03:44Z",
+      "completed_at": "2026-11-29T09:10:59Z",
+      "duration_s": 435,
+      "failure_kind": "test",
+      "job_id": 141291684411,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141291684411",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Invoices : Enable/Disable tax breakdown > Enable tax breakdown then check it in the invoice > Generate the invoice and check the tax breakdown",
+          "title": "should check the tax breakdown",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/02_invoices/03_invoiceOptions/02_enableDisableTaxBreakdown.ts",
+          "line": 337
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the tax breakdown\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 65,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T09:03:45Z",
+      "completed_at": "2026-11-29T09:16:23Z",
+      "duration_s": 758,
+      "failure_kind": "test",
+      "job_id": 141291684370,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141291684370",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Delivery slips : Enable/Disable product image > Enable product image in delivery slip then check the file created > Generate the delivery slip and check that there is a product image displayed",
+          "title": "should check that there is a product image displayed in the PDF File",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/04_deliverySlips/02_deliverySlipOptions/03_enableDisableProductImage.ts",
+          "line": 243
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check that there is a product image displayed in the PDF File\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 281,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T09:03:45Z",
+      "completed_at": "2026-11-29T09:28:24Z",
+      "duration_s": 1479,
+      "failure_kind": "test",
+      "job_id": 141291684500,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141291684500",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 326
+        },
+        {
+          "suite": "FO - Account - Order details : Download invoice > Download invoice",
+          "title": "should download the invoice",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/02_orderHistory/01_orderDetails/02_downloadInvoice.ts",
+          "line": 188
+        },
+        {
+          "suite": "FO - Account - Order history : download invoice > Download invoice",
+          "title": "should download the invoice and check the invoice ID",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/02_orderHistory/03_downloadInvoice.ts",
+          "line": 182
+        },
+        {
+          "suite": "FO - Account : Check order return PDF > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the PDF Header",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 416
+        },
+        {
+          "suite": "FO - Account : Check order return PDF > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the Billing & delivery address",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 423
+        },
+        {
+          "suite": "FO - Account : Check order return PDF > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the number of returned days",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 434
+        },
+        {
+          "suite": "FO - Account : Check order return PDF > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the returned product",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 442
+        },
+        {
+          "suite": "FO - Account : Get GDPR data in PDF > Check GDPR PDF file after create customer and first login > Check GDPR data in PDF",
+          "title": "should check the date and the customer name",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/04_getGDPRDataInPDF.ts",
+          "line": 254
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the date and the customer name\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 793,
+        "failing": 9,
+        "pending": 1
+      }
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T09:03:45Z",
+      "completed_at": "2026-11-29T09:21:45Z",
+      "duration_s": 1080,
+      "failure_kind": "test",
+      "job_id": 141291684416,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141291684416",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 323
+        },
+        {
+          "suite": "FO - User account - Order history - Order details : Download invoice from order details > Download invoice",
+          "title": "should download the invoice",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/02_orderHistory/01_orderDetails/02_downloadInvoice.ts",
+          "line": 182
+        },
+        {
+          "suite": "FO - User account - Order history : Download invoice from orders list > Download invoice",
+          "title": "should download the invoice and check the invoice ID",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/02_orderHistory/03_downloadInvoice.ts",
+          "line": 176
+        },
+        {
+          "suite": "FO - User account - Merchandise Returns : Check PDF order return > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the PDF Header",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 411
+        },
+        {
+          "suite": "FO - User account - Merchandise Returns : Check PDF order return > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the Billing & delivery address",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 418
+        },
+        {
+          "suite": "FO - User account - Merchandise Returns : Check PDF order return > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the number of returned days",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 429
+        },
+        {
+          "suite": "FO - User account - Merchandise Returns : Check PDF order return > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the returned product",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 437
+        },
+        {
+          "suite": "FO - Account : Get GDPR data in PDF > Check GDPR PDF file after create customer and first login > Check GDPR data in PDF",
+          "title": "should check the date and the customer name",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/04_getGDPRDataInPDF.ts",
+          "line": 248
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the date and the customer name\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 631,
+        "failing": 9,
+        "pending": 1
+      }
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T09:03:44Z",
+      "completed_at": "2026-11-29T09:13:08Z",
+      "duration_s": 564,
+      "failure_kind": "test",
+      "job_id": 141291684423,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141291684423",
+      "failing_tests": [
+        {
+          "suite": "BO - Modules - GDPR: Customer activity tracking > Customer activity tracking",
+          "title": "should click on the \"PDF\" button",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/modules/37_psgdpr/02_configuration/04_customerActivityTracking.ts",
+          "line": 365
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should click on the \"PDF\" button\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 164,
+        "failing": 2,
+        "pending": 1
+      }
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T09:28:40Z",
+      "completed_at": "2026-11-29T09:39:40Z",
+      "duration_s": 660,
+      "failure_kind": "test",
+      "job_id": 141298118567,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141298118567",
+      "failing_tests": [
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the header of the return PDF",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 310
+        },
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the billing address in the PDF",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 317
+        },
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the return number",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 340
+        },
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the returned product details",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 350
+        }
+      ],
+      "test_counts": {
+        "passing": 325,
+        "failing": 4,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T09:28:39Z",
+      "completed_at": "2026-11-29T09:43:20Z",
+      "duration_s": 881,
+      "failure_kind": "test",
+      "job_id": 141298118548,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141298118548",
+      "failing_tests": [
+        {
+          "suite": "BO - Customers - Outstanding : View invoice > View invoice from the outstanding page",
+          "title": "should check reference in the invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/04_customers/03_outstanding/03_viewInvoice.ts",
+          "line": 161
+        }
+      ],
+      "test_counts": {
+        "passing": 377,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T09:28:40Z",
+      "completed_at": "2026-11-29T09:45:58Z",
+      "duration_s": 1038,
+      "failure_kind": "test",
+      "job_id": 141298118553,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141298118553",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - View and edit order : Check payment Block > Click on payment accepted and check result",
+          "title": "should download the invoice and check payment method and amount",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/viewAndEditOrder/08_paymentBlock.ts",
+          "line": 507
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should download the invoice and check payment method and amount\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 514,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T09:28:40Z",
+      "completed_at": "2026-11-29T09:42:01Z",
+      "duration_s": 801,
+      "failure_kind": "test",
+      "job_id": 141298118564,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141298118564",
+      "failing_tests": [
+        {
+          "suite": "BO - orders : Update order status > Change orders status in BO then check it in FO > Change orders status to 'Payment accepted' in BO",
+          "title": "should check invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/04_updateStatus.ts",
+          "line": 178
+        },
+        {
+          "suite": "BO - Orders : Bulk open on new tab > Open on new tab by bulk actions",
+          "title": "should check the first opened order page",
+          "error": "AssertionError: expected 'account_box Mrs. Ronnie Gutmann View details Customer' to include 'Mr.'",
+          "file": "campaigns/functional/BO/02_orders/01_orders/06_bulkOpenInNewTab.ts",
+          "line": 124
+        },
+        {
+          "suite": "BO - Orders : Bulk open on new tab > Open on new tab by bulk actions",
+          "title": "should check the second order page",
+          "error": "AssertionError: expected 'account_box Mr. Jovanny Watsica View details Customer' to include 'Mrs.'",
+          "file": "campaigns/functional/BO/02_orders/01_orders/06_bulkOpenInNewTab.ts",
+          "line": 143
+        }
+      ],
+      "test_counts": {
+        "passing": 322,
+        "failing": 3,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T09:28:39Z",
+      "completed_at": "2026-11-29T09:37:22Z",
+      "duration_s": 523,
+      "failure_kind": "test",
+      "job_id": 141298118538,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141298118538",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Invoices : Enable/Disable tax breakdown > Enable tax breakdown then check it in the invoice > Generate the invoice and check the tax breakdown",
+          "title": "should check the tax breakdown",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/02_invoices/03_invoiceOptions/02_enableDisableTaxBreakdown.ts",
+          "line": 337
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the tax breakdown\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 65,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T09:28:39Z",
+      "completed_at": "2026-11-29T09:42:24Z",
+      "duration_s": 825,
+      "failure_kind": "test",
+      "job_id": 141298118516,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141298118516",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Delivery slips : Enable/Disable product image > Enable product image in delivery slip then check the file created > Generate the delivery slip and check that there is a product image displayed",
+          "title": "should check that there is a product image displayed in the PDF File",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/04_deliverySlips/02_deliverySlipOptions/03_enableDisableProductImage.ts",
+          "line": 243
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check that there is a product image displayed in the PDF File\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 281,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T09:28:39Z",
+      "completed_at": "2026-11-29T09:50:10Z",
+      "duration_s": 1291,
+      "failure_kind": "test",
+      "job_id": 141298118588,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141298118588",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 326
+        },
+        {
+          "suite": "FO - Account - Order details : Download invoice > Download invoice",
+          "title": "should download the invoice",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/02_orderHistory/01_orderDetails/02_downloadInvoice.ts",
+          "line": 188
+        },
+        {
+          "suite": "FO - Account - Order history : download invoice > Download invoice",
+          "title": "should download the invoice and check the invoice ID",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/02_orderHistory/03_downloadInvoice.ts",
+          "line": 182
+        },
+        {
+          "suite": "FO - Account : Check order return PDF > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the PDF Header",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 416
+        },
+        {
+          "suite": "FO - Account : Check order return PDF > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the Billing & delivery address",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 423
+        },
+        {
+          "suite": "FO - Account : Check order return PDF > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the number of returned days",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 434
+        },
+        {
+          "suite": "FO - Account : Check order return PDF > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the returned product",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 442
+        },
+        {
+          "suite": "FO - Account : Get GDPR data in PDF > Check GDPR PDF file after create customer and first login > Check GDPR data in PDF",
+          "title": "should check the date and the customer name",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/04_getGDPRDataInPDF.ts",
+          "line": 254
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the date and the customer name\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 793,
+        "failing": 9,
+        "pending": 1
+      }
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T09:28:39Z",
+      "completed_at": "2026-11-29T09:42:45Z",
+      "duration_s": 846,
+      "failure_kind": "test",
+      "job_id": 141298118568,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141298118568",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 323
+        },
+        {
+          "suite": "FO - User account - Order history - Order details : Download invoice from order details > Download invoice",
+          "title": "should download the invoice",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/02_orderHistory/01_orderDetails/02_downloadInvoice.ts",
+          "line": 182
+        },
+        {
+          "suite": "FO - User account - Order history : Download invoice from orders list > Download invoice",
+          "title": "should download the invoice and check the invoice ID",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/02_orderHistory/03_downloadInvoice.ts",
+          "line": 176
+        },
+        {
+          "suite": "FO - User account - Merchandise Returns : Check PDF order return > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the PDF Header",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 411
+        },
+        {
+          "suite": "FO - User account - Merchandise Returns : Check PDF order return > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the Billing & delivery address",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 418
+        },
+        {
+          "suite": "FO - User account - Merchandise Returns : Check PDF order return > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the number of returned days",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 429
+        },
+        {
+          "suite": "FO - User account - Merchandise Returns : Check PDF order return > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the returned product",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 437
+        },
+        {
+          "suite": "FO - Account : Get GDPR data in PDF > Check GDPR PDF file after create customer and first login > Check GDPR data in PDF",
+          "title": "should check the date and the customer name",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/04_getGDPRDataInPDF.ts",
+          "line": 248
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the date and the customer name\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 631,
+        "failing": 9,
+        "pending": 1
+      }
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T09:28:40Z",
+      "completed_at": "2026-11-29T09:38:44Z",
+      "duration_s": 604,
+      "failure_kind": "test",
+      "job_id": 141298118541,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141298118541",
+      "failing_tests": [
+        {
+          "suite": "BO - Modules - GDPR: Customer activity tracking > Customer activity tracking",
+          "title": "should click on the \"PDF\" button",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/modules/37_psgdpr/02_configuration/04_customerActivityTracking.ts",
+          "line": 365
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should click on the \"PDF\" button\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 164,
+        "failing": 2,
+        "pending": 1
+      }
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T09:50:25Z",
+      "completed_at": "2026-11-29T10:02:48Z",
+      "duration_s": 743,
+      "failure_kind": "test",
+      "job_id": 141303782397,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141303782397",
+      "failing_tests": [
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the header of the return PDF",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 310
+        },
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the billing address in the PDF",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 317
+        },
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the return number",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 340
+        },
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the returned product details",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 350
+        }
+      ],
+      "test_counts": {
+        "passing": 325,
+        "failing": 4,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T09:50:25Z",
+      "completed_at": "2026-11-29T10:04:11Z",
+      "duration_s": 826,
+      "failure_kind": "test",
+      "job_id": 141303782389,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141303782389",
+      "failing_tests": [
+        {
+          "suite": "BO - Customers - Outstanding : View invoice > View invoice from the outstanding page",
+          "title": "should check reference in the invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/04_customers/03_outstanding/03_viewInvoice.ts",
+          "line": 161
+        }
+      ],
+      "test_counts": {
+        "passing": 377,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T09:50:24Z",
+      "completed_at": "2026-11-29T10:06:54Z",
+      "duration_s": 990,
+      "failure_kind": "test",
+      "job_id": 141303782347,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141303782347",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - View and edit order : Check product block in view order page > Check product block > Update price and quantity of the first ordered product in the list",
+          "title": "should update the price",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Orders - View and edit order : Check product block in view order page > Check product block > Check items per page > Paginate between pages",
+          "title": "should display 8 items",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/02_orders/01_orders/viewAndEditOrder/02_productBlock.ts",
+          "line": 891
+        },
+        {
+          "suite": "BO - Orders - View and edit order : Check product block in view order page > Check product block > Check items per page > Paginate between pages",
+          "title": "should click on next",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "campaigns/functional/BO/02_orders/01_orders/viewAndEditOrder/02_productBlock.ts",
+          "line": 898
+        },
+        {
+          "suite": "BO - Orders - View and edit order : Check product block in view order page > Check product block > Check items per page > Paginate between pages",
+          "title": "should click on previous",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Orders - View and edit order : Check product block in view order page > Check product block > Check items per page > Paginate between pages",
+          "title": "should display 20 items",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/02_orders/01_orders/viewAndEditOrder/02_productBlock.ts",
+          "line": 912
+        },
+        {
+          "suite": "BO - Orders - View and edit order : Check product block in view order page > Check product block > Check items per page > Paginate between pages",
+          "title": "should display 8 items",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/02_orders/01_orders/viewAndEditOrder/02_productBlock.ts",
+          "line": 919
+        },
+        {
+          "suite": "BO - Orders - View and edit order : Check payment Block > Click on payment accepted and check result",
+          "title": "should download the invoice and check payment method and amount",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/viewAndEditOrder/08_paymentBlock.ts",
+          "line": 507
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should download the invoice and check payment method and amount\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 508,
+        "failing": 8,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T09:50:25Z",
+      "completed_at": "2026-11-29T10:01:45Z",
+      "duration_s": 680,
+      "failure_kind": "test",
+      "job_id": 141303782406,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141303782406",
+      "failing_tests": [
+        {
+          "suite": "BO - orders : Update order status > Change orders status in BO then check it in FO > Change orders status to 'Payment accepted' in BO",
+          "title": "should check invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/04_updateStatus.ts",
+          "line": 178
+        }
+      ],
+      "test_counts": {
+        "passing": 324,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T09:50:24Z",
+      "completed_at": "2026-11-29T09:56:50Z",
+      "duration_s": 386,
+      "failure_kind": "test",
+      "job_id": 141303782386,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141303782386",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Invoices : Enable/Disable tax breakdown > Enable tax breakdown then check it in the invoice > Generate the invoice and check the tax breakdown",
+          "title": "should check the tax breakdown",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/02_invoices/03_invoiceOptions/02_enableDisableTaxBreakdown.ts",
+          "line": 337
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the tax breakdown\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 65,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T09:50:24Z",
+      "completed_at": "2026-11-29T10:03:36Z",
+      "duration_s": 792,
+      "failure_kind": "test",
+      "job_id": 141303782381,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141303782381",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Delivery slips : Enable/Disable product image > Enable product image in delivery slip then check the file created > Generate the delivery slip and check that there is a product image displayed",
+          "title": "should check that there is a product image displayed in the PDF File",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/04_deliverySlips/02_deliverySlipOptions/03_enableDisableProductImage.ts",
+          "line": 243
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check that there is a product image displayed in the PDF File\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 281,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T09:50:24Z",
+      "completed_at": "2026-11-29T10:12:05Z",
+      "duration_s": 1301,
+      "failure_kind": "test",
+      "job_id": 141303782357,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141303782357",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 326
+        },
+        {
+          "suite": "FO - Account - Order details : Download invoice > Download invoice",
+          "title": "should download the invoice",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/02_orderHistory/01_orderDetails/02_downloadInvoice.ts",
+          "line": 188
+        },
+        {
+          "suite": "FO - Account - Order history : download invoice > Download invoice",
+          "title": "should download the invoice and check the invoice ID",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/02_orderHistory/03_downloadInvoice.ts",
+          "line": 182
+        },
+        {
+          "suite": "FO - Account : Check order return PDF > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the PDF Header",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 416
+        },
+        {
+          "suite": "FO - Account : Check order return PDF > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the Billing & delivery address",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 423
+        },
+        {
+          "suite": "FO - Account : Check order return PDF > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the number of returned days",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 434
+        },
+        {
+          "suite": "FO - Account : Check order return PDF > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the returned product",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 442
+        },
+        {
+          "suite": "FO - Account : Get GDPR data in PDF > Check GDPR PDF file after create customer and first login > Check GDPR data in PDF",
+          "title": "should check the date and the customer name",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/04_getGDPRDataInPDF.ts",
+          "line": 254
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the date and the customer name\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 793,
+        "failing": 9,
+        "pending": 1
+      }
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T09:50:25Z",
+      "completed_at": "2026-11-29T10:04:59Z",
+      "duration_s": 874,
+      "failure_kind": "test",
+      "job_id": 141303782512,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141303782512",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 323
+        },
+        {
+          "suite": "FO - User account - Order history - Order details : Download invoice from order details > Download invoice",
+          "title": "should download the invoice",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/02_orderHistory/01_orderDetails/02_downloadInvoice.ts",
+          "line": 182
+        },
+        {
+          "suite": "FO - User account - Order history : Download invoice from orders list > Download invoice",
+          "title": "should download the invoice and check the invoice ID",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/02_orderHistory/03_downloadInvoice.ts",
+          "line": 176
+        },
+        {
+          "suite": "FO - User account - Merchandise Returns : Check PDF order return > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the PDF Header",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 411
+        },
+        {
+          "suite": "FO - User account - Merchandise Returns : Check PDF order return > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the Billing & delivery address",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 418
+        },
+        {
+          "suite": "FO - User account - Merchandise Returns : Check PDF order return > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the number of returned days",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 429
+        },
+        {
+          "suite": "FO - User account - Merchandise Returns : Check PDF order return > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the returned product",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 437
+        },
+        {
+          "suite": "FO - Account : Get GDPR data in PDF > Check GDPR PDF file after create customer and first login > Check GDPR data in PDF",
+          "title": "should check the date and the customer name",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/04_getGDPRDataInPDF.ts",
+          "line": 248
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the date and the customer name\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 631,
+        "failing": 9,
+        "pending": 1
+      }
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T09:50:24Z",
+      "completed_at": "2026-11-29T09:59:50Z",
+      "duration_s": 566,
+      "failure_kind": "test",
+      "job_id": 141303782369,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141303782369",
+      "failing_tests": [
+        {
+          "suite": "BO - Modules - GDPR: Customer activity tracking > Customer activity tracking",
+          "title": "should click on the \"PDF\" button",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/modules/37_psgdpr/02_configuration/04_customerActivityTracking.ts",
+          "line": 365
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should click on the \"PDF\" button\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 164,
+        "failing": 2,
+        "pending": 1
+      }
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T10:12:20Z",
+      "completed_at": "2026-11-29T10:23:14Z",
+      "duration_s": 654,
+      "failure_kind": "test",
+      "job_id": 141309435992,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141309435992",
+      "failing_tests": [
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the header of the return PDF",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 310
+        },
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the billing address in the PDF",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 317
+        },
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the return number",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 340
+        },
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the returned product details",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 350
+        }
+      ],
+      "test_counts": {
+        "passing": 325,
+        "failing": 4,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T10:12:20Z",
+      "completed_at": "2026-11-29T10:24:37Z",
+      "duration_s": 737,
+      "failure_kind": "test",
+      "job_id": 141309435979,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141309435979",
+      "failing_tests": [
+        {
+          "suite": "BO - Customers - Outstanding : View invoice > View invoice from the outstanding page",
+          "title": "should check reference in the invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/04_customers/03_outstanding/03_viewInvoice.ts",
+          "line": 161
+        }
+      ],
+      "test_counts": {
+        "passing": 377,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T10:12:20Z",
+      "completed_at": "2026-11-29T10:30:14Z",
+      "duration_s": 1074,
+      "failure_kind": "test",
+      "job_id": 141309435988,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141309435988",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - View and edit order : Check payment Block > Click on payment accepted and check result",
+          "title": "should download the invoice and check payment method and amount",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/viewAndEditOrder/08_paymentBlock.ts",
+          "line": 507
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should download the invoice and check payment method and amount\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 514,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T10:12:20Z",
+      "completed_at": "2026-11-29T10:22:57Z",
+      "duration_s": 637,
+      "failure_kind": "test",
+      "job_id": 141309436062,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141309436062",
+      "failing_tests": [
+        {
+          "suite": "BO - orders : Update order status > Change orders status in BO then check it in FO > Change orders status to 'Payment accepted' in BO",
+          "title": "should check invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/04_updateStatus.ts",
+          "line": 178
+        },
+        {
+          "suite": "BO - Orders : Bulk open on new tab > Open on new tab by bulk actions",
+          "title": "should check the first opened order page",
+          "error": "AssertionError: expected 'account_box Mr. Cecelia Dibbert View details Customer' to include 'Isaiah'",
+          "file": "campaigns/functional/BO/02_orders/01_orders/06_bulkOpenInNewTab.ts",
+          "line": 125
+        },
+        {
+          "suite": "BO - Orders : Bulk open on new tab > Open on new tab by bulk actions",
+          "title": "should check the second order page",
+          "error": "AssertionError: expected 'account_box Mr. Isaiah Leannon-Bogan View details Customer' to include 'Cecelia'",
+          "file": "campaigns/functional/BO/02_orders/01_orders/06_bulkOpenInNewTab.ts",
+          "line": 144
+        }
+      ],
+      "test_counts": {
+        "passing": 322,
+        "failing": 3,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T10:12:20Z",
+      "completed_at": "2026-11-29T10:20:18Z",
+      "duration_s": 478,
+      "failure_kind": "test",
+      "job_id": 141309435958,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141309435958",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Invoices : Enable/Disable tax breakdown > Enable tax breakdown then check it in the invoice > Generate the invoice and check the tax breakdown",
+          "title": "should check the tax breakdown",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/02_invoices/03_invoiceOptions/02_enableDisableTaxBreakdown.ts",
+          "line": 337
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the tax breakdown\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 65,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T10:12:20Z",
+      "completed_at": "2026-11-29T10:25:50Z",
+      "duration_s": 810,
+      "failure_kind": "test",
+      "job_id": 141309435961,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141309435961",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Delivery slips : Enable/Disable product image > Enable product image in delivery slip then check the file created > Generate the delivery slip and check that there is a product image displayed",
+          "title": "should check that there is a product image displayed in the PDF File",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/04_deliverySlips/02_deliverySlipOptions/03_enableDisableProductImage.ts",
+          "line": 243
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check that there is a product image displayed in the PDF File\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 281,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T10:12:21Z",
+      "completed_at": "2026-11-29T10:40:41Z",
+      "duration_s": 1700,
+      "failure_kind": "test",
+      "job_id": 141309435986,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141309435986",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 326
+        },
+        {
+          "suite": "FO - Account - Order details : Download invoice > Download invoice",
+          "title": "should download the invoice",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/02_orderHistory/01_orderDetails/02_downloadInvoice.ts",
+          "line": 188
+        },
+        {
+          "suite": "FO - Account - Order history : download invoice > Download invoice",
+          "title": "should download the invoice and check the invoice ID",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/02_orderHistory/03_downloadInvoice.ts",
+          "line": 182
+        },
+        {
+          "suite": "FO - Account : Check order return PDF > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the PDF Header",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 416
+        },
+        {
+          "suite": "FO - Account : Check order return PDF > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the Billing & delivery address",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 423
+        },
+        {
+          "suite": "FO - Account : Check order return PDF > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the number of returned days",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 434
+        },
+        {
+          "suite": "FO - Account : Check order return PDF > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the returned product",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 442
+        },
+        {
+          "suite": "FO - Account : Get GDPR data in PDF > Check GDPR PDF file after create customer and first login > Check GDPR data in PDF",
+          "title": "should check the date and the customer name",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/04_getGDPRDataInPDF.ts",
+          "line": 254
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the date and the customer name\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 793,
+        "failing": 9,
+        "pending": 1
+      }
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T10:12:20Z",
+      "completed_at": "2026-11-29T10:28:44Z",
+      "duration_s": 984,
+      "failure_kind": "test",
+      "job_id": 141309435976,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141309435976",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 323
+        },
+        {
+          "suite": "FO - User account - Order history - Order details : Download invoice from order details > Download invoice",
+          "title": "should download the invoice",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/02_orderHistory/01_orderDetails/02_downloadInvoice.ts",
+          "line": 182
+        },
+        {
+          "suite": "FO - User account - Order history : Download invoice from orders list > Download invoice",
+          "title": "should download the invoice and check the invoice ID",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/02_orderHistory/03_downloadInvoice.ts",
+          "line": 176
+        },
+        {
+          "suite": "FO - User account - Merchandise Returns : Check PDF order return > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the PDF Header",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 411
+        },
+        {
+          "suite": "FO - User account - Merchandise Returns : Check PDF order return > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the Billing & delivery address",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 418
+        },
+        {
+          "suite": "FO - User account - Merchandise Returns : Check PDF order return > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the number of returned days",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 429
+        },
+        {
+          "suite": "FO - User account - Merchandise Returns : Check PDF order return > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the returned product",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 437
+        },
+        {
+          "suite": "FO - Account : Get GDPR data in PDF > Check GDPR PDF file after create customer and first login > Check GDPR data in PDF",
+          "title": "should check the date and the customer name",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/04_getGDPRDataInPDF.ts",
+          "line": 248
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the date and the customer name\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 631,
+        "failing": 9,
+        "pending": 1
+      }
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T10:12:21Z",
+      "completed_at": "2026-11-29T10:25:20Z",
+      "duration_s": 779,
+      "failure_kind": "test",
+      "job_id": 141309436025,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141309436025",
+      "failing_tests": [
+        {
+          "suite": "BO - Modules - GDPR: Customer activity tracking > Customer activity tracking",
+          "title": "should click on the \"PDF\" button",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/modules/37_psgdpr/02_configuration/04_customerActivityTracking.ts",
+          "line": 365
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should click on the \"PDF\" button\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 164,
+        "failing": 2,
+        "pending": 1
+      }
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 7,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-30T06:55:09Z",
+      "completed_at": "2026-11-30T07:07:10Z",
+      "duration_s": 721,
+      "failure_kind": "test",
+      "job_id": 141677492088,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141677492088",
+      "failing_tests": [
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the header of the return PDF",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 310
+        },
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the billing address in the PDF",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 317
+        },
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the return number",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 340
+        },
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the returned product details",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 350
+        }
+      ],
+      "test_counts": {
+        "passing": 325,
+        "failing": 4,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 7,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-30T06:56:20Z",
+      "completed_at": "2026-11-30T07:10:54Z",
+      "duration_s": 874,
+      "failure_kind": "test",
+      "job_id": 141677492080,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141677492080",
+      "failing_tests": [
+        {
+          "suite": "BO - Customers - Outstanding : View invoice > View invoice from the outstanding page",
+          "title": "should check reference in the invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/04_customers/03_outstanding/03_viewInvoice.ts",
+          "line": 161
+        }
+      ],
+      "test_counts": {
+        "passing": 377,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 7,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-30T06:54:09Z",
+      "completed_at": "2026-11-30T07:10:41Z",
+      "duration_s": 992,
+      "failure_kind": "test",
+      "job_id": 141677492029,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141677492029",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - View and edit order : Check payment Block > Click on payment accepted and check result",
+          "title": "should download the invoice and check payment method and amount",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/viewAndEditOrder/08_paymentBlock.ts",
+          "line": 507
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should download the invoice and check payment method and amount\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 514,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 7,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-30T06:57:16Z",
+      "completed_at": "2026-11-30T07:09:16Z",
+      "duration_s": 720,
+      "failure_kind": "test",
+      "job_id": 141677492062,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141677492062",
+      "failing_tests": [
+        {
+          "suite": "BO - orders : Update order status > Change orders status in BO then check it in FO > Change orders status to 'Payment accepted' in BO",
+          "title": "should check invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/04_updateStatus.ts",
+          "line": 178
+        }
+      ],
+      "test_counts": {
+        "passing": 324,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 7,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-30T06:53:05Z",
+      "completed_at": "2026-11-30T07:00:26Z",
+      "duration_s": 441,
+      "failure_kind": "test",
+      "job_id": 141677492030,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141677492030",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Invoices : Enable/Disable tax breakdown > Enable tax breakdown then check it in the invoice > Generate the invoice and check the tax breakdown",
+          "title": "should check the tax breakdown",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/02_invoices/03_invoiceOptions/02_enableDisableTaxBreakdown.ts",
+          "line": 337
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the tax breakdown\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 65,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 7,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-30T06:57:44Z",
+      "completed_at": "2026-11-30T07:11:34Z",
+      "duration_s": 830,
+      "failure_kind": "test",
+      "job_id": 141677492068,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141677492068",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Delivery slips : Enable/Disable product image > Enable product image in delivery slip then check the file created > Generate the delivery slip and check that there is a product image displayed",
+          "title": "should check that there is a product image displayed in the PDF File",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/04_deliverySlips/02_deliverySlipOptions/03_enableDisableProductImage.ts",
+          "line": 243
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check that there is a product image displayed in the PDF File\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 281,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 7,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-30T06:58:37Z",
+      "completed_at": "2026-11-30T07:20:33Z",
+      "duration_s": 1316,
+      "failure_kind": "test",
+      "job_id": 141677492049,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141677492049",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 326
+        },
+        {
+          "suite": "FO - Account - Order details : Download invoice > Download invoice",
+          "title": "should download the invoice",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/02_orderHistory/01_orderDetails/02_downloadInvoice.ts",
+          "line": 188
+        },
+        {
+          "suite": "FO - Account - Order history : download invoice > Download invoice",
+          "title": "should download the invoice and check the invoice ID",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/02_orderHistory/03_downloadInvoice.ts",
+          "line": 182
+        },
+        {
+          "suite": "FO - Account : Check order return PDF > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the PDF Header",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 416
+        },
+        {
+          "suite": "FO - Account : Check order return PDF > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the Billing & delivery address",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 423
+        },
+        {
+          "suite": "FO - Account : Check order return PDF > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the number of returned days",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 434
+        },
+        {
+          "suite": "FO - Account : Check order return PDF > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the returned product",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 442
+        },
+        {
+          "suite": "FO - Account : Get GDPR data in PDF > Check GDPR PDF file after create customer and first login > Check GDPR data in PDF",
+          "title": "should check the date and the customer name",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/04_getGDPRDataInPDF.ts",
+          "line": 254
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the date and the customer name\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 793,
+        "failing": 9,
+        "pending": 1
+      }
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 7,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-30T06:55:16Z",
+      "completed_at": "2026-11-30T07:12:12Z",
+      "duration_s": 1016,
+      "failure_kind": "test",
+      "job_id": 141677492069,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141677492069",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 323
+        },
+        {
+          "suite": "FO - User account - Order history - Order details : Download invoice from order details > Download invoice",
+          "title": "should download the invoice",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/02_orderHistory/01_orderDetails/02_downloadInvoice.ts",
+          "line": 182
+        },
+        {
+          "suite": "FO - User account - Order history : Download invoice from orders list > Download invoice",
+          "title": "should download the invoice and check the invoice ID",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/02_orderHistory/03_downloadInvoice.ts",
+          "line": 176
+        },
+        {
+          "suite": "FO - User account - Merchandise Returns : Check PDF order return > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the PDF Header",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 411
+        },
+        {
+          "suite": "FO - User account - Merchandise Returns : Check PDF order return > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the Billing & delivery address",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 418
+        },
+        {
+          "suite": "FO - User account - Merchandise Returns : Check PDF order return > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the number of returned days",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 429
+        },
+        {
+          "suite": "FO - User account - Merchandise Returns : Check PDF order return > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the returned product",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 437
+        },
+        {
+          "suite": "FO - Account : Get GDPR data in PDF > Check GDPR PDF file after create customer and first login > Check GDPR data in PDF",
+          "title": "should check the date and the customer name",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/04_getGDPRDataInPDF.ts",
+          "line": 248
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the date and the customer name\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 631,
+        "failing": 9,
+        "pending": 1
+      }
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 7,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-30T06:54:19Z",
+      "completed_at": "2026-11-30T07:05:40Z",
+      "duration_s": 681,
+      "failure_kind": "test",
+      "job_id": 141677492081,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141677492081",
+      "failing_tests": [
+        {
+          "suite": "BO - Modules - GDPR: Customer activity tracking > Customer activity tracking",
+          "title": "should click on the \"PDF\" button",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/modules/37_psgdpr/02_configuration/04_customerActivityTracking.ts",
+          "line": 365
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should click on the \"PDF\" button\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 164,
+        "failing": 2,
+        "pending": 1
+      }
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 8,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-30T07:21:48Z",
+      "completed_at": "2026-11-30T07:33:55Z",
+      "duration_s": 727,
+      "failure_kind": "test",
+      "job_id": 141694359397,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141694359397",
+      "failing_tests": [
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the header of the return PDF",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 310
+        },
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the billing address in the PDF",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 317
+        },
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the return number",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 340
+        },
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the returned product details",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 350
+        }
+      ],
+      "test_counts": {
+        "passing": 325,
+        "failing": 4,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 8,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-30T07:21:48Z",
+      "completed_at": "2026-11-30T07:36:31Z",
+      "duration_s": 883,
+      "failure_kind": "test",
+      "job_id": 141694359420,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141694359420",
+      "failing_tests": [
+        {
+          "suite": "BO - Customers - Outstanding : View invoice > View invoice from the outstanding page",
+          "title": "should check reference in the invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/04_customers/03_outstanding/03_viewInvoice.ts",
+          "line": 161
+        }
+      ],
+      "test_counts": {
+        "passing": 377,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 8,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-30T07:21:48Z",
+      "completed_at": "2026-11-30T07:40:10Z",
+      "duration_s": 1102,
+      "failure_kind": "test",
+      "job_id": 141694359370,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141694359370",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - View and edit order : Check payment Block > Click on payment accepted and check result",
+          "title": "should download the invoice and check payment method and amount",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/viewAndEditOrder/08_paymentBlock.ts",
+          "line": 507
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should download the invoice and check payment method and amount\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 514,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 8,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-30T07:21:48Z",
+      "completed_at": "2026-11-30T07:35:25Z",
+      "duration_s": 817,
+      "failure_kind": "test",
+      "job_id": 141694359401,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141694359401",
+      "failing_tests": [
+        {
+          "suite": "BO - orders : Update order status > Change orders status in BO then check it in FO > Change orders status to 'Payment accepted' in BO",
+          "title": "should check invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/04_updateStatus.ts",
+          "line": 178
+        },
+        {
+          "suite": "BO - Orders : Bulk open on new tab > Open on new tab by bulk actions",
+          "title": "should check the second order page",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/02_orders/01_orders/06_bulkOpenInNewTab.ts",
+          "line": 142
+        }
+      ],
+      "test_counts": {
+        "passing": 323,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 8,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-30T07:21:48Z",
+      "completed_at": "2026-11-30T07:28:30Z",
+      "duration_s": 402,
+      "failure_kind": "test",
+      "job_id": 141694359461,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141694359461",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Invoices : Enable/Disable tax breakdown > Enable tax breakdown then check it in the invoice > Generate the invoice and check the tax breakdown",
+          "title": "should check the tax breakdown",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/02_invoices/03_invoiceOptions/02_enableDisableTaxBreakdown.ts",
+          "line": 337
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the tax breakdown\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 65,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 8,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-30T07:21:48Z",
+      "completed_at": "2026-11-30T07:33:42Z",
+      "duration_s": 714,
+      "failure_kind": "test",
+      "job_id": 141694359428,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141694359428",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Credit slips : Sort (by ID, Date and OrderID) and Pagination of Credit Slips > Create Credit slip n°5",
+          "title": "should check the existence of the Credit slip document",
+          "error": "AssertionError: expected 'Delivery slip' to equal 'Credit slip'",
+          "file": "campaigns/functional/BO/02_orders/03_creditSlips/02_sortAndPaginationCreditSlips.ts",
+          "line": 150
+        },
+        {
+          "suite": "BO - Orders - Credit slips : Sort (by ID, Date and OrderID) and Pagination of Credit Slips > Create Credit slip n°9",
+          "title": "should check the existence of the Credit slip document",
+          "error": "AssertionError: expected 'Delivery slip' to equal 'Credit slip'",
+          "file": "campaigns/functional/BO/02_orders/03_creditSlips/02_sortAndPaginationCreditSlips.ts",
+          "line": 150
+        },
+        {
+          "suite": "BO - Orders - Delivery slips : Enable/Disable product image > Enable product image in delivery slip then check the file created > Generate the delivery slip and check that there is a product image displayed",
+          "title": "should check that there is a product image displayed in the PDF File",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/04_deliverySlips/02_deliverySlipOptions/03_enableDisableProductImage.ts",
+          "line": 243
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check that there is a product image displayed in the PDF File\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 279,
+        "failing": 4,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 8,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-30T07:21:48Z",
+      "completed_at": "2026-11-30T07:47:17Z",
+      "duration_s": 1529,
+      "failure_kind": "test",
+      "job_id": 141694359468,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141694359468",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 326
+        },
+        {
+          "suite": "FO - Account - Order details : Download invoice > Download invoice",
+          "title": "should download the invoice",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/02_orderHistory/01_orderDetails/02_downloadInvoice.ts",
+          "line": 188
+        },
+        {
+          "suite": "FO - Account - Order history : download invoice > Download invoice",
+          "title": "should download the invoice and check the invoice ID",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/02_orderHistory/03_downloadInvoice.ts",
+          "line": 182
+        },
+        {
+          "suite": "FO - Account : Check order return PDF > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the PDF Header",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 416
+        },
+        {
+          "suite": "FO - Account : Check order return PDF > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the Billing & delivery address",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 423
+        },
+        {
+          "suite": "FO - Account : Check order return PDF > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the number of returned days",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 434
+        },
+        {
+          "suite": "FO - Account : Check order return PDF > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the returned product",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 442
+        },
+        {
+          "suite": "FO - Account : Get GDPR data in PDF > Check GDPR PDF file after create customer and first login > Check GDPR data in PDF",
+          "title": "should check the date and the customer name",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/04_getGDPRDataInPDF.ts",
+          "line": 254
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the date and the customer name\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 793,
+        "failing": 9,
+        "pending": 1
+      }
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 8,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-30T07:21:48Z",
+      "completed_at": "2026-11-30T07:37:29Z",
+      "duration_s": 941,
+      "failure_kind": "test",
+      "job_id": 141694359432,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141694359432",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 323
+        },
+        {
+          "suite": "FO - User account - Order history - Order details : Download invoice from order details > Download invoice",
+          "title": "should download the invoice",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/02_orderHistory/01_orderDetails/02_downloadInvoice.ts",
+          "line": 182
+        },
+        {
+          "suite": "FO - User account - Order history : Download invoice from orders list > Download invoice",
+          "title": "should download the invoice and check the invoice ID",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/02_orderHistory/03_downloadInvoice.ts",
+          "line": 176
+        },
+        {
+          "suite": "FO - User account - Merchandise Returns : Check PDF order return > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the PDF Header",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 411
+        },
+        {
+          "suite": "FO - User account - Merchandise Returns : Check PDF order return > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the Billing & delivery address",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 418
+        },
+        {
+          "suite": "FO - User account - Merchandise Returns : Check PDF order return > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the number of returned days",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 429
+        },
+        {
+          "suite": "FO - User account - Merchandise Returns : Check PDF order return > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the returned product",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 437
+        },
+        {
+          "suite": "FO - Account : Get GDPR data in PDF > Check GDPR PDF file after create customer and first login > Check GDPR data in PDF",
+          "title": "should check the date and the customer name",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/04_getGDPRDataInPDF.ts",
+          "line": 248
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the date and the customer name\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 631,
+        "failing": 9,
+        "pending": 1
+      }
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 8,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-30T07:21:49Z",
+      "completed_at": "2026-11-30T07:33:04Z",
+      "duration_s": 675,
+      "failure_kind": "test",
+      "job_id": 141694359491,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/141694359491",
+      "failing_tests": [
+        {
+          "suite": "BO - Modules - GDPR: Customer activity tracking > Customer activity tracking",
+          "title": "should click on the \"PDF\" button",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/modules/37_psgdpr/02_configuration/04_customerActivityTracking.ts",
+          "line": 365
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should click on the \"PDF\" button\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 164,
+        "failing": 2,
+        "pending": 1
+      }
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 9,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-30T20:47:51Z",
+      "completed_at": "2026-11-30T20:59:18Z",
+      "duration_s": 687,
+      "failure_kind": "test",
+      "job_id": 142170095886,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/142170095886",
+      "failing_tests": [
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the header of the return PDF",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 310
+        },
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the billing address in the PDF",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 317
+        },
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the return number",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 340
+        },
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the returned product details",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 350
+        }
+      ],
+      "test_counts": {
+        "passing": 325,
+        "failing": 4,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 9,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-30T20:47:51Z",
+      "completed_at": "2026-11-30T21:01:25Z",
+      "duration_s": 814,
+      "failure_kind": "test",
+      "job_id": 142170095819,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/142170095819",
+      "failing_tests": [
+        {
+          "suite": "BO - Customers - Outstanding : View invoice > View invoice from the outstanding page",
+          "title": "should check reference in the invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/04_customers/03_outstanding/03_viewInvoice.ts",
+          "line": 161
+        }
+      ],
+      "test_counts": {
+        "passing": 377,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 9,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-30T20:47:51Z",
+      "completed_at": "2026-11-30T21:05:26Z",
+      "duration_s": 1055,
+      "failure_kind": "test",
+      "job_id": 142170095700,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/142170095700",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - View and edit order : Check payment Block > Click on payment accepted and check result",
+          "title": "should download the invoice and check payment method and amount",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/viewAndEditOrder/08_paymentBlock.ts",
+          "line": 507
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should download the invoice and check payment method and amount\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 514,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 9,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-30T20:47:51Z",
+      "completed_at": "2026-11-30T20:59:56Z",
+      "duration_s": 725,
+      "failure_kind": "test",
+      "job_id": 142170095696,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/142170095696",
+      "failing_tests": [
+        {
+          "suite": "BO - orders : Update order status > Change orders status in BO then check it in FO > Change orders status to 'Payment accepted' in BO",
+          "title": "should check invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/04_updateStatus.ts",
+          "line": 178
+        }
+      ],
+      "test_counts": {
+        "passing": 324,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 9,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-30T20:47:51Z",
+      "completed_at": "2026-11-30T20:55:08Z",
+      "duration_s": 437,
+      "failure_kind": "test",
+      "job_id": 142170095749,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/142170095749",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Invoices : Enable/Disable tax breakdown > Enable tax breakdown then check it in the invoice > Generate the invoice and check the tax breakdown",
+          "title": "should check the tax breakdown",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/02_invoices/03_invoiceOptions/02_enableDisableTaxBreakdown.ts",
+          "line": 337
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the tax breakdown\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 65,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 9,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-30T20:47:51Z",
+      "completed_at": "2026-11-30T21:01:05Z",
+      "duration_s": 794,
+      "failure_kind": "test",
+      "job_id": 142170095874,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/142170095874",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Delivery slips : Enable/Disable product image > Enable product image in delivery slip then check the file created > Generate the delivery slip and check that there is a product image displayed",
+          "title": "should check that there is a product image displayed in the PDF File",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/04_deliverySlips/02_deliverySlipOptions/03_enableDisableProductImage.ts",
+          "line": 243
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check that there is a product image displayed in the PDF File\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 281,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 9,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-30T20:47:52Z",
+      "completed_at": "2026-11-30T21:10:07Z",
+      "duration_s": 1335,
+      "failure_kind": "test",
+      "job_id": 142170095938,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/142170095938",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 326
+        },
+        {
+          "suite": "FO - Account - Order details : Download invoice > Download invoice",
+          "title": "should download the invoice",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/02_orderHistory/01_orderDetails/02_downloadInvoice.ts",
+          "line": 188
+        },
+        {
+          "suite": "FO - Account - Order history : download invoice > Download invoice",
+          "title": "should download the invoice and check the invoice ID",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/02_orderHistory/03_downloadInvoice.ts",
+          "line": 182
+        },
+        {
+          "suite": "FO - Account : Check order return PDF > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the PDF Header",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 416
+        },
+        {
+          "suite": "FO - Account : Check order return PDF > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the Billing & delivery address",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 423
+        },
+        {
+          "suite": "FO - Account : Check order return PDF > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the number of returned days",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 434
+        },
+        {
+          "suite": "FO - Account : Check order return PDF > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the returned product",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 442
+        },
+        {
+          "suite": "FO - Account : Get GDPR data in PDF > Check GDPR PDF file after create customer and first login > Check GDPR data in PDF",
+          "title": "should check the date and the customer name",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/04_getGDPRDataInPDF.ts",
+          "line": 254
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the date and the customer name\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 793,
+        "failing": 9,
+        "pending": 1
+      }
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 9,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-30T20:47:51Z",
+      "completed_at": "2026-11-30T21:04:49Z",
+      "duration_s": 1018,
+      "failure_kind": "test",
+      "job_id": 142170095891,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/142170095891",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 323
+        },
+        {
+          "suite": "FO - User account - Order history - Order details : Download invoice from order details > Download invoice",
+          "title": "should download the invoice",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/02_orderHistory/01_orderDetails/02_downloadInvoice.ts",
+          "line": 182
+        },
+        {
+          "suite": "FO - User account - Order history : Download invoice from orders list > Download invoice",
+          "title": "should download the invoice and check the invoice ID",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/02_orderHistory/03_downloadInvoice.ts",
+          "line": 176
+        },
+        {
+          "suite": "FO - User account - Merchandise Returns : Check PDF order return > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the PDF Header",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 411
+        },
+        {
+          "suite": "FO - User account - Merchandise Returns : Check PDF order return > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the Billing & delivery address",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 418
+        },
+        {
+          "suite": "FO - User account - Merchandise Returns : Check PDF order return > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the number of returned days",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 429
+        },
+        {
+          "suite": "FO - User account - Merchandise Returns : Check PDF order return > Check the return details PDF > Check merchandise return PDF",
+          "title": "should check the returned product",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/03_merchandiseReturns/02_checkOrderReturnPDF.ts",
+          "line": 437
+        },
+        {
+          "suite": "FO - Account : Get GDPR data in PDF > Check GDPR PDF file after create customer and first login > Check GDPR data in PDF",
+          "title": "should check the date and the customer name",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/04_getGDPRDataInPDF.ts",
+          "line": 248
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the date and the customer name\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 631,
+        "failing": 9,
+        "pending": 1
+      }
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 9,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-30T20:47:51Z",
+      "completed_at": "2026-11-30T20:57:56Z",
+      "duration_s": 605,
+      "failure_kind": "test",
+      "job_id": 142170095902,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/46237902940/job/142170095902",
+      "failing_tests": [
+        {
+          "suite": "BO - Modules - GDPR: Customer activity tracking > Customer activity tracking",
+          "title": "should click on the \"PDF\" button",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/modules/37_psgdpr/02_configuration/04_customerActivityTracking.ts",
+          "line": 365
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should click on the \"PDF\" button\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 164,
+        "failing": 2,
+        "pending": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,880 @@
+{
+  "repo": "LameuleFR/ga.tests.ui.pr",
+  "owner": "LameuleFR",
+  "run_id": 46315678269,
+  "run_number": 87,
+  "run_attempt": 6,
+  "workflow": "pr_test_one.yml",
+  "status": "completed",
+  "conclusion": "success",
+  "created_at": "2026-11-29T22:04:27Z",
+  "updated_at": "2026-11-30T00:37:50Z",
+  "html_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269",
+  "is_security": false,
+  "aborted": false,
+  "final": true,
+  "pr_number": 43337,
+  "db": "mysql",
+  "branch_key": "develop",
+  "branch_key_source": "resolved-log",
+  "base_branch": "develop",
+  "ps_version": "9.3.0",
+  "raw_job_rows": 276,
+  "executions": [
+    {
+      "campaign": "audit",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T22:04:42Z",
+      "completed_at": "2026-11-29T22:14:53Z",
+      "duration_s": 611,
+      "failure_kind": "test",
+      "job_id": 141511962392,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141511962392",
+      "failing_tests": [
+        {
+          "suite": "BO - Statistics",
+          "title": "should go to the subtab 'Newsletter'",
+          "error": "AssertionError: expected 1 to equal +0",
+          "file": "campaigns/audit/BO/06_statistics.ts",
+          "line": 94
+        }
+      ],
+      "test_counts": {
+        "passing": 68,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "cldr",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T22:04:42Z",
+      "completed_at": "2026-11-29T22:13:59Z",
+      "duration_s": 557,
+      "failure_kind": "none",
+      "job_id": 141511962436,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141511962436"
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T22:04:41Z",
+      "completed_at": "2026-11-29T22:59:30Z",
+      "duration_s": 3289,
+      "failure_kind": "none",
+      "job_id": 141511962416,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141511962416"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:01-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T22:22:20Z",
+      "completed_at": "2026-11-29T22:39:11Z",
+      "duration_s": 1011,
+      "failure_kind": "none",
+      "job_id": 141511962574,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141511962574"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:07-10",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T22:04:42Z",
+      "completed_at": "2026-11-29T22:22:13Z",
+      "duration_s": 1051,
+      "failure_kind": "none",
+      "job_id": 141511962547,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141511962547"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:11-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T22:04:41Z",
+      "completed_at": "2026-11-29T22:12:19Z",
+      "duration_s": 458,
+      "failure_kind": "none",
+      "job_id": 141511962496,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141511962496"
+    },
+    {
+      "campaign": "functional:BO:catalog:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T22:04:41Z",
+      "completed_at": "2026-11-29T22:25:37Z",
+      "duration_s": 1256,
+      "failure_kind": "none",
+      "job_id": 141511962425,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141511962425"
+    },
+    {
+      "campaign": "functional:BO:catalog:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T22:22:15Z",
+      "completed_at": "2026-11-29T22:43:10Z",
+      "duration_s": 1255,
+      "failure_kind": "none",
+      "job_id": 141511962594,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141511962594"
+    },
+    {
+      "campaign": "functional:BO:catalog:05-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T22:04:41Z",
+      "completed_at": "2026-11-29T22:14:45Z",
+      "duration_s": 604,
+      "failure_kind": "none",
+      "job_id": 141511962510,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141511962510"
+    },
+    {
+      "campaign": "functional:BO:catalog:07-08",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T22:04:41Z",
+      "completed_at": "2026-11-29T22:54:17Z",
+      "duration_s": 2976,
+      "failure_kind": "none",
+      "job_id": 141511962478,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141511962478"
+    },
+    {
+      "campaign": "functional:BO:community",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T22:04:41Z",
+      "completed_at": "2026-11-29T22:10:53Z",
+      "duration_s": 372,
+      "failure_kind": "none",
+      "job_id": 141511962499,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141511962499"
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T22:30:14Z",
+      "completed_at": "2026-11-29T22:42:21Z",
+      "duration_s": 727,
+      "failure_kind": "none",
+      "job_id": 141511962623,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141511962623"
+    },
+    {
+      "campaign": "functional:BO:customer:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T22:24:08Z",
+      "completed_at": "2026-11-29T22:36:38Z",
+      "duration_s": 750,
+      "failure_kind": "none",
+      "job_id": 141511962498,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141511962498"
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T22:04:42Z",
+      "completed_at": "2026-11-29T22:19:21Z",
+      "duration_s": 879,
+      "failure_kind": "none",
+      "job_id": 141511962508,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141511962508"
+    },
+    {
+      "campaign": "functional:BO:dashboard",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T22:27:23Z",
+      "completed_at": "2026-11-29T22:35:47Z",
+      "duration_s": 504,
+      "failure_kind": "none",
+      "job_id": 141511962629,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141511962629"
+    },
+    {
+      "campaign": "functional:BO:design",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T22:04:41Z",
+      "completed_at": "2026-11-29T22:24:35Z",
+      "duration_s": 1194,
+      "failure_kind": "none",
+      "job_id": 141511962454,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141511962454"
+    },
+    {
+      "campaign": "functional:BO:header",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T22:13:34Z",
+      "completed_at": "2026-11-29T22:34:34Z",
+      "duration_s": 1260,
+      "failure_kind": "none",
+      "job_id": 141511962618,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141511962618"
+    },
+    {
+      "campaign": "functional:BO:international:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T22:14:46Z",
+      "completed_at": "2026-11-29T22:27:22Z",
+      "duration_s": 756,
+      "failure_kind": "none",
+      "job_id": 141511962550,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141511962550"
+    },
+    {
+      "campaign": "functional:BO:international:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T22:15:17Z",
+      "completed_at": "2026-11-29T22:26:22Z",
+      "duration_s": 665,
+      "failure_kind": "none",
+      "job_id": 141511962570,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141511962570"
+    },
+    {
+      "campaign": "functional:BO:international:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T22:27:45Z",
+      "completed_at": "2026-11-29T22:39:04Z",
+      "duration_s": 679,
+      "failure_kind": "none",
+      "job_id": 141511962727,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141511962727"
+    },
+    {
+      "campaign": "functional:BO:login",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T22:04:43Z",
+      "completed_at": "2026-11-29T22:10:17Z",
+      "duration_s": 334,
+      "failure_kind": "none",
+      "job_id": 141511962408,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141511962408"
+    },
+    {
+      "campaign": "functional:BO:modules",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T22:04:42Z",
+      "completed_at": "2026-11-29T22:15:34Z",
+      "duration_s": 652,
+      "failure_kind": "none",
+      "job_id": 141511962563,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141511962563"
+    },
+    {
+      "campaign": "functional:BO:orders:01-create-orders",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T22:04:41Z",
+      "completed_at": "2026-11-29T22:11:33Z",
+      "duration_s": 412,
+      "failure_kind": "test",
+      "job_id": 141511962423,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141511962423",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Create Order : Select Previous Carts > Create a Shopping cart from the FO by the default customer",
+          "title": "should select My carrier",
+          "error": "Payment Step is not displayed",
+          "file": "campaigns/functional/BO/02_orders/01_orders/createOrders/04_selectPreviousCarts.ts",
+          "line": 263
+        }
+      ],
+      "test_counts": {
+        "passing": 90,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T22:04:41Z",
+      "completed_at": "2026-11-29T22:24:07Z",
+      "duration_s": 1166,
+      "failure_kind": "none",
+      "job_id": 141511962494,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141511962494"
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T22:19:23Z",
+      "completed_at": "2026-11-29T22:31:17Z",
+      "duration_s": 714,
+      "failure_kind": "none",
+      "job_id": 141511962541,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141511962541"
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T22:10:54Z",
+      "completed_at": "2026-11-29T22:20:14Z",
+      "duration_s": 560,
+      "failure_kind": "none",
+      "job_id": 141511962443,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141511962443"
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T22:04:42Z",
+      "completed_at": "2026-11-29T22:11:27Z",
+      "duration_s": 405,
+      "failure_kind": "test",
+      "job_id": 141511962431,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141511962431",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Credit slips : Sort (by ID, Date and OrderID) and Pagination of Credit Slips > Create Credit slip n°4",
+          "title": "should check the existence of the Credit slip document",
+          "error": "AssertionError: expected 'Delivery slip' to equal 'Credit slip'",
+          "file": "campaigns/functional/BO/02_orders/03_creditSlips/02_sortAndPaginationCreditSlips.ts",
+          "line": 150
+        }
+      ],
+      "test_counts": {
+        "passing": 82,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:payment",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T22:11:35Z",
+      "completed_at": "2026-11-29T22:22:18Z",
+      "duration_s": 643,
+      "failure_kind": "none",
+      "job_id": 141511962535,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141511962535"
+    },
+    {
+      "campaign": "functional:BO:shipping",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T22:29:13Z",
+      "completed_at": "2026-11-29T22:47:15Z",
+      "duration_s": 1082,
+      "failure_kind": "none",
+      "job_id": 141511962561,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141511962561"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T22:04:42Z",
+      "completed_at": "2026-11-29T22:22:09Z",
+      "duration_s": 1047,
+      "failure_kind": "none",
+      "job_id": 141511962491,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141511962491"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T22:20:16Z",
+      "completed_at": "2026-11-29T22:37:16Z",
+      "duration_s": 1020,
+      "failure_kind": "none",
+      "job_id": 141511962596,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141511962596"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:05-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T22:12:20Z",
+      "completed_at": "2026-11-29T22:35:47Z",
+      "duration_s": 1407,
+      "failure_kind": "none",
+      "job_id": 141511962557,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141511962557"
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T22:15:36Z",
+      "completed_at": "2026-11-29T22:40:30Z",
+      "duration_s": 1494,
+      "failure_kind": "none",
+      "job_id": 141511962603,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141511962603"
+    },
+    {
+      "campaign": "functional:FO:classic:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T22:11:29Z",
+      "completed_at": "2026-11-29T22:27:43Z",
+      "duration_s": 974,
+      "failure_kind": "none",
+      "job_id": 141511962568,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141511962568"
+    },
+    {
+      "campaign": "functional:FO:classic:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T22:04:41Z",
+      "completed_at": "2026-11-29T22:59:34Z",
+      "duration_s": 3293,
+      "failure_kind": "none",
+      "job_id": 141511962555,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141511962555"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T22:10:19Z",
+      "completed_at": "2026-11-29T22:29:12Z",
+      "duration_s": 1133,
+      "failure_kind": "none",
+      "job_id": 141511962602,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141511962602"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T22:22:10Z",
+      "completed_at": "2026-11-29T22:30:12Z",
+      "duration_s": 482,
+      "failure_kind": "none",
+      "job_id": 141511962703,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141511962703"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T22:14:55Z",
+      "completed_at": "2026-11-29T22:43:53Z",
+      "duration_s": 1738,
+      "failure_kind": "none",
+      "job_id": 141511962600,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141511962600"
+    },
+    {
+      "campaign": "functional:WS",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T22:04:42Z",
+      "completed_at": "2026-11-29T22:13:33Z",
+      "duration_s": 531,
+      "failure_kind": "none",
+      "job_id": 141511962593,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141511962593"
+    },
+    {
+      "campaign": "modules:01-09",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T22:26:24Z",
+      "completed_at": "2026-11-29T22:43:12Z",
+      "duration_s": 1008,
+      "failure_kind": "none",
+      "job_id": 141511962614,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141511962614"
+    },
+    {
+      "campaign": "modules:10-19",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T22:04:49Z",
+      "completed_at": "2026-11-29T22:15:16Z",
+      "duration_s": 627,
+      "failure_kind": "none",
+      "job_id": 141511962589,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141511962589"
+    },
+    {
+      "campaign": "modules:20-29",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T22:25:48Z",
+      "completed_at": "2026-11-29T22:51:13Z",
+      "duration_s": 1525,
+      "failure_kind": "none",
+      "job_id": 141511962689,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141511962689"
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T22:14:01Z",
+      "completed_at": "2026-11-29T22:25:47Z",
+      "duration_s": 706,
+      "failure_kind": "none",
+      "job_id": 141511962651,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141511962651"
+    },
+    {
+      "campaign": "regression",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T22:25:38Z",
+      "completed_at": "2026-11-29T22:32:34Z",
+      "duration_s": 416,
+      "failure_kind": "none",
+      "job_id": 141511962690,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141511962690"
+    },
+    {
+      "campaign": "sanity",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T22:24:36Z",
+      "completed_at": "2026-11-29T22:33:22Z",
+      "duration_s": 526,
+      "failure_kind": "none",
+      "job_id": 141511962656,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141511962656"
+    },
+    {
+      "campaign": "audit",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-29T23:10:40Z",
+      "completed_at": "2026-11-29T23:30:24Z",
+      "duration_s": 1184,
+      "failure_kind": "none",
+      "job_id": 141529507173,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141529507173"
+    },
+    {
+      "campaign": "functional:BO:orders:01-create-orders",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T23:09:22Z",
+      "completed_at": "2026-11-29T23:16:24Z",
+      "duration_s": 422,
+      "failure_kind": "test",
+      "job_id": 141529507169,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141529507169",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Create Order : Select Previous Carts > Check the Carts table",
+          "title": "should check the shopping cart date",
+          "error": "AssertionError: expected '2026-11-30 00:16:01' to include '2026-11-29'",
+          "file": "campaigns/functional/BO/02_orders/01_orders/createOrders/04_selectPreviousCarts.ts",
+          "line": 380
+        }
+      ],
+      "test_counts": {
+        "passing": 101,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T23:08:48Z",
+      "completed_at": "2026-11-29T23:23:23Z",
+      "duration_s": 875,
+      "failure_kind": "test",
+      "job_id": 141529507152,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141529507152",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Shopping carts: Filter shopping cart table > Filter the Shopping carts table",
+          "title": "should filter by date 'From' and 'To' in the future",
+          "error": "AssertionError: expected 23 to equal +0",
+          "file": "campaigns/functional/BO/02_orders/05_shoppingCarts/01_filterShoppingCarts.ts",
+          "line": 235
+        }
+      ],
+      "test_counts": {
+        "passing": 332,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01-create-orders",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T23:30:35Z",
+      "completed_at": "2026-11-29T23:36:41Z",
+      "duration_s": 366,
+      "failure_kind": "test",
+      "job_id": 141537459294,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141537459294",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Create Order : Select Previous Carts > Check the Carts table",
+          "title": "should check the shopping cart date",
+          "error": "AssertionError: expected '2026-11-30 00:36:17' to include '2026-11-29'",
+          "file": "campaigns/functional/BO/02_orders/01_orders/createOrders/04_selectPreviousCarts.ts",
+          "line": 380
+        }
+      ],
+      "test_counts": {
+        "passing": 101,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T23:30:35Z",
+      "completed_at": "2026-11-29T23:45:12Z",
+      "duration_s": 877,
+      "failure_kind": "test",
+      "job_id": 141537459208,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141537459208",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Shopping carts: Filter shopping cart table > Filter the Shopping carts table",
+          "title": "should filter by date 'From' and 'To' in the future",
+          "error": "AssertionError: expected 23 to equal +0",
+          "file": "campaigns/functional/BO/02_orders/05_shoppingCarts/01_filterShoppingCarts.ts",
+          "line": 235
+        }
+      ],
+      "test_counts": {
+        "passing": 332,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01-create-orders",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T23:45:29Z",
+      "completed_at": "2026-11-29T23:52:22Z",
+      "duration_s": 413,
+      "failure_kind": "test",
+      "job_id": 141541701473,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141541701473",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Create Order : Select Previous Carts > Check the Carts table",
+          "title": "should check the shopping cart date",
+          "error": "AssertionError: expected '2026-11-30 00:51:57' to include '2026-11-29'",
+          "file": "campaigns/functional/BO/02_orders/01_orders/createOrders/04_selectPreviousCarts.ts",
+          "line": 380
+        }
+      ],
+      "test_counts": {
+        "passing": 101,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-29T23:45:28Z",
+      "completed_at": "2026-11-29T23:59:50Z",
+      "duration_s": 862,
+      "failure_kind": "test",
+      "job_id": 141541701544,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141541701544",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Shopping carts: Filter shopping cart table > Filter the Shopping carts table",
+          "title": "should filter by date 'From' and 'To' in the future",
+          "error": "AssertionError: expected 23 to equal +0",
+          "file": "campaigns/functional/BO/02_orders/05_shoppingCarts/01_filterShoppingCarts.ts",
+          "line": 235
+        }
+      ],
+      "test_counts": {
+        "passing": 332,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01-create-orders",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-30T00:00:02Z",
+      "completed_at": "2026-11-30T00:17:32Z",
+      "duration_s": 1050,
+      "failure_kind": "none",
+      "job_id": 141545725240,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141545725240"
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-30T00:00:02Z",
+      "completed_at": "2026-11-30T00:06:11Z",
+      "duration_s": 369,
+      "failure_kind": "test",
+      "job_id": 141545725199,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141545725199",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Credit slips : Sort (by ID, Date and OrderID) and Pagination of Credit Slips > Create Credit slip n°3",
+          "title": "should check the existence of the Credit slip document",
+          "error": "AssertionError: expected 'Delivery slip' to equal 'Credit slip'",
+          "file": "campaigns/functional/BO/02_orders/03_creditSlips/02_sortAndPaginationCreditSlips.ts",
+          "line": 150
+        }
+      ],
+      "test_counts": {
+        "passing": 70,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-30T00:17:44Z",
+      "completed_at": "2026-11-30T00:37:49Z",
+      "duration_s": 1205,
+      "failure_kind": "none",
+      "job_id": 141551203011,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/46315678269/job/141551203011"
+    }
+  ]
+}

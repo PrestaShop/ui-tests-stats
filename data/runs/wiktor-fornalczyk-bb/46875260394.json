@@ -1,0 +1,2112 @@
+{
+  "repo": "wiktor-fornalczyk-bb/ga.tests.ui.pr",
+  "owner": "wiktor-fornalczyk-bb",
+  "run_id": 46875260394,
+  "run_number": 24,
+  "run_attempt": 6,
+  "workflow": "pr_test_one.yml",
+  "status": "completed",
+  "conclusion": "failure",
+  "created_at": "2026-12-02T11:51:03Z",
+  "updated_at": "2026-12-02T14:51:53Z",
+  "html_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394",
+  "is_security": false,
+  "aborted": false,
+  "final": true,
+  "pr_number": 43664,
+  "db": "mysql",
+  "branch_key": "9.2.x",
+  "branch_key_source": "resolved-log",
+  "base_branch": "9.2.x",
+  "ps_version": "9.2.2",
+  "raw_job_rows": 276,
+  "executions": [
+    {
+      "campaign": "audit",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T11:51:19Z",
+      "completed_at": "2026-12-02T12:11:13Z",
+      "duration_s": 1194,
+      "failure_kind": "none",
+      "job_id": 143439765136,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143439765136"
+    },
+    {
+      "campaign": "cldr",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T12:01:17Z",
+      "completed_at": "2026-12-02T12:10:51Z",
+      "duration_s": 574,
+      "failure_kind": "none",
+      "job_id": 143439765353,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143439765353"
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T11:51:20Z",
+      "completed_at": "2026-12-02T12:46:08Z",
+      "duration_s": 3288,
+      "failure_kind": "none",
+      "job_id": 143439765389,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143439765389"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:01-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T11:51:19Z",
+      "completed_at": "2026-12-02T12:05:59Z",
+      "duration_s": 880,
+      "failure_kind": "none",
+      "job_id": 143439765425,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143439765425"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:07-10",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T11:51:20Z",
+      "completed_at": "2026-12-02T12:08:43Z",
+      "duration_s": 1043,
+      "failure_kind": "none",
+      "job_id": 143439765781,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143439765781"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:11-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T12:14:58Z",
+      "completed_at": "2026-12-02T12:20:48Z",
+      "duration_s": 350,
+      "failure_kind": "none",
+      "job_id": 143439765471,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143439765471"
+    },
+    {
+      "campaign": "functional:BO:catalog:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T11:51:19Z",
+      "completed_at": "2026-12-02T12:14:56Z",
+      "duration_s": 1417,
+      "failure_kind": "none",
+      "job_id": 143439765340,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143439765340"
+    },
+    {
+      "campaign": "functional:BO:catalog:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T11:58:42Z",
+      "completed_at": "2026-12-02T12:28:58Z",
+      "duration_s": 1816,
+      "failure_kind": "none",
+      "job_id": 143439765416,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143439765416"
+    },
+    {
+      "campaign": "functional:BO:catalog:05-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T11:59:07Z",
+      "completed_at": "2026-12-02T12:09:21Z",
+      "duration_s": 614,
+      "failure_kind": "none",
+      "job_id": 143439765500,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143439765500"
+    },
+    {
+      "campaign": "functional:BO:catalog:07-08",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T12:08:45Z",
+      "completed_at": "2026-12-02T13:01:13Z",
+      "duration_s": 3148,
+      "failure_kind": "none",
+      "job_id": 143439765142,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143439765142"
+    },
+    {
+      "campaign": "functional:BO:community",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T12:14:13Z",
+      "completed_at": "2026-12-02T12:22:00Z",
+      "duration_s": 467,
+      "failure_kind": "none",
+      "job_id": 143439765666,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143439765666"
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T11:51:19Z",
+      "completed_at": "2026-12-02T12:02:54Z",
+      "duration_s": 695,
+      "failure_kind": "test",
+      "job_id": 143439765049,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143439765049",
+      "failing_tests": [
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the header of the return PDF",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 310
+        }
+      ],
+      "test_counts": {
+        "passing": 296,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T11:51:19Z",
+      "completed_at": "2026-12-02T12:02:26Z",
+      "duration_s": 667,
+      "failure_kind": "none",
+      "job_id": 143439765228,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143439765228"
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T11:51:20Z",
+      "completed_at": "2026-12-02T12:01:15Z",
+      "duration_s": 595,
+      "failure_kind": "test",
+      "job_id": 143439765166,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143439765166",
+      "failing_tests": [
+        {
+          "suite": "BO - Customers - Outstanding : View invoice > View invoice from the outstanding page",
+          "title": "should check reference in the invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/04_customers/03_outstanding/03_viewInvoice.ts",
+          "line": 161
+        }
+      ],
+      "test_counts": {
+        "passing": 143,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:dashboard",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T11:51:20Z",
+      "completed_at": "2026-12-02T11:58:40Z",
+      "duration_s": 440,
+      "failure_kind": "none",
+      "job_id": 143439765293,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143439765293"
+    },
+    {
+      "campaign": "functional:BO:design",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T12:03:12Z",
+      "completed_at": "2026-12-02T12:20:24Z",
+      "duration_s": 1032,
+      "failure_kind": "none",
+      "job_id": 143439765545,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143439765545"
+    },
+    {
+      "campaign": "functional:BO:header",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T11:51:19Z",
+      "completed_at": "2026-12-02T12:11:53Z",
+      "duration_s": 1234,
+      "failure_kind": "none",
+      "job_id": 143439765607,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143439765607"
+    },
+    {
+      "campaign": "functional:BO:international:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T12:09:30Z",
+      "completed_at": "2026-12-02T12:23:39Z",
+      "duration_s": 849,
+      "failure_kind": "none",
+      "job_id": 143439765284,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143439765284"
+    },
+    {
+      "campaign": "functional:BO:international:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T11:51:19Z",
+      "completed_at": "2026-12-02T12:03:11Z",
+      "duration_s": 712,
+      "failure_kind": "none",
+      "job_id": 143439765402,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143439765402"
+    },
+    {
+      "campaign": "functional:BO:international:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T12:03:23Z",
+      "completed_at": "2026-12-02T12:14:11Z",
+      "duration_s": 648,
+      "failure_kind": "none",
+      "job_id": 143439765798,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143439765798"
+    },
+    {
+      "campaign": "functional:BO:login",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T11:51:20Z",
+      "completed_at": "2026-12-02T11:59:06Z",
+      "duration_s": 466,
+      "failure_kind": "none",
+      "job_id": 143439765314,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143439765314"
+    },
+    {
+      "campaign": "functional:BO:modules",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T12:12:20Z",
+      "completed_at": "2026-12-02T12:22:33Z",
+      "duration_s": 613,
+      "failure_kind": "none",
+      "job_id": 143439765223,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143439765223"
+    },
+    {
+      "campaign": "functional:BO:orders:01-create-orders",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T12:10:53Z",
+      "completed_at": "2026-12-02T12:29:31Z",
+      "duration_s": 1118,
+      "failure_kind": "none",
+      "job_id": 143439765429,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143439765429"
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T12:02:30Z",
+      "completed_at": "2026-12-02T12:19:47Z",
+      "duration_s": 1037,
+      "failure_kind": "test",
+      "job_id": 143439765253,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143439765253",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - View and edit order : Check payment Block > Click on payment accepted and check result",
+          "title": "should download the invoice and check payment method and amount",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/viewAndEditOrder/08_paymentBlock.ts",
+          "line": 507
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should download the invoice and check payment method and amount\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 514,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T12:09:24Z",
+      "completed_at": "2026-12-02T12:17:09Z",
+      "duration_s": 465,
+      "failure_kind": "test",
+      "job_id": 143439765305,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143439765305",
+      "failing_tests": [
+        {
+          "suite": "BO - orders : Update order status > Change orders status in BO then check it in FO > Change orders status to 'Payment accepted' in BO",
+          "title": "should check invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/04_updateStatus.ts",
+          "line": 178
+        }
+      ],
+      "test_counts": {
+        "passing": 76,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T12:10:42Z",
+      "completed_at": "2026-12-02T12:18:46Z",
+      "duration_s": 484,
+      "failure_kind": "test",
+      "job_id": 143439765561,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143439765561",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Invoices : Enable/Disable tax breakdown > Enable tax breakdown then check it in the invoice > Generate the invoice and check the tax breakdown",
+          "title": "should check the tax breakdown",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/02_invoices/03_invoiceOptions/02_enableDisableTaxBreakdown.ts",
+          "line": 337
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the tax breakdown\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 65,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T12:11:55Z",
+      "completed_at": "2026-12-02T12:25:41Z",
+      "duration_s": 826,
+      "failure_kind": "test",
+      "job_id": 143439765289,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143439765289",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Delivery slips : Enable/Disable product image > Enable product image in delivery slip then check the file created > Generate the delivery slip and check that there is a product image displayed",
+          "title": "should check that there is a product image displayed in the PDF File",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/04_deliverySlips/02_deliverySlipOptions/03_enableDisableProductImage.ts",
+          "line": 243
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check that there is a product image displayed in the PDF File\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 281,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:payment",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T11:51:20Z",
+      "completed_at": "2026-12-02T12:01:38Z",
+      "duration_s": 618,
+      "failure_kind": "none",
+      "job_id": 143439765366,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143439765366"
+    },
+    {
+      "campaign": "functional:BO:shipping",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T11:51:19Z",
+      "completed_at": "2026-12-02T12:09:28Z",
+      "duration_s": 1089,
+      "failure_kind": "none",
+      "job_id": 143439765637,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143439765637"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T11:51:20Z",
+      "completed_at": "2026-12-02T12:13:11Z",
+      "duration_s": 1311,
+      "failure_kind": "none",
+      "job_id": 143439765640,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143439765640"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T12:02:56Z",
+      "completed_at": "2026-12-02T12:20:08Z",
+      "duration_s": 1032,
+      "failure_kind": "none",
+      "job_id": 143439765606,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143439765606"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:05-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T12:13:14Z",
+      "completed_at": "2026-12-02T12:36:15Z",
+      "duration_s": 1381,
+      "failure_kind": "none",
+      "job_id": 143439765502,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143439765502"
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T11:51:20Z",
+      "completed_at": "2026-12-02T12:04:27Z",
+      "duration_s": 787,
+      "failure_kind": "test",
+      "job_id": 143439765804,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143439765804",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 326
+        }
+      ],
+      "test_counts": {
+        "passing": 257,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:classic:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T12:01:40Z",
+      "completed_at": "2026-12-02T12:15:16Z",
+      "duration_s": 816,
+      "failure_kind": "none",
+      "job_id": 143439765309,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143439765309"
+    },
+    {
+      "campaign": "functional:FO:classic:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T12:09:55Z",
+      "completed_at": "2026-12-02T12:55:21Z",
+      "duration_s": 2726,
+      "failure_kind": "none",
+      "job_id": 143439765592,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143439765592"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T11:51:20Z",
+      "completed_at": "2026-12-02T12:01:03Z",
+      "duration_s": 583,
+      "failure_kind": "test",
+      "job_id": 143439765727,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143439765727",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 323
+        }
+      ],
+      "test_counts": {
+        "passing": 196,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:hummingbird:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T12:02:27Z",
+      "completed_at": "2026-12-02T12:10:40Z",
+      "duration_s": 493,
+      "failure_kind": "none",
+      "job_id": 143439765670,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143439765670"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T12:01:05Z",
+      "completed_at": "2026-12-02T12:28:42Z",
+      "duration_s": 1657,
+      "failure_kind": "none",
+      "job_id": 143439765794,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143439765794"
+    },
+    {
+      "campaign": "functional:WS",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T11:51:19Z",
+      "completed_at": "2026-12-02T12:02:28Z",
+      "duration_s": 669,
+      "failure_kind": "none",
+      "job_id": 143439765694,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143439765694"
+    },
+    {
+      "campaign": "modules:01-09",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T11:51:19Z",
+      "completed_at": "2026-12-02T12:03:21Z",
+      "duration_s": 722,
+      "failure_kind": "none",
+      "job_id": 143439765714,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143439765714"
+    },
+    {
+      "campaign": "modules:10-19",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T11:51:19Z",
+      "completed_at": "2026-12-02T12:01:34Z",
+      "duration_s": 615,
+      "failure_kind": "none",
+      "job_id": 143439765569,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143439765569"
+    },
+    {
+      "campaign": "modules:20-29",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T12:11:15Z",
+      "completed_at": "2026-12-02T12:39:56Z",
+      "duration_s": 1721,
+      "failure_kind": "none",
+      "job_id": 143439766043,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143439766043"
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T12:06:01Z",
+      "completed_at": "2026-12-02T12:17:18Z",
+      "duration_s": 677,
+      "failure_kind": "test",
+      "job_id": 143439765803,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143439765803",
+      "failing_tests": [
+        {
+          "suite": "BO - Modules - GDPR: Customer activity tracking > Customer activity tracking",
+          "title": "should click on the \"PDF\" button",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/modules/37_psgdpr/02_configuration/04_customerActivityTracking.ts",
+          "line": 365
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should click on the \"PDF\" button\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 164,
+        "failing": 2,
+        "pending": 1
+      }
+    },
+    {
+      "campaign": "regression",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T12:01:36Z",
+      "completed_at": "2026-12-02T12:09:53Z",
+      "duration_s": 497,
+      "failure_kind": "none",
+      "job_id": 143439765709,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143439765709"
+    },
+    {
+      "campaign": "sanity",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-02T12:04:29Z",
+      "completed_at": "2026-12-02T12:12:19Z",
+      "duration_s": 470,
+      "failure_kind": "none",
+      "job_id": 143439765876,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143439765876"
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T13:01:33Z",
+      "completed_at": "2026-12-02T13:14:32Z",
+      "duration_s": 779,
+      "failure_kind": "test",
+      "job_id": 143480984584,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143480984584",
+      "failing_tests": [
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the header of the return PDF",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 310
+        }
+      ],
+      "test_counts": {
+        "passing": 296,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T13:01:33Z",
+      "completed_at": "2026-12-02T13:11:07Z",
+      "duration_s": 574,
+      "failure_kind": "test",
+      "job_id": 143480984652,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143480984652",
+      "failing_tests": [
+        {
+          "suite": "BO - Customers - Outstanding : View invoice > View invoice from the outstanding page",
+          "title": "should check reference in the invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/04_customers/03_outstanding/03_viewInvoice.ts",
+          "line": 161
+        }
+      ],
+      "test_counts": {
+        "passing": 143,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T13:01:32Z",
+      "completed_at": "2026-12-02T13:17:49Z",
+      "duration_s": 977,
+      "failure_kind": "test",
+      "job_id": 143480984519,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143480984519",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - View and edit order : Check payment Block > Click on payment accepted and check result",
+          "title": "should download the invoice and check payment method and amount",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/viewAndEditOrder/08_paymentBlock.ts",
+          "line": 507
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should download the invoice and check payment method and amount\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 514,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T13:01:32Z",
+      "completed_at": "2026-12-02T13:07:48Z",
+      "duration_s": 376,
+      "failure_kind": "test",
+      "job_id": 143480984464,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143480984464",
+      "failing_tests": [
+        {
+          "suite": "BO - orders : Update order status > Change orders status in BO then check it in FO > Change orders status to 'Payment accepted' in BO",
+          "title": "should check invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/04_updateStatus.ts",
+          "line": 178
+        }
+      ],
+      "test_counts": {
+        "passing": 76,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T13:01:32Z",
+      "completed_at": "2026-12-02T13:11:26Z",
+      "duration_s": 594,
+      "failure_kind": "test",
+      "job_id": 143480984547,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143480984547",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Invoices : Enable/Disable tax breakdown > Enable tax breakdown then check it in the invoice > Generate the invoice and check the tax breakdown",
+          "title": "should check the tax breakdown",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/02_invoices/03_invoiceOptions/02_enableDisableTaxBreakdown.ts",
+          "line": 337
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the tax breakdown\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 65,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T13:01:32Z",
+      "completed_at": "2026-12-02T13:15:15Z",
+      "duration_s": 823,
+      "failure_kind": "test",
+      "job_id": 143480984565,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143480984565",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Delivery slips : Enable/Disable product image > Enable product image in delivery slip then check the file created > Generate the delivery slip and check that there is a product image displayed",
+          "title": "should check that there is a product image displayed in the PDF File",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/04_deliverySlips/02_deliverySlipOptions/03_enableDisableProductImage.ts",
+          "line": 243
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check that there is a product image displayed in the PDF File\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 281,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T13:01:32Z",
+      "completed_at": "2026-12-02T13:14:56Z",
+      "duration_s": 804,
+      "failure_kind": "test",
+      "job_id": 143480984632,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143480984632",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 326
+        }
+      ],
+      "test_counts": {
+        "passing": 257,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T13:01:32Z",
+      "completed_at": "2026-12-02T13:11:09Z",
+      "duration_s": 577,
+      "failure_kind": "test",
+      "job_id": 143480984590,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143480984590",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 323
+        }
+      ],
+      "test_counts": {
+        "passing": 196,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T13:01:33Z",
+      "completed_at": "2026-12-02T13:13:23Z",
+      "duration_s": 710,
+      "failure_kind": "test",
+      "job_id": 143480984544,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143480984544",
+      "failing_tests": [
+        {
+          "suite": "BO - Modules - GDPR: Customer activity tracking > Customer activity tracking",
+          "title": "should click on the \"PDF\" button",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/modules/37_psgdpr/02_configuration/04_customerActivityTracking.ts",
+          "line": 365
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should click on the \"PDF\" button\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 164,
+        "failing": 2,
+        "pending": 1
+      }
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T13:18:12Z",
+      "completed_at": "2026-12-02T13:29:13Z",
+      "duration_s": 661,
+      "failure_kind": "test",
+      "job_id": 143491273940,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143491273940",
+      "failing_tests": [
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the header of the return PDF",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 310
+        }
+      ],
+      "test_counts": {
+        "passing": 296,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T13:18:12Z",
+      "completed_at": "2026-12-02T13:26:45Z",
+      "duration_s": 513,
+      "failure_kind": "test",
+      "job_id": 143491274007,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143491274007",
+      "failing_tests": [
+        {
+          "suite": "BO - Customers - Outstanding : View invoice > View invoice from the outstanding page",
+          "title": "should check reference in the invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/04_customers/03_outstanding/03_viewInvoice.ts",
+          "line": 161
+        }
+      ],
+      "test_counts": {
+        "passing": 143,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T13:18:12Z",
+      "completed_at": "2026-12-02T13:28:28Z",
+      "duration_s": 616,
+      "failure_kind": "test",
+      "job_id": 143491273654,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143491273654",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - View and edit order : Check product block in view order page > Check product block > Update price and quantity of the first ordered product in the list",
+          "title": "should update the price",
+          "error": "locator.pressSequentially: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 158,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T13:18:12Z",
+      "completed_at": "2026-12-02T13:25:12Z",
+      "duration_s": 420,
+      "failure_kind": "test",
+      "job_id": 143491273588,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143491273588",
+      "failing_tests": [
+        {
+          "suite": "BO - orders : Update order status > Change orders status in BO then check it in FO > Change orders status to 'Payment accepted' in BO",
+          "title": "should check invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/04_updateStatus.ts",
+          "line": 178
+        }
+      ],
+      "test_counts": {
+        "passing": 76,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T13:18:13Z",
+      "completed_at": "2026-12-02T13:28:51Z",
+      "duration_s": 638,
+      "failure_kind": "test",
+      "job_id": 143491273645,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143491273645",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Invoices : Enable/Disable tax breakdown > Enable tax breakdown then check it in the invoice > Generate the invoice and check the tax breakdown",
+          "title": "should check the tax breakdown",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/02_invoices/03_invoiceOptions/02_enableDisableTaxBreakdown.ts",
+          "line": 337
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the tax breakdown\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 65,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T13:18:13Z",
+      "completed_at": "2026-12-02T13:30:15Z",
+      "duration_s": 722,
+      "failure_kind": "test",
+      "job_id": 143491273610,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143491273610",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Delivery slips : Enable/Disable product image > Enable product image in delivery slip then check the file created > Generate the delivery slip and check that there is a product image displayed",
+          "title": "should check that there is a product image displayed in the PDF File",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/04_deliverySlips/02_deliverySlipOptions/03_enableDisableProductImage.ts",
+          "line": 243
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check that there is a product image displayed in the PDF File\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 281,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T13:18:12Z",
+      "completed_at": "2026-12-02T13:31:33Z",
+      "duration_s": 801,
+      "failure_kind": "test",
+      "job_id": 143491273885,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143491273885",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 326
+        }
+      ],
+      "test_counts": {
+        "passing": 257,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T13:18:12Z",
+      "completed_at": "2026-12-02T13:27:38Z",
+      "duration_s": 566,
+      "failure_kind": "test",
+      "job_id": 143491273637,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143491273637",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 323
+        }
+      ],
+      "test_counts": {
+        "passing": 196,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T13:18:13Z",
+      "completed_at": "2026-12-02T13:30:32Z",
+      "duration_s": 739,
+      "failure_kind": "test",
+      "job_id": 143491273723,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143491273723",
+      "failing_tests": [
+        {
+          "suite": "BO - Modules - GDPR: Customer activity tracking > Customer activity tracking",
+          "title": "should click on the \"PDF\" button",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/modules/37_psgdpr/02_configuration/04_customerActivityTracking.ts",
+          "line": 365
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should click on the \"PDF\" button\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 164,
+        "failing": 2,
+        "pending": 1
+      }
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T13:31:48Z",
+      "completed_at": "2026-12-02T13:43:36Z",
+      "duration_s": 708,
+      "failure_kind": "test",
+      "job_id": 143499834727,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143499834727",
+      "failing_tests": [
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the header of the return PDF",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 310
+        }
+      ],
+      "test_counts": {
+        "passing": 296,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T13:31:47Z",
+      "completed_at": "2026-12-02T13:41:00Z",
+      "duration_s": 553,
+      "failure_kind": "test",
+      "job_id": 143499834762,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143499834762",
+      "failing_tests": [
+        {
+          "suite": "BO - Customers - Outstanding : View invoice > View invoice from the outstanding page",
+          "title": "should check reference in the invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/04_customers/03_outstanding/03_viewInvoice.ts",
+          "line": 161
+        }
+      ],
+      "test_counts": {
+        "passing": 143,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T13:31:47Z",
+      "completed_at": "2026-12-02T13:48:10Z",
+      "duration_s": 983,
+      "failure_kind": "test",
+      "job_id": 143499834686,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143499834686",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - View and edit order : Check payment Block > Click on payment accepted and check result",
+          "title": "should download the invoice and check payment method and amount",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/viewAndEditOrder/08_paymentBlock.ts",
+          "line": 507
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should download the invoice and check payment method and amount\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 514,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T13:31:48Z",
+      "completed_at": "2026-12-02T13:38:31Z",
+      "duration_s": 403,
+      "failure_kind": "test",
+      "job_id": 143499834854,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143499834854",
+      "failing_tests": [
+        {
+          "suite": "BO - orders : Update order status > Change orders status in BO then check it in FO > Change orders status to 'Payment accepted' in BO",
+          "title": "should check invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/04_updateStatus.ts",
+          "line": 178
+        }
+      ],
+      "test_counts": {
+        "passing": 76,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T13:31:48Z",
+      "completed_at": "2026-12-02T13:40:48Z",
+      "duration_s": 540,
+      "failure_kind": "test",
+      "job_id": 143499834904,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143499834904",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Invoices : Enable/Disable tax breakdown > Enable tax breakdown then check it in the invoice > Generate the invoice and check the tax breakdown",
+          "title": "should check the tax breakdown",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/02_invoices/03_invoiceOptions/02_enableDisableTaxBreakdown.ts",
+          "line": 337
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the tax breakdown\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 65,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T13:31:48Z",
+      "completed_at": "2026-12-02T13:45:00Z",
+      "duration_s": 792,
+      "failure_kind": "test",
+      "job_id": 143499834885,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143499834885",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Delivery slips : Enable/Disable product image > Enable product image in delivery slip then check the file created > Generate the delivery slip and check that there is a product image displayed",
+          "title": "should check that there is a product image displayed in the PDF File",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/04_deliverySlips/02_deliverySlipOptions/03_enableDisableProductImage.ts",
+          "line": 243
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check that there is a product image displayed in the PDF File\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 281,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T13:31:47Z",
+      "completed_at": "2026-12-02T13:44:09Z",
+      "duration_s": 742,
+      "failure_kind": "test",
+      "job_id": 143499834914,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143499834914",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 326
+        }
+      ],
+      "test_counts": {
+        "passing": 257,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T13:31:48Z",
+      "completed_at": "2026-12-02T13:39:58Z",
+      "duration_s": 490,
+      "failure_kind": "test",
+      "job_id": 143499834926,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143499834926",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 323
+        }
+      ],
+      "test_counts": {
+        "passing": 196,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T13:31:47Z",
+      "completed_at": "2026-12-02T13:42:51Z",
+      "duration_s": 664,
+      "failure_kind": "test",
+      "job_id": 143499834913,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143499834913",
+      "failing_tests": [
+        {
+          "suite": "BO - Modules - GDPR: Customer activity tracking > Customer activity tracking",
+          "title": "should click on the \"PDF\" button",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/modules/37_psgdpr/02_configuration/04_customerActivityTracking.ts",
+          "line": 365
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should click on the \"PDF\" button\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 164,
+        "failing": 2,
+        "pending": 1
+      }
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T13:48:27Z",
+      "completed_at": "2026-12-02T14:00:28Z",
+      "duration_s": 721,
+      "failure_kind": "test",
+      "job_id": 143510449766,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143510449766",
+      "failing_tests": [
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the header of the return PDF",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 310
+        }
+      ],
+      "test_counts": {
+        "passing": 296,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T13:48:26Z",
+      "completed_at": "2026-12-02T13:56:14Z",
+      "duration_s": 468,
+      "failure_kind": "test",
+      "job_id": 143510449783,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143510449783",
+      "failing_tests": [
+        {
+          "suite": "BO - Customers - Outstanding : View invoice > View invoice from the outstanding page",
+          "title": "should check reference in the invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/04_customers/03_outstanding/03_viewInvoice.ts",
+          "line": 161
+        }
+      ],
+      "test_counts": {
+        "passing": 143,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T13:48:26Z",
+      "completed_at": "2026-12-02T14:04:06Z",
+      "duration_s": 940,
+      "failure_kind": "test",
+      "job_id": 143510449756,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143510449756",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - View and edit order : Check payment Block > Click on payment accepted and check result",
+          "title": "should download the invoice and check payment method and amount",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/viewAndEditOrder/08_paymentBlock.ts",
+          "line": 507
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should download the invoice and check payment method and amount\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 514,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T13:48:27Z",
+      "completed_at": "2026-12-02T13:55:35Z",
+      "duration_s": 428,
+      "failure_kind": "test",
+      "job_id": 143510449701,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143510449701",
+      "failing_tests": [
+        {
+          "suite": "BO - orders : Update order status > Change orders status in BO then check it in FO > Change orders status to 'Payment accepted' in BO",
+          "title": "should check invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/04_updateStatus.ts",
+          "line": 178
+        }
+      ],
+      "test_counts": {
+        "passing": 76,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T13:48:26Z",
+      "completed_at": "2026-12-02T13:57:41Z",
+      "duration_s": 555,
+      "failure_kind": "test",
+      "job_id": 143510450225,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143510450225",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Invoices : Enable/Disable tax breakdown > Enable tax breakdown then check it in the invoice > Generate the invoice and check the tax breakdown",
+          "title": "should check the tax breakdown",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/02_invoices/03_invoiceOptions/02_enableDisableTaxBreakdown.ts",
+          "line": 337
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the tax breakdown\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 65,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T13:48:26Z",
+      "completed_at": "2026-12-02T14:02:03Z",
+      "duration_s": 817,
+      "failure_kind": "test",
+      "job_id": 143510449713,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143510449713",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Delivery slips : Enable/Disable product image > Enable product image in delivery slip then check the file created > Generate the delivery slip and check that there is a product image displayed",
+          "title": "should check that there is a product image displayed in the PDF File",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/04_deliverySlips/02_deliverySlipOptions/03_enableDisableProductImage.ts",
+          "line": 243
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check that there is a product image displayed in the PDF File\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 281,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T13:48:27Z",
+      "completed_at": "2026-12-02T14:01:56Z",
+      "duration_s": 809,
+      "failure_kind": "test",
+      "job_id": 143510449781,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143510449781",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 326
+        }
+      ],
+      "test_counts": {
+        "passing": 257,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T13:48:26Z",
+      "completed_at": "2026-12-02T13:58:15Z",
+      "duration_s": 589,
+      "failure_kind": "test",
+      "job_id": 143510449729,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143510449729",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 323
+        }
+      ],
+      "test_counts": {
+        "passing": 196,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T13:48:26Z",
+      "completed_at": "2026-12-02T14:01:00Z",
+      "duration_s": 754,
+      "failure_kind": "test",
+      "job_id": 143510449878,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143510449878",
+      "failing_tests": [
+        {
+          "suite": "BO - Modules - GDPR: Customer activity tracking > Customer activity tracking",
+          "title": "should click on the \"PDF\" button",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/modules/37_psgdpr/02_configuration/04_customerActivityTracking.ts",
+          "line": 365
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should click on the \"PDF\" button\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 164,
+        "failing": 2,
+        "pending": 1
+      }
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T14:30:50Z",
+      "completed_at": "2026-12-02T14:40:36Z",
+      "duration_s": 586,
+      "failure_kind": "test",
+      "job_id": 143526997016,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143526997016",
+      "failing_tests": [
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the header of the return PDF",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 310
+        }
+      ],
+      "test_counts": {
+        "passing": 296,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T14:35:29Z",
+      "completed_at": "2026-12-02T14:45:00Z",
+      "duration_s": 571,
+      "failure_kind": "test",
+      "job_id": 143526997195,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143526997195",
+      "failing_tests": [
+        {
+          "suite": "BO - Customers - Outstanding : View invoice > View invoice from the outstanding page",
+          "title": "should check reference in the invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/04_customers/03_outstanding/03_viewInvoice.ts",
+          "line": 161
+        }
+      ],
+      "test_counts": {
+        "passing": 143,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T14:34:35Z",
+      "completed_at": "2026-12-02T14:51:53Z",
+      "duration_s": 1038,
+      "failure_kind": "test",
+      "job_id": 143526996925,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143526996925",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - View and edit order : Check payment Block > Click on payment accepted and check result",
+          "title": "should download the invoice and check payment method and amount",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/viewAndEditOrder/08_paymentBlock.ts",
+          "line": 507
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should download the invoice and check payment method and amount\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 514,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T14:31:28Z",
+      "completed_at": "2026-12-02T14:43:31Z",
+      "duration_s": 723,
+      "failure_kind": "test",
+      "job_id": 143526996909,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143526996909",
+      "failing_tests": [
+        {
+          "suite": "BO - orders : Update order status > Change orders status in BO then check it in FO > Change orders status to 'Payment accepted' in BO",
+          "title": "should check invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/04_updateStatus.ts",
+          "line": 178
+        }
+      ],
+      "test_counts": {
+        "passing": 76,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T14:33:08Z",
+      "completed_at": "2026-12-02T14:40:41Z",
+      "duration_s": 453,
+      "failure_kind": "test",
+      "job_id": 143526997054,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143526997054",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Invoices : Enable/Disable tax breakdown > Enable tax breakdown then check it in the invoice > Generate the invoice and check the tax breakdown",
+          "title": "should check the tax breakdown",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/02_invoices/03_invoiceOptions/02_enableDisableTaxBreakdown.ts",
+          "line": 337
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the tax breakdown\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 65,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T14:34:47Z",
+      "completed_at": "2026-12-02T14:49:16Z",
+      "duration_s": 869,
+      "failure_kind": "test",
+      "job_id": 143526997050,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143526997050",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Delivery slips : Enable/Disable product image > Enable product image in delivery slip then check the file created > Generate the delivery slip and check that there is a product image displayed",
+          "title": "should check that there is a product image displayed in the PDF File",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/04_deliverySlips/02_deliverySlipOptions/03_enableDisableProductImage.ts",
+          "line": 243
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check that there is a product image displayed in the PDF File\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 281,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T14:30:50Z",
+      "completed_at": "2026-12-02T14:44:10Z",
+      "duration_s": 800,
+      "failure_kind": "test",
+      "job_id": 143526996872,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143526996872",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 326
+        }
+      ],
+      "test_counts": {
+        "passing": 257,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T14:36:30Z",
+      "completed_at": "2026-12-02T14:46:24Z",
+      "duration_s": 594,
+      "failure_kind": "test",
+      "job_id": 143526997024,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143526997024",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 323
+        }
+      ],
+      "test_counts": {
+        "passing": 196,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-02T14:37:19Z",
+      "completed_at": "2026-12-02T14:48:13Z",
+      "duration_s": 654,
+      "failure_kind": "test",
+      "job_id": 143526997110,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/46875260394/job/143526997110",
+      "failing_tests": [
+        {
+          "suite": "BO - Modules - GDPR: Customer activity tracking > Customer activity tracking",
+          "title": "should click on the \"PDF\" button",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/modules/37_psgdpr/02_configuration/04_customerActivityTracking.ts",
+          "line": 365
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should click on the \"PDF\" button\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 164,
+        "failing": 2,
+        "pending": 1
+      }
+    }
+  ]
+}
