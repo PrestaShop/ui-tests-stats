@@ -1,0 +1,2945 @@
+{
+  "repo": "mattgoud/ga.tests.ui.pr",
+  "owner": "mattgoud",
+  "run_id": 44361142957,
+  "run_number": 149,
+  "run_attempt": 2,
+  "workflow": "pr_test_one.yml",
+  "status": "completed",
+  "conclusion": "success",
+  "created_at": "2026-11-18T17:39:48Z",
+  "updated_at": "2026-11-18T21:33:08Z",
+  "html_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/44361142957",
+  "is_security": false,
+  "aborted": false,
+  "final": true,
+  "pr_number": 43562,
+  "db": "mysql",
+  "branch_key": "develop",
+  "branch_key_source": "resolved-log",
+  "base_branch": "develop",
+  "ps_version": "9.3.0",
+  "raw_job_rows": 92,
+  "executions": [
+    {
+      "campaign": "audit",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-18T19:02:21Z",
+      "completed_at": "2026-11-18T19:21:28Z",
+      "duration_s": 1147,
+      "failure_kind": "none",
+      "job_id": 135006630769,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/44361142957/job/135006630769"
+    },
+    {
+      "campaign": "cldr",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-18T18:59:50Z",
+      "completed_at": "2026-11-18T19:09:08Z",
+      "duration_s": 558,
+      "failure_kind": "none",
+      "job_id": 135006630869,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/44361142957/job/135006630869"
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-18T19:13:53Z",
+      "completed_at": "2026-11-18T20:07:58Z",
+      "duration_s": 3245,
+      "failure_kind": "none",
+      "job_id": 135006630746,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/44361142957/job/135006630746"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:01-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-18T18:59:13Z",
+      "completed_at": "2026-11-18T19:15:47Z",
+      "duration_s": 994,
+      "failure_kind": "none",
+      "job_id": 135006631073,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/44361142957/job/135006631073"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:07-10",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-18T19:27:14Z",
+      "completed_at": "2026-11-18T19:44:19Z",
+      "duration_s": 1025,
+      "failure_kind": "none",
+      "job_id": 135006631069,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/44361142957/job/135006631069"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:11-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-18T19:10:02Z",
+      "completed_at": "2026-11-18T19:16:54Z",
+      "duration_s": 412,
+      "failure_kind": "none",
+      "job_id": 135006631185,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/44361142957/job/135006631185"
+    },
+    {
+      "campaign": "functional:BO:catalog:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-18T19:03:23Z",
+      "completed_at": "2026-11-18T19:28:11Z",
+      "duration_s": 1488,
+      "failure_kind": "none",
+      "job_id": 135006630864,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/44361142957/job/135006630864"
+    },
+    {
+      "campaign": "functional:BO:catalog:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-18T19:03:33Z",
+      "completed_at": "2026-11-18T19:21:39Z",
+      "duration_s": 1086,
+      "failure_kind": "none",
+      "job_id": 135006630752,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/44361142957/job/135006630752"
+    },
+    {
+      "campaign": "functional:BO:catalog:05-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-18T19:25:42Z",
+      "completed_at": "2026-11-18T19:36:48Z",
+      "duration_s": 666,
+      "failure_kind": "none",
+      "job_id": 135006631029,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/44361142957/job/135006631029"
+    },
+    {
+      "campaign": "functional:BO:catalog:07-08",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-18T19:04:06Z",
+      "completed_at": "2026-11-18T19:56:57Z",
+      "duration_s": 3171,
+      "failure_kind": "none",
+      "job_id": 135006630908,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/44361142957/job/135006630908"
+    },
+    {
+      "campaign": "functional:BO:community",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-18T19:20:05Z",
+      "completed_at": "2026-11-18T19:27:12Z",
+      "duration_s": 427,
+      "failure_kind": "none",
+      "job_id": 135006631313,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/44361142957/job/135006631313"
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-18T19:15:50Z",
+      "completed_at": "2026-11-18T19:25:39Z",
+      "duration_s": 589,
+      "failure_kind": "none",
+      "job_id": 135006631202,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/44361142957/job/135006631202"
+    },
+    {
+      "campaign": "functional:BO:customer:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-18T19:28:13Z",
+      "completed_at": "2026-11-18T19:40:23Z",
+      "duration_s": 730,
+      "failure_kind": "none",
+      "job_id": 135006631103,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/44361142957/job/135006631103"
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-18T19:01:43Z",
+      "completed_at": "2026-11-18T19:14:34Z",
+      "duration_s": 771,
+      "failure_kind": "none",
+      "job_id": 135006630944,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/44361142957/job/135006630944"
+    },
+    {
+      "campaign": "functional:BO:dashboard",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-18T18:53:27Z",
+      "completed_at": "2026-11-18T18:59:48Z",
+      "duration_s": 381,
+      "failure_kind": "none",
+      "job_id": 135006630718,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/44361142957/job/135006630718"
+    },
+    {
+      "campaign": "functional:BO:design",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-18T18:56:27Z",
+      "completed_at": "2026-11-18T19:15:33Z",
+      "duration_s": 1146,
+      "failure_kind": "none",
+      "job_id": 135006630974,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/44361142957/job/135006630974"
+    },
+    {
+      "campaign": "functional:BO:header",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-18T19:04:44Z",
+      "completed_at": "2026-11-18T19:27:38Z",
+      "duration_s": 1374,
+      "failure_kind": "none",
+      "job_id": 135006630963,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/44361142957/job/135006630963"
+    },
+    {
+      "campaign": "functional:BO:international:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-18T18:59:28Z",
+      "completed_at": "2026-11-18T21:01:52Z",
+      "duration_s": 7344,
+      "failure_kind": "test",
+      "job_id": 135006630934,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/44361142957/job/135006630934",
+      "failing_tests": [
+        {
+          "suite": "BO - International - Localization : Import a localization pack",
+          "title": "should go to 'International > Localization' page",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Localization : Import a localization pack > Import localization pack and check existence of language and currency in FO",
+          "title": "should import localization pack",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/01_localization/01_importLocalizationPack.ts",
+          "line": 80
+        },
+        {
+          "suite": "BO - International - Localization : Import a localization pack > Import localization pack and check existence of language and currency in FO",
+          "title": "should change FO currency",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - International - Localization : Import a localization pack > Import localization pack and check existence of language and currency in FO",
+          "title": "should change FO language",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - International - Localization : Import a localization pack > Import localization pack and check existence of language and currency in FO",
+          "title": "should go back to BO",
+          "error": "AssertionError: expected 'Dashboard • PrestaShop' to include 'Localization • PrestaShop'",
+          "file": "campaigns/functional/BO/11_international/01_localization/01_localization/01_importLocalizationPack.ts",
+          "line": 119
+        },
+        {
+          "suite": "BO - International - Localization : Import a localization pack > Delete language added by importing localization pack",
+          "title": "should go to languages page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/01_localization/01_importLocalizationPack.ts",
+          "line": 127
+        },
+        {
+          "suite": "BO - International - Localization : Import a localization pack > Delete language added by importing localization pack",
+          "title": "should filter language by name 'Español (Spanish)'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/01_localization/01_importLocalizationPack.ts",
+          "line": 136
+        },
+        {
+          "suite": "BO - International - Localization : Import a localization pack > Delete language added by importing localization pack",
+          "title": "should delete language",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/01_localization/01_importLocalizationPack.ts",
+          "line": 148
+        },
+        {
+          "suite": "BO - International - Localization : Import a localization pack > Delete language added by importing localization pack",
+          "title": "should reset all filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Localization : Import a localization pack > Delete currency added by importing localization pack",
+          "title": "should go to currencies page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/01_localization/01_importLocalizationPack.ts",
+          "line": 164
+        },
+        {
+          "suite": "BO - International - Localization : Import a localization pack > Delete currency added by importing localization pack",
+          "title": "should filter by iso code of currency 'CLP'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/01_localization/01_importLocalizationPack.ts",
+          "line": 173
+        },
+        {
+          "suite": "BO - International - Localization : Import a localization pack > Delete currency added by importing localization pack",
+          "title": "should delete currency",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/01_localization/01_importLocalizationPack.ts",
+          "line": 182
+        },
+        {
+          "suite": "BO - International - Localization : Import a localization pack > Delete currency added by importing localization pack",
+          "title": "should reset filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Localization : Update default language > Set default language to 'Français (French)' and default language from browser to 'false'",
+          "title": "should go to 'International > localization' page",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Localization : Update default language > Set default language to 'Français (French)' and default language from browser to 'false'",
+          "title": "should set 'Default language' and 'Set language from browser'",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/01_localization/02_defaultLanguage.ts",
+          "line": 66
+        },
+        {
+          "suite": "BO - International - Localization : Update default language > Check if the FO language is 'Français'",
+          "title": "should go to FO and check the language",
+          "error": "AssertionError: expected 'English' to equal 'Français'",
+          "file": "campaigns/functional/BO/11_international/01_localization/01_localization/02_defaultLanguage.ts",
+          "line": 100
+        },
+        {
+          "suite": "BO - International - Localization : Update default language > Set default language to 'English (English)' and default language from browser to 'false'",
+          "title": "should go to 'International > localization' page",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Localization : Update default language > Set default language to 'English (English)' and default language from browser to 'false'",
+          "title": "should set 'Default language' and 'Set language from browser'",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/01_localization/02_defaultLanguage.ts",
+          "line": 66
+        },
+        {
+          "suite": "BO - International - Localization : Update default language > Set default language to 'English (English)' and default language from browser to 'true'",
+          "title": "should go to 'International > localization' page",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Localization : Update default language > Set default language to 'English (English)' and default language from browser to 'true'",
+          "title": "should set 'Default language' and 'Set language from browser'",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/01_localization/02_defaultLanguage.ts",
+          "line": 66
+        },
+        {
+          "suite": "BO - International - Localization : Update default country > Set default country to 'Netherlands' and check result",
+          "title": "should go to 'International > Localization' page",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Localization : Update default country > Set default country to 'Netherlands' and check result",
+          "title": "should set default country to 'Netherlands'",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/01_localization/04_defaultCountry.ts",
+          "line": 72
+        },
+        {
+          "suite": "BO - International - Localization : Update default country > Set default country to 'Netherlands' and check result",
+          "title": "should go to addresses page",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Localization : Update default country > Set default country to 'Netherlands' and check result",
+          "title": "should go to add new address page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/01_localization/04_defaultCountry.ts",
+          "line": 92
+        },
+        {
+          "suite": "BO - International - Localization : Update default country > Set default country to 'Netherlands' and check result",
+          "title": "should check default country",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/01_localization/04_defaultCountry.ts",
+          "line": 101
+        },
+        {
+          "suite": "BO - International - Localization : Update default country > Set default country to 'France' and check result",
+          "title": "should go to 'International > Localization' page",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Localization : Update default country > Set default country to 'France' and check result",
+          "title": "should set default country to 'France'",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/01_localization/04_defaultCountry.ts",
+          "line": 72
+        },
+        {
+          "suite": "BO - International - Localization : Update default country > Set default country to 'France' and check result",
+          "title": "should go to addresses page",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Localization : Update default country > Set default country to 'France' and check result",
+          "title": "should go to add new address page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/01_localization/04_defaultCountry.ts",
+          "line": 92
+        },
+        {
+          "suite": "BO - International - Localization : Update default country > Set default country to 'France' and check result",
+          "title": "should check default country",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/01_localization/04_defaultCountry.ts",
+          "line": 101
+        },
+        {
+          "suite": "BO - International - Localization : Update default language",
+          "title": "should go to 'International > Localization' page",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Localization : Update default language",
+          "title": "should import localization pack",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/01_localization/05_updateDefaultLanguage.ts",
+          "line": 67
+        },
+        {
+          "suite": "BO - International - Localization : Update default language",
+          "title": "should set \"Spanish\" as 'Default language'",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/01_localization/05_updateDefaultLanguage.ts",
+          "line": 74
+        },
+        {
+          "suite": "BO - International - Localization : Update default language",
+          "title": "should set \"English\" as 'Default language'",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/01_localization/05_updateDefaultLanguage.ts",
+          "line": 81
+        },
+        {
+          "suite": "BO - International - Localization : Help Button",
+          "title": "should go to 'International > Localization' page",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Localization : Update default currency > Import a localization pack",
+          "title": "should go to 'International > Localization' page",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Localization : Update default currency > Import a localization pack",
+          "title": "should import localization pack",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/01_localization/07_defaultCurrency.ts",
+          "line": 75
+        },
+        {
+          "suite": "BO - International - Localization : Update default currency > Choose default currency 'Chilean Peso (CLP)' and check it in FO",
+          "title": "should go to 'International > Localization' page",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Localization : Update default currency > Choose default currency 'Chilean Peso (CLP)' and check it in FO",
+          "title": "should choose default currency",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Localization : Update default currency > Choose default currency 'Chilean Peso (CLP)' and check it in FO",
+          "title": "should go to FO and check the existence of currency",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - International - Localization : Update default currency > Choose default currency 'Chilean Peso (CLP)' and check it in FO",
+          "title": "should go back to BO",
+          "error": "AssertionError: expected 'Dashboard • PrestaShop' to include 'Localization • PrestaShop'",
+          "file": "campaigns/functional/BO/11_international/01_localization/01_localization/07_defaultCurrency.ts",
+          "line": 158
+        },
+        {
+          "suite": "BO - International - Localization : Update default currency > Choose default currency 'Euro (EUR)' and check it in FO",
+          "title": "should go to 'International > Localization' page",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Localization : Update default currency > Choose default currency 'Euro (EUR)' and check it in FO",
+          "title": "should choose default currency",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Localization : Update default currency > Choose default currency 'Euro (EUR)' and check it in FO",
+          "title": "should go to FO and check the existence of currency",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - International - Localization : Update default currency > Choose default currency 'Euro (EUR)' and check it in FO",
+          "title": "should go back to BO",
+          "error": "AssertionError: expected 'Dashboard • PrestaShop' to include 'Localization • PrestaShop'",
+          "file": "campaigns/functional/BO/11_international/01_localization/01_localization/07_defaultCurrency.ts",
+          "line": 158
+        },
+        {
+          "suite": "BO - International - Localization : Update default currency > Choose default currency 'Euro (EUR)' and check it in FO > Delete currency added by importing localization pack",
+          "title": "should go to currencies page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/01_localization/07_defaultCurrency.ts",
+          "line": 166
+        },
+        {
+          "suite": "BO - International - Localization : Update default currency > Choose default currency 'Euro (EUR)' and check it in FO > Delete currency added by importing localization pack",
+          "title": "should filter by iso code of currency 'CLP'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/01_localization/07_defaultCurrency.ts",
+          "line": 175
+        },
+        {
+          "suite": "BO - International - Localization : Update default currency > Choose default currency 'Euro (EUR)' and check it in FO > Delete currency added by importing localization pack",
+          "title": "should delete currency",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/01_localization/07_defaultCurrency.ts",
+          "line": 184
+        },
+        {
+          "suite": "BO - International - Localization : Update default currency > Choose default currency 'Euro (EUR)' and check it in FO > Delete currency added by importing localization pack",
+          "title": "should reset filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Localization : Update default currency > Choose default currency 'Euro (EUR)' and check it in FO > Delete language added by importing localization pack",
+          "title": "should go to languages page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/01_localization/07_defaultCurrency.ts",
+          "line": 200
+        },
+        {
+          "suite": "BO - International - Localization : Update default currency > Choose default currency 'Euro (EUR)' and check it in FO > Delete language added by importing localization pack",
+          "title": "should filter language by name 'Español (Spanish)'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/01_localization/07_defaultCurrency.ts",
+          "line": 209
+        },
+        {
+          "suite": "BO - International - Localization : Update default currency > Choose default currency 'Euro (EUR)' and check it in FO > Delete language added by importing localization pack",
+          "title": "should delete language",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/01_localization/07_defaultCurrency.ts",
+          "line": 221
+        },
+        {
+          "suite": "BO - International - Localization : Update default currency > Choose default currency 'Euro (EUR)' and check it in FO > Delete language added by importing localization pack",
+          "title": "should reset all filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Languages : Filter and quick edit languages",
+          "title": "should go to 'International > Localization' page",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Languages : Filter and quick edit languages",
+          "title": "should go to 'Languages' page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/01_filterAndQuickEditLanguages.ts",
+          "line": 65
+        },
+        {
+          "suite": "BO - International - Languages : Filter and quick edit languages",
+          "title": "should reset all filters and get number of languages in BO",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Languages : Filter and quick edit languages > Filter languages",
+          "title": "should filter by id_lang '1'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/01_filterAndQuickEditLanguages.ts",
+          "line": 158
+        },
+        {
+          "suite": "BO - International - Languages : Filter and quick edit languages > Filter languages",
+          "title": "should reset all filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Languages : Filter and quick edit languages > Filter languages",
+          "title": "should filter by name 'English (English)'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/01_filterAndQuickEditLanguages.ts",
+          "line": 158
+        },
+        {
+          "suite": "BO - International - Languages : Filter and quick edit languages > Filter languages",
+          "title": "should reset all filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Languages : Filter and quick edit languages > Filter languages",
+          "title": "should filter by iso_code 'en'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/01_filterAndQuickEditLanguages.ts",
+          "line": 158
+        },
+        {
+          "suite": "BO - International - Languages : Filter and quick edit languages > Filter languages",
+          "title": "should reset all filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Languages : Filter and quick edit languages > Filter languages",
+          "title": "should filter by language_code 'en-us'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/01_filterAndQuickEditLanguages.ts",
+          "line": 158
+        },
+        {
+          "suite": "BO - International - Languages : Filter and quick edit languages > Filter languages",
+          "title": "should reset all filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Languages : Filter and quick edit languages > Filter languages",
+          "title": "should filter by locale 'en-US'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/01_filterAndQuickEditLanguages.ts",
+          "line": 158
+        },
+        {
+          "suite": "BO - International - Languages : Filter and quick edit languages > Filter languages",
+          "title": "should reset all filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Languages : Filter and quick edit languages > Filter languages",
+          "title": "should filter by date_format_lite 'm/d/Y'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/01_filterAndQuickEditLanguages.ts",
+          "line": 158
+        },
+        {
+          "suite": "BO - International - Languages : Filter and quick edit languages > Filter languages",
+          "title": "should reset all filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Languages : Filter and quick edit languages > Filter languages",
+          "title": "should filter by date_format_full 'm/d/Y H:i:s'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/01_filterAndQuickEditLanguages.ts",
+          "line": 158
+        },
+        {
+          "suite": "BO - International - Languages : Filter and quick edit languages > Filter languages",
+          "title": "should reset all filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Languages : Filter and quick edit languages > Filter languages",
+          "title": "should filter by active '1'",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/01_filterAndQuickEditLanguages.ts",
+          "line": 158
+        },
+        {
+          "suite": "BO - International - Languages : Filter and quick edit languages > Filter languages",
+          "title": "should reset all filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Languages : Filter and quick edit languages > Disable default language",
+          "title": "should filter by iso_code 'en'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/01_filterAndQuickEditLanguages.ts",
+          "line": 198
+        },
+        {
+          "suite": "BO - International - Languages : Filter and quick edit languages > Disable default language",
+          "title": "should disable 'en' language and check error message",
+          "error": "locator.getAttribute: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/01_filterAndQuickEditLanguages.ts",
+          "line": 211
+        },
+        {
+          "suite": "BO - International - Languages : Filter and quick edit languages > Disable default language",
+          "title": "should reset all filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Languages : Filter and quick edit languages > Quick edit language",
+          "title": "should filter by iso_code 'fr'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/01_filterAndQuickEditLanguages.ts",
+          "line": 230
+        },
+        {
+          "suite": "BO - International - Languages : Filter and quick edit languages > Quick edit language",
+          "title": "should disable first language",
+          "error": "locator.getAttribute: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/01_filterAndQuickEditLanguages.ts",
+          "line": 249
+        },
+        {
+          "suite": "BO - International - Languages : Filter and quick edit languages > Quick edit language",
+          "title": "should enable first language",
+          "error": "locator.getAttribute: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/01_filterAndQuickEditLanguages.ts",
+          "line": 249
+        },
+        {
+          "suite": "BO - International - Languages : Filter and quick edit languages > Quick edit language",
+          "title": "should reset all filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Languages : CRUD language",
+          "title": "should go to 'International > Localization' page",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Languages : CRUD language",
+          "title": "should go to 'Languages' page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/02_CRUDLanguage.ts",
+          "line": 87
+        },
+        {
+          "suite": "BO - International - Languages : CRUD language",
+          "title": "should reset all filters and get number of languages in BO",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Languages : CRUD language > Create Language",
+          "title": "should go to add new language page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/02_CRUDLanguage.ts",
+          "line": 104
+        },
+        {
+          "suite": "BO - International - Languages : CRUD language > Create Language",
+          "title": "should create new language",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/02_CRUDLanguage.ts",
+          "line": 113
+        },
+        {
+          "suite": "BO - International - Languages : CRUD language > Create Language",
+          "title": "should check that 'test_language_demens' exist",
+          "error": "test_language_demens was not found as a language in FO",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/02_CRUDLanguage.ts",
+          "line": 134
+        },
+        {
+          "suite": "BO - International - Languages : CRUD language > Create Language",
+          "title": "should go back to BO",
+          "error": "AssertionError: expected 'Dashboard • PrestaShop' to include 'Languages •'",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/02_CRUDLanguage.ts",
+          "line": 143
+        },
+        {
+          "suite": "BO - International - Languages : CRUD language > Update Language",
+          "title": "should filter language by name 'test_language_demens'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/02_CRUDLanguage.ts",
+          "line": 152
+        },
+        {
+          "suite": "BO - International - Languages : CRUD language > Update Language",
+          "title": "should go to edit language page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/02_CRUDLanguage.ts",
+          "line": 165
+        },
+        {
+          "suite": "BO - International - Languages : CRUD language > Update Language",
+          "title": "should edit language",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/02_CRUDLanguage.ts",
+          "line": 174
+        },
+        {
+          "suite": "BO - International - Languages : CRUD language > Update Language",
+          "title": "should go back to BO",
+          "error": "AssertionError: expected 'Dashboard • PrestaShop' to include 'Languages •'",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/02_CRUDLanguage.ts",
+          "line": 204
+        },
+        {
+          "suite": "BO - International - Languages : CRUD language > Delete Language",
+          "title": "should filter language by name 'test_language_alii'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/02_CRUDLanguage.ts",
+          "line": 213
+        },
+        {
+          "suite": "BO - International - Languages : CRUD language > Delete Language",
+          "title": "should delete language",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/02_CRUDLanguage.ts",
+          "line": 226
+        },
+        {
+          "suite": "BO - International - Languages : CRUD language > Delete Language",
+          "title": "should reset all filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Languages : Bulk disable, enable and delete languages",
+          "title": "should go to 'International > Localization' page",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Languages : Bulk disable, enable and delete languages",
+          "title": "should go to 'Languages' page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/03_bulkActionsLanguages.ts",
+          "line": 85
+        },
+        {
+          "suite": "BO - International - Languages : Bulk disable, enable and delete languages",
+          "title": "should reset all filters and get number of languages in BO",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Languages : Bulk disable, enable and delete languages > Create 2 Languages",
+          "title": "should go to add new language page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/03_bulkActionsLanguages.ts",
+          "line": 103
+        },
+        {
+          "suite": "BO - International - Languages : Bulk disable, enable and delete languages > Create 2 Languages",
+          "title": "should create new language",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/03_bulkActionsLanguages.ts",
+          "line": 112
+        },
+        {
+          "suite": "BO - International - Languages : Bulk disable, enable and delete languages > Create 2 Languages",
+          "title": "should go to add new language page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/03_bulkActionsLanguages.ts",
+          "line": 103
+        },
+        {
+          "suite": "BO - International - Languages : Bulk disable, enable and delete languages > Create 2 Languages",
+          "title": "should create new language",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/03_bulkActionsLanguages.ts",
+          "line": 112
+        },
+        {
+          "suite": "BO - International - Languages : Bulk disable, enable and delete languages > Enable, disable and delete with bulk actions",
+          "title": "should filter language by name 'languageToDelete'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/03_bulkActionsLanguages.ts",
+          "line": 131
+        },
+        {
+          "suite": "BO - International - Languages : Bulk disable, enable and delete languages > Enable, disable and delete with bulk actions",
+          "title": "should disable with bulk actions",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/03_bulkActionsLanguages.ts",
+          "line": 141
+        },
+        {
+          "suite": "BO - International - Languages : Bulk disable, enable and delete languages > Enable, disable and delete with bulk actions",
+          "title": "should enable with bulk actions",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/03_bulkActionsLanguages.ts",
+          "line": 141
+        },
+        {
+          "suite": "BO - International - Languages : Bulk disable, enable and delete languages > Enable, disable and delete with bulk actions",
+          "title": "should delete with bulk actions",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/03_bulkActionsLanguages.ts",
+          "line": 161
+        },
+        {
+          "suite": "BO - International - Languages : Bulk disable, enable and delete languages > Enable, disable and delete with bulk actions",
+          "title": "should reset all filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination",
+          "title": "should go to 'International > Localization' page",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination",
+          "title": "should go to 'Languages' page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/04_sortAndPagination.ts",
+          "line": 74
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination",
+          "title": "should reset all filters and get number of languages in BO",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Sort Languages table",
+          "title": "should sort by 'id_lang' 'desc' And check result",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Sort Languages table",
+          "title": "should sort by 'name' 'asc' And check result",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Sort Languages table",
+          "title": "should sort by 'name' 'desc' And check result",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Sort Languages table",
+          "title": "should sort by 'iso_code' 'asc' And check result",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Sort Languages table",
+          "title": "should sort by 'iso_code' 'desc' And check result",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Sort Languages table",
+          "title": "should sort by 'language_code' 'asc' And check result",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Sort Languages table",
+          "title": "should sort by 'language_code' 'desc' And check result",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Sort Languages table",
+          "title": "should sort by 'locale' 'asc' And check result",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Sort Languages table",
+          "title": "should sort by 'locale' 'desc' And check result",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Sort Languages table",
+          "title": "should sort by 'date_format_lite' 'asc' And check result",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Sort Languages table",
+          "title": "should sort by 'date_format_lite' 'desc' And check result",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Sort Languages table",
+          "title": "should sort by 'date_format_full' 'asc' And check result",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Sort Languages table",
+          "title": "should sort by 'date_format_full' 'desc' And check result",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Sort Languages table",
+          "title": "should sort by 'id_lang' 'asc' And check result",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Pagination of Languages table > Create 9 Languages",
+          "title": "should go to add new language page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/04_sortAndPagination.ts",
+          "line": 165
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Pagination of Languages table > Create 9 Languages",
+          "title": "Create language n°1 in BO",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/04_sortAndPagination.ts",
+          "line": 174
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Pagination of Languages table > Create 9 Languages",
+          "title": "should go to add new language page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/04_sortAndPagination.ts",
+          "line": 165
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Pagination of Languages table > Create 9 Languages",
+          "title": "Create language n°2 in BO",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/04_sortAndPagination.ts",
+          "line": 174
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Pagination of Languages table > Create 9 Languages",
+          "title": "should go to add new language page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/04_sortAndPagination.ts",
+          "line": 165
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Pagination of Languages table > Create 9 Languages",
+          "title": "Create language n°3 in BO",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/04_sortAndPagination.ts",
+          "line": 174
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Pagination of Languages table > Create 9 Languages",
+          "title": "should go to add new language page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/04_sortAndPagination.ts",
+          "line": 165
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Pagination of Languages table > Create 9 Languages",
+          "title": "Create language n°4 in BO",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/04_sortAndPagination.ts",
+          "line": 174
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Pagination of Languages table > Create 9 Languages",
+          "title": "should go to add new language page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/04_sortAndPagination.ts",
+          "line": 165
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Pagination of Languages table > Create 9 Languages",
+          "title": "Create language n°5 in BO",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/04_sortAndPagination.ts",
+          "line": 174
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Pagination of Languages table > Create 9 Languages",
+          "title": "should go to add new language page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/04_sortAndPagination.ts",
+          "line": 165
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Pagination of Languages table > Create 9 Languages",
+          "title": "Create language n°6 in BO",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/04_sortAndPagination.ts",
+          "line": 174
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Pagination of Languages table > Create 9 Languages",
+          "title": "should go to add new language page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/04_sortAndPagination.ts",
+          "line": 165
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Pagination of Languages table > Create 9 Languages",
+          "title": "Create language n°7 in BO",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/04_sortAndPagination.ts",
+          "line": 174
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Pagination of Languages table > Create 9 Languages",
+          "title": "should go to add new language page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/04_sortAndPagination.ts",
+          "line": 165
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Pagination of Languages table > Create 9 Languages",
+          "title": "Create language n°8 in BO",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/04_sortAndPagination.ts",
+          "line": 174
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Pagination of Languages table > Create 9 Languages",
+          "title": "should go to add new language page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/04_sortAndPagination.ts",
+          "line": 165
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Pagination of Languages table > Create 9 Languages",
+          "title": "Create language n°9 in BO",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/04_sortAndPagination.ts",
+          "line": 174
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Pagination of Languages table > Pagination next and previous",
+          "title": "should change the item number to 10 per page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/04_sortAndPagination.ts",
+          "line": 187
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Pagination of Languages table > Pagination next and previous",
+          "title": "should click on next",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/04_sortAndPagination.ts",
+          "line": 194
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Pagination of Languages table > Pagination next and previous",
+          "title": "should click on previous",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/04_sortAndPagination.ts",
+          "line": 201
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Pagination of Languages table > Pagination next and previous",
+          "title": "should change the item number to 50 per page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/04_sortAndPagination.ts",
+          "line": 208
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Pagination of Languages table > Delete created Languages",
+          "title": "should filter language by name 'Español (Spanish)'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/04_sortAndPagination.ts",
+          "line": 219
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Pagination of Languages table > Delete created Languages",
+          "title": "should delete language",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/04_sortAndPagination.ts",
+          "line": 232
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Pagination of Languages table > Delete created Languages",
+          "title": "should reset all filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Pagination of Languages table > Delete created Languages",
+          "title": "should filter language by name 'Deutsch (German)'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/04_sortAndPagination.ts",
+          "line": 219
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Pagination of Languages table > Delete created Languages",
+          "title": "should delete language",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/04_sortAndPagination.ts",
+          "line": 232
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Pagination of Languages table > Delete created Languages",
+          "title": "should reset all filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Pagination of Languages table > Delete created Languages",
+          "title": "should filter language by name 'Türkçe (Turkish)'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/04_sortAndPagination.ts",
+          "line": 219
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Pagination of Languages table > Delete created Languages",
+          "title": "should delete language",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/04_sortAndPagination.ts",
+          "line": 232
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Pagination of Languages table > Delete created Languages",
+          "title": "should reset all filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Pagination of Languages table > Delete created Languages",
+          "title": "should filter language by name 'Español AR (Spanish)'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/04_sortAndPagination.ts",
+          "line": 219
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Pagination of Languages table > Delete created Languages",
+          "title": "should delete language",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/04_sortAndPagination.ts",
+          "line": 232
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Pagination of Languages table > Delete created Languages",
+          "title": "should reset all filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Pagination of Languages table > Delete created Languages",
+          "title": "should filter language by name 'Nederlands (Dutch)'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/04_sortAndPagination.ts",
+          "line": 219
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Pagination of Languages table > Delete created Languages",
+          "title": "should delete language",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/04_sortAndPagination.ts",
+          "line": 232
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Pagination of Languages table > Delete created Languages",
+          "title": "should reset all filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Pagination of Languages table > Delete created Languages",
+          "title": "should filter language by name 'Português BR (Portuguese)'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/04_sortAndPagination.ts",
+          "line": 219
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Pagination of Languages table > Delete created Languages",
+          "title": "should delete language",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/04_sortAndPagination.ts",
+          "line": 232
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Pagination of Languages table > Delete created Languages",
+          "title": "should reset all filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Pagination of Languages table > Delete created Languages",
+          "title": "should filter language by name 'Hrvatski (Croatian)'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/04_sortAndPagination.ts",
+          "line": 219
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Pagination of Languages table > Delete created Languages",
+          "title": "should delete language",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/04_sortAndPagination.ts",
+          "line": 232
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Pagination of Languages table > Delete created Languages",
+          "title": "should reset all filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Pagination of Languages table > Delete created Languages",
+          "title": "should filter language by name '中文 (Simplified Chinese)'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/04_sortAndPagination.ts",
+          "line": 219
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Pagination of Languages table > Delete created Languages",
+          "title": "should delete language",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/04_sortAndPagination.ts",
+          "line": 232
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Pagination of Languages table > Delete created Languages",
+          "title": "should reset all filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Pagination of Languages table > Delete created Languages",
+          "title": "should filter language by name '繁體中文 (Traditional Chinese)'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/04_sortAndPagination.ts",
+          "line": 219
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Pagination of Languages table > Delete created Languages",
+          "title": "should delete language",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/04_sortAndPagination.ts",
+          "line": 232
+        },
+        {
+          "suite": "BO - International - Languages : Sort and pagination > Pagination of Languages table > Delete created Languages",
+          "title": "should reset all filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Languages : Help Button",
+          "title": "should go to 'International > Localization' page",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Languages : Help Button",
+          "title": "should go to 'Languages' page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/02_languages/05_helpButton.ts",
+          "line": 58
+        },
+        {
+          "suite": "BO - International - Currencies : Create official currency and check it in FO",
+          "title": "should go to 'International > Localization' page",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Currencies : Create official currency and check it in FO",
+          "title": "should go to 'Currencies' page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/01_createOfficialCurrency.ts",
+          "line": 70
+        },
+        {
+          "suite": "BO - International - Currencies : Create official currency and check it in FO",
+          "title": "should reset all filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Currencies : Create official currency and check it in FO > Create official currency",
+          "title": "should go to create new currency page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/01_createOfficialCurrency.ts",
+          "line": 87
+        },
+        {
+          "suite": "BO - International - Currencies : Create official currency and check it in FO > Create official currency",
+          "title": "should create official currency",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/01_createOfficialCurrency.ts",
+          "line": 97
+        },
+        {
+          "suite": "BO - International - Currencies : Create official currency and check it in FO > Create official currency",
+          "title": "should filter by iso code of currency 'MAD' and check values created in table",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/01_createOfficialCurrency.ts",
+          "line": 111
+        },
+        {
+          "suite": "BO - International - Currencies : Create official currency and check it in FO > Create official currency",
+          "title": "should change FO currency",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - International - Currencies : Create official currency and check it in FO > Create official currency",
+          "title": "should go back to BO",
+          "error": "AssertionError: expected 'Dashboard • PrestaShop' to include 'Currencies • '",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/01_createOfficialCurrency.ts",
+          "line": 155
+        },
+        {
+          "suite": "BO - International - Currencies : Create official currency and check it in FO > Create official currency",
+          "title": "should reset filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Currencies : Create official currency and check it in FO > Disable and check currency in FO",
+          "title": "should filter by iso code of currency 'MAD'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/01_createOfficialCurrency.ts",
+          "line": 171
+        },
+        {
+          "suite": "BO - International - Currencies : Create official currency and check it in FO > Disable and check currency in FO",
+          "title": "should disable currency",
+          "error": "locator.getAttribute: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/01_createOfficialCurrency.ts",
+          "line": 186
+        },
+        {
+          "suite": "BO - International - Currencies : Create official currency and check it in FO > Disable and check currency in FO",
+          "title": "should go back to BO",
+          "error": "AssertionError: expected 'Dashboard • PrestaShop' to include 'Currencies • '",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/01_createOfficialCurrency.ts",
+          "line": 221
+        },
+        {
+          "suite": "BO - International - Currencies : Create official currency and check it in FO > Disable and check currency in FO",
+          "title": "should reset filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Currencies : Create official currency and check it in FO > Delete currency created",
+          "title": "should filter by iso code of currency 'MAD'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/01_createOfficialCurrency.ts",
+          "line": 237
+        },
+        {
+          "suite": "BO - International - Currencies : Create official currency and check it in FO > Delete currency created",
+          "title": "should delete currency",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/01_createOfficialCurrency.ts",
+          "line": 250
+        },
+        {
+          "suite": "BO - International - Currencies : Create official currency and check it in FO > Delete currency created",
+          "title": "should reset filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Currencies : Create unofficial currency and check it in FO",
+          "title": "should go to 'International > Localization' page",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Currencies : Create unofficial currency and check it in FO",
+          "title": "should go to 'Currencies' page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/02_createUnofficialCurrency.ts",
+          "line": 70
+        },
+        {
+          "suite": "BO - International - Currencies : Create unofficial currency and check it in FO",
+          "title": "should reset all filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Currencies : Create unofficial currency and check it in FO > Create unofficial currency",
+          "title": "should go to create new currency page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/02_createUnofficialCurrency.ts",
+          "line": 87
+        },
+        {
+          "suite": "BO - International - Currencies : Create unofficial currency and check it in FO > Create unofficial currency",
+          "title": "should create unofficial currency",
+          "error": "locator.isChecked: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/02_createUnofficialCurrency.ts",
+          "line": 97
+        },
+        {
+          "suite": "BO - International - Currencies : Create unofficial currency and check it in FO > Create unofficial currency",
+          "title": "should filter by iso code of currency 'TMN' and check values created in table",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/02_createUnofficialCurrency.ts",
+          "line": 111
+        },
+        {
+          "suite": "BO - International - Currencies : Create unofficial currency and check it in FO > Create unofficial currency",
+          "title": "should change FO currency",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - International - Currencies : Create unofficial currency and check it in FO > Create unofficial currency",
+          "title": "should go back to BO",
+          "error": "AssertionError: expected 'Dashboard • PrestaShop' to include 'Currencies • '",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/02_createUnofficialCurrency.ts",
+          "line": 154
+        },
+        {
+          "suite": "BO - International - Currencies : Create unofficial currency and check it in FO > Create unofficial currency",
+          "title": "should reset filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Currencies : Create unofficial currency and check it in FO > Disable and check currency in FO",
+          "title": "should filter by iso code of currency 'TMN'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/02_createUnofficialCurrency.ts",
+          "line": 170
+        },
+        {
+          "suite": "BO - International - Currencies : Create unofficial currency and check it in FO > Disable and check currency in FO",
+          "title": "should disable currency",
+          "error": "locator.getAttribute: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/02_createUnofficialCurrency.ts",
+          "line": 184
+        },
+        {
+          "suite": "BO - International - Currencies : Create unofficial currency and check it in FO > Disable and check currency in FO",
+          "title": "should go back to BO",
+          "error": "AssertionError: expected 'Dashboard • PrestaShop' to include 'Currencies • '",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/02_createUnofficialCurrency.ts",
+          "line": 219
+        },
+        {
+          "suite": "BO - International - Currencies : Create unofficial currency and check it in FO > Disable and check currency in FO",
+          "title": "should reset filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Currencies : Create unofficial currency and check it in FO > Delete currency created",
+          "title": "should filter by iso code of currency 'TMN'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/02_createUnofficialCurrency.ts",
+          "line": 235
+        },
+        {
+          "suite": "BO - International - Currencies : Create unofficial currency and check it in FO > Delete currency created",
+          "title": "should delete currency",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/02_createUnofficialCurrency.ts",
+          "line": 248
+        },
+        {
+          "suite": "BO - International - Currencies : Create unofficial currency and check it in FO > Delete currency created",
+          "title": "should reset filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - currencies : Help button",
+          "title": "should go to 'International > Localization' page",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - currencies : Help button",
+          "title": "should go to 'Currencies' page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/03_helpButton.ts",
+          "line": 58
+        },
+        {
+          "suite": "BO - International - Currencies : Update exchange rate > Create new currency",
+          "title": "should go to 'International > Localization' page",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Currencies : Update exchange rate > Create new currency",
+          "title": "should go to 'Currencies' page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/04_updateExchangeRate.ts",
+          "line": 66
+        },
+        {
+          "suite": "BO - International - Currencies : Update exchange rate > Create new currency",
+          "title": "should reset all filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Currencies : Update exchange rate > Create new currency",
+          "title": "should go to create new currency page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/04_updateExchangeRate.ts",
+          "line": 82
+        },
+        {
+          "suite": "BO - International - Currencies : Update exchange rate > Create new currency",
+          "title": "should create currency",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/04_updateExchangeRate.ts",
+          "line": 92
+        },
+        {
+          "suite": "BO - International - Currencies : Update exchange rate > Update exchange rates",
+          "title": "should filter by iso code of currency 'MAD'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/04_updateExchangeRate.ts",
+          "line": 106
+        },
+        {
+          "suite": "BO - International - Currencies : Update exchange rate > Update exchange rates",
+          "title": "should go to the created currency page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/04_updateExchangeRate.ts",
+          "line": 119
+        },
+        {
+          "suite": "BO - International - Currencies : Update exchange rate > Update exchange rates",
+          "title": "should update the exchange rate of the created currency",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/04_updateExchangeRate.ts",
+          "line": 129
+        },
+        {
+          "suite": "BO - International - Currencies : Update exchange rate > Update exchange rates",
+          "title": "should click on Update exchange rate button",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/04_updateExchangeRate.ts",
+          "line": 137
+        },
+        {
+          "suite": "BO - International - Currencies : Update exchange rate > Update exchange rates",
+          "title": "should filter by iso code of currency 'MAD'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/04_updateExchangeRate.ts",
+          "line": 145
+        },
+        {
+          "suite": "BO - International - Currencies : Update exchange rate > Update exchange rates",
+          "title": "should check that the exchange rate of currency 'MAD' is updated",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/04_updateExchangeRate.ts",
+          "line": 154
+        },
+        {
+          "suite": "BO - International - Currencies : Update exchange rate > Delete currency created",
+          "title": "should filter by iso code of currency 'MAD'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/04_updateExchangeRate.ts",
+          "line": 164
+        },
+        {
+          "suite": "BO - International - Currencies : Update exchange rate > Delete currency created",
+          "title": "should delete currency",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/04_updateExchangeRate.ts",
+          "line": 177
+        },
+        {
+          "suite": "BO - International - Currencies : Update exchange rate > Delete currency created",
+          "title": "should reset filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination",
+          "title": "should go to 'International > Localization' page",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination",
+          "title": "should go to 'Currencies' page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 70
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination",
+          "title": "should reset all filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Create official currency 'Moroccan Dirham'",
+          "title": "should go to create new currency page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 94
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Create official currency 'Moroccan Dirham'",
+          "title": "should create currency",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 104
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Create official currency 'Albanian Lek'",
+          "title": "should go to create new currency page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 94
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Create official currency 'Albanian Lek'",
+          "title": "should create currency",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 104
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Create official currency 'Chilean Peso'",
+          "title": "should go to create new currency page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 94
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Create official currency 'Chilean Peso'",
+          "title": "should create currency",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 104
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Create official currency 'Algerian Dinar'",
+          "title": "should go to create new currency page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 94
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Create official currency 'Algerian Dinar'",
+          "title": "should create currency",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 104
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Create official currency 'Tunisian Dinar'",
+          "title": "should go to create new currency page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 94
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Create official currency 'Tunisian Dinar'",
+          "title": "should create currency",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 104
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Create official currency 'Turkish Lira'",
+          "title": "should go to create new currency page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 94
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Create official currency 'Turkish Lira'",
+          "title": "should create currency",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 104
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Create official currency 'US Dollar'",
+          "title": "should go to create new currency page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 94
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Create official currency 'US Dollar'",
+          "title": "should create currency",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 104
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Create official currency 'United Arab Emirates Dirham'",
+          "title": "should go to create new currency page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 94
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Create official currency 'United Arab Emirates Dirham'",
+          "title": "should create currency",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 104
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Create official currency 'Libyan Dinar'",
+          "title": "should go to create new currency page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 94
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Create official currency 'Libyan Dinar'",
+          "title": "should create currency",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 104
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Create official currency 'Lesotho Loti'",
+          "title": "should go to create new currency page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 94
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Create official currency 'Lesotho Loti'",
+          "title": "should create currency",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 104
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Filter currencies",
+          "title": "should filter by id_currency '1'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 157
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Filter currencies",
+          "title": "should reset filter",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Filter currencies",
+          "title": "should filter by name 'Albanian Lek'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 157
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Filter currencies",
+          "title": "should reset filter",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Filter currencies",
+          "title": "should filter by symbol 'ALL'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 157
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Filter currencies",
+          "title": "should reset filter",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Filter currencies",
+          "title": "should filter by iso_code 'ALL'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 157
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Filter currencies",
+          "title": "should reset filter",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Filter currencies",
+          "title": "should filter by active '1'",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 157
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Filter currencies",
+          "title": "should reset filter",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Sort currencies table",
+          "title": "should sort by 'id_currency' 'desc' and check result",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Sort currencies table",
+          "title": "should sort by 'iso_code' 'asc' and check result",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Sort currencies table",
+          "title": "should sort by 'iso_code' 'desc' and check result",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Sort currencies table",
+          "title": "should sort by 'conversion_rate' 'asc' and check result",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Sort currencies table",
+          "title": "should sort by 'conversion_rate' 'desc' and check result",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Sort currencies table",
+          "title": "should sort by 'active' 'asc' and check result",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Sort currencies table",
+          "title": "should sort by 'active' 'desc' and check result",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Sort currencies table",
+          "title": "should sort by 'id_currency' 'asc' and check result",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Pagination next and previous",
+          "title": "should change the item number to 10 per page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 258
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Pagination next and previous",
+          "title": "should click on next",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 265
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Pagination next and previous",
+          "title": "should click on previous",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 272
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Pagination next and previous",
+          "title": "should change the item number to 50 per page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 279
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Delete currencies",
+          "title": "should filter list by currency name 'Moroccan Dirham'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 290
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Delete currencies",
+          "title": "should delete currency",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 299
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Delete currencies",
+          "title": "should reset filter",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Delete currencies",
+          "title": "should filter list by currency name 'Albanian Lek'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 290
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Delete currencies",
+          "title": "should delete currency",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 299
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Delete currencies",
+          "title": "should reset filter",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Delete currencies",
+          "title": "should filter list by currency name 'Chilean Peso'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 290
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Delete currencies",
+          "title": "should delete currency",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 299
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Delete currencies",
+          "title": "should reset filter",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Delete currencies",
+          "title": "should filter list by currency name 'Algerian Dinar'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 290
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Delete currencies",
+          "title": "should delete currency",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 299
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Delete currencies",
+          "title": "should reset filter",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Delete currencies",
+          "title": "should filter list by currency name 'Tunisian Dinar'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 290
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Delete currencies",
+          "title": "should delete currency",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 299
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Delete currencies",
+          "title": "should reset filter",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Delete currencies",
+          "title": "should filter list by currency name 'Turkish Lira'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 290
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Delete currencies",
+          "title": "should delete currency",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 299
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Delete currencies",
+          "title": "should reset filter",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Delete currencies",
+          "title": "should filter list by currency name 'US Dollar'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 290
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Delete currencies",
+          "title": "should delete currency",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 299
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Delete currencies",
+          "title": "should reset filter",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Delete currencies",
+          "title": "should filter list by currency name 'United Arab Emirates Dirham'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 290
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Delete currencies",
+          "title": "should delete currency",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 299
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Delete currencies",
+          "title": "should reset filter",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Delete currencies",
+          "title": "should filter list by currency name 'Libyan Dinar'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 290
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Delete currencies",
+          "title": "should delete currency",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 299
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Delete currencies",
+          "title": "should reset filter",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Delete currencies",
+          "title": "should filter list by currency name 'Lesotho Loti'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 290
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Delete currencies",
+          "title": "should delete currency",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/05_filterSortAndPagination.ts",
+          "line": 299
+        },
+        {
+          "suite": "BO - International - Currencies : Filter, sort and pagination > Delete currencies",
+          "title": "should reset filter",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Currencies : Edit official and unofficial currency",
+          "title": "should go to 'International > Localization' page",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Currencies : Edit official and unofficial currency",
+          "title": "should go to 'Currencies' page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/06_editOfficialAndUnofficialCurrency.ts",
+          "line": 75
+        },
+        {
+          "suite": "BO - International - Currencies : Edit official and unofficial currency",
+          "title": "should reset all filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Currencies : Edit official and unofficial currency",
+          "title": "should filter by iso code of currency 'EUR'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/06_editOfficialAndUnofficialCurrency.ts",
+          "line": 91
+        },
+        {
+          "suite": "BO - International - Currencies : Edit official and unofficial currency",
+          "title": "should go to edit currency page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/06_editOfficialAndUnofficialCurrency.ts",
+          "line": 100
+        },
+        {
+          "suite": "BO - International - Currencies : Edit official and unofficial currency",
+          "title": "should edit the currency",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/06_editOfficialAndUnofficialCurrency.ts",
+          "line": 109
+        },
+        {
+          "suite": "BO - International - Currencies : Edit official and unofficial currency",
+          "title": "should go back to edit currency page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/06_editOfficialAndUnofficialCurrency.ts",
+          "line": 116
+        },
+        {
+          "suite": "BO - International - Currencies : Edit official and unofficial currency",
+          "title": "should edit the first currency format and open a modal",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/06_editOfficialAndUnofficialCurrency.ts",
+          "line": 125
+        },
+        {
+          "suite": "BO - International - Currencies : Edit official and unofficial currency",
+          "title": "should update the symbol by £ & the format",
+          "error": "page.waitForSelector: Timeout 2000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/06_editOfficialAndUnofficialCurrency.ts",
+          "line": 132
+        },
+        {
+          "suite": "BO - International - Currencies : Edit official and unofficial currency",
+          "title": "should save and check the new symbol",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/06_editOfficialAndUnofficialCurrency.ts",
+          "line": 143
+        },
+        {
+          "suite": "BO - International - Currencies : Edit official and unofficial currency",
+          "title": "should check the price of the first product in list",
+          "error": "AssertionError: expected '€22.94' to include '£'",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/06_editOfficialAndUnofficialCurrency.ts",
+          "line": 164
+        },
+        {
+          "suite": "BO - International - Currencies : Edit official and unofficial currency",
+          "title": "should go back to BO",
+          "error": "AssertionError: expected 'Dashboard • PrestaShop' to include 'Currencies • '",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/06_editOfficialAndUnofficialCurrency.ts",
+          "line": 173
+        },
+        {
+          "suite": "BO - International - Currencies : Edit official and unofficial currency",
+          "title": "should go back to edit currency page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/06_editOfficialAndUnofficialCurrency.ts",
+          "line": 179
+        },
+        {
+          "suite": "BO - International - Currencies : Edit official and unofficial currency",
+          "title": "should restore default settings'",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/06_editOfficialAndUnofficialCurrency.ts",
+          "line": 188
+        },
+        {
+          "suite": "BO - International - Currencies : Edit official and unofficial currency",
+          "title": "should check the restoration is done",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/06_editOfficialAndUnofficialCurrency.ts",
+          "line": 195
+        },
+        {
+          "suite": "BO - International - Currencies : Edit official and unofficial currency",
+          "title": "should save the edit currency form",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/03_currencies/06_editOfficialAndUnofficialCurrency.ts",
+          "line": 202
+        },
+        {
+          "suite": "BO - International - Localization - Geolocation: Update IP address whitelist",
+          "title": "should go to 'International > Localization' page",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - International - Localization - Geolocation: Update IP address whitelist",
+          "title": "should go to 'Geolocation' page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/04_geolocation/02_updateIpAddressWhitelist.ts",
+          "line": 63
+        },
+        {
+          "suite": "BO - International - Localization - Geolocation: Update IP address whitelist",
+          "title": "should try to enable the geolocation and get an error",
+          "error": "locator.setChecked: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/04_geolocation/02_updateIpAddressWhitelist.ts",
+          "line": 78
+        },
+        {
+          "suite": "BO - International - Localization - Geolocation: Update IP address whitelist",
+          "title": "should enable the geolocation",
+          "error": "locator.setChecked: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/04_geolocation/02_updateIpAddressWhitelist.ts",
+          "line": 108
+        },
+        {
+          "suite": "BO - International - Localization - Geolocation: Update IP address whitelist",
+          "title": "should disable the check on front office and go to the FO",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/04_geolocation/02_updateIpAddressWhitelist.ts",
+          "line": 121
+        },
+        {
+          "suite": "BO - International - Localization - Geolocation: Update IP address whitelist",
+          "title": "should update the IP Address Whitelist",
+          "error": "TypeError: Cannot read properties of undefined (reading 'replace')",
+          "file": "campaigns/functional/BO/11_international/01_localization/04_geolocation/02_updateIpAddressWhitelist.ts",
+          "line": 141
+        },
+        {
+          "suite": "BO - International - Localization - Geolocation: Update IP address whitelist",
+          "title": "should check the front office",
+          "error": "AssertionError: expected false to equal true",
+          "file": "campaigns/functional/BO/11_international/01_localization/04_geolocation/02_updateIpAddressWhitelist.ts",
+          "line": 154
+        },
+        {
+          "suite": "BO - International - Localization - Geolocation: Update IP address whitelist",
+          "title": "should disable the geolocation",
+          "error": "locator.setChecked: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/04_geolocation/02_updateIpAddressWhitelist.ts",
+          "line": 165
+        },
+        {
+          "suite": "BO - International - Localization - Geolocation: Update IP address whitelist",
+          "title": "should check the front office",
+          "error": "AssertionError: expected false to equal true",
+          "file": "campaigns/functional/BO/11_international/01_localization/04_geolocation/02_updateIpAddressWhitelist.ts",
+          "line": 179
+        },
+        {
+          "suite": "BO - International - Localization - Geolocation: Update IP address whitelist",
+          "title": "should reset the IP Address Whitelist",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/11_international/01_localization/04_geolocation/02_updateIpAddressWhitelist.ts",
+          "line": 187
+        }
+      ],
+      "test_counts": {
+        "passing": 45,
+        "failing": 322,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:international:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-18T19:28:26Z",
+      "completed_at": "2026-11-18T19:40:17Z",
+      "duration_s": 711,
+      "failure_kind": "none",
+      "job_id": 135006630994,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/44361142957/job/135006630994"
+    },
+    {
+      "campaign": "functional:BO:international:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-18T19:11:48Z",
+      "completed_at": "2026-11-18T19:28:23Z",
+      "duration_s": 995,
+      "failure_kind": "none",
+      "job_id": 135006631051,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/44361142957/job/135006631051"
+    },
+    {
+      "campaign": "functional:BO:login",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-18T18:49:37Z",
+      "completed_at": "2026-11-18T18:56:24Z",
+      "duration_s": 407,
+      "failure_kind": "none",
+      "job_id": 135006630666,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/44361142957/job/135006630666"
+    },
+    {
+      "campaign": "functional:BO:modules",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-18T18:57:12Z",
+      "completed_at": "2026-11-18T19:09:52Z",
+      "duration_s": 760,
+      "failure_kind": "none",
+      "job_id": 135006630901,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/44361142957/job/135006630901"
+    },
+    {
+      "campaign": "functional:BO:orders:01-create-orders",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-18T19:15:36Z",
+      "completed_at": "2026-11-18T19:33:23Z",
+      "duration_s": 1067,
+      "failure_kind": "none",
+      "job_id": 135006630928,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/44361142957/job/135006630928"
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-18T19:10:56Z",
+      "completed_at": "2026-11-18T19:32:56Z",
+      "duration_s": 1320,
+      "failure_kind": "none",
+      "job_id": 135006631017,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/44361142957/job/135006631017"
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-18T18:51:22Z",
+      "completed_at": "2026-11-18T19:04:04Z",
+      "duration_s": 762,
+      "failure_kind": "test",
+      "job_id": 135006630698,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/44361142957/job/135006630698",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders : Bulk open on new tab > Open on new tab by bulk actions",
+          "title": "should check the first opened order page",
+          "error": "AssertionError: expected 'account_box Mr. Elbert Hartmann View details Customer' to include 'Mrs.'",
+          "file": "campaigns/functional/BO/02_orders/01_orders/06_bulkOpenInNewTab.ts",
+          "line": 124
+        },
+        {
+          "suite": "BO - Orders : Bulk open on new tab > Open on new tab by bulk actions",
+          "title": "should check the second order page",
+          "error": "AssertionError: expected 'account_box Mrs. Susan Beer View details Customer' to include 'Mr.'",
+          "file": "campaigns/functional/BO/02_orders/01_orders/06_bulkOpenInNewTab.ts",
+          "line": 143
+        }
+      ],
+      "test_counts": {
+        "passing": 323,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-18T18:52:13Z",
+      "completed_at": "2026-11-18T19:03:30Z",
+      "duration_s": 677,
+      "failure_kind": "none",
+      "job_id": 135006630751,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/44361142957/job/135006630751"
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-18T18:50:15Z",
+      "completed_at": "2026-11-18T19:08:38Z",
+      "duration_s": 1103,
+      "failure_kind": "none",
+      "job_id": 135006630816,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/44361142957/job/135006630816"
+    },
+    {
+      "campaign": "functional:BO:payment",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-18T19:29:25Z",
+      "completed_at": "2026-11-18T19:40:24Z",
+      "duration_s": 659,
+      "failure_kind": "none",
+      "job_id": 135006631021,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/44361142957/job/135006631021"
+    },
+    {
+      "campaign": "functional:BO:shipping",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-18T19:01:54Z",
+      "completed_at": "2026-11-18T19:20:03Z",
+      "duration_s": 1089,
+      "failure_kind": "none",
+      "job_id": 135006631092,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/44361142957/job/135006631092"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-18T19:28:05Z",
+      "completed_at": "2026-11-18T19:42:41Z",
+      "duration_s": 876,
+      "failure_kind": "none",
+      "job_id": 135006630991,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/44361142957/job/135006630991"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-18T18:54:10Z",
+      "completed_at": "2026-11-18T19:13:50Z",
+      "duration_s": 1180,
+      "failure_kind": "none",
+      "job_id": 135006630955,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/44361142957/job/135006630955"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:05-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-18T19:03:58Z",
+      "completed_at": "2026-11-18T19:26:27Z",
+      "duration_s": 1349,
+      "failure_kind": "none",
+      "job_id": 135006631032,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/44361142957/job/135006631032"
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-18T19:09:11Z",
+      "completed_at": "2026-11-18T19:38:08Z",
+      "duration_s": 1737,
+      "failure_kind": "test",
+      "job_id": 135006631078,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/44361142957/job/135006631078",
+      "failing_tests": [
+        {
+          "suite": "FO - Account : Edit information > Edit the created account in FO",
+          "title": "case 1 - should edit the account information ** re-enter the same password and leave new password empty",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        }
+      ],
+      "test_counts": {
+        "passing": 995,
+        "failing": 1,
+        "pending": 1
+      }
+    },
+    {
+      "campaign": "functional:FO:classic:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-18T19:14:08Z",
+      "completed_at": "2026-11-18T19:29:22Z",
+      "duration_s": 914,
+      "failure_kind": "none",
+      "job_id": 135006631077,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/44361142957/job/135006631077"
+    },
+    {
+      "campaign": "functional:FO:classic:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-18T19:14:37Z",
+      "completed_at": "2026-11-18T20:02:15Z",
+      "duration_s": 2858,
+      "failure_kind": "none",
+      "job_id": 135006631332,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/44361142957/job/135006631332"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-18T19:22:39Z",
+      "completed_at": "2026-11-18T19:41:32Z",
+      "duration_s": 1133,
+      "failure_kind": "none",
+      "job_id": 135006631675,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/44361142957/job/135006631675"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-18T19:16:58Z",
+      "completed_at": "2026-11-18T19:28:02Z",
+      "duration_s": 664,
+      "failure_kind": "none",
+      "job_id": 135006631229,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/44361142957/job/135006631229"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-18T19:09:55Z",
+      "completed_at": "2026-11-18T19:41:39Z",
+      "duration_s": 1904,
+      "failure_kind": "none",
+      "job_id": 135006631271,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/44361142957/job/135006631271"
+    },
+    {
+      "campaign": "functional:WS",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-18T19:21:30Z",
+      "completed_at": "2026-11-18T19:32:20Z",
+      "duration_s": 650,
+      "failure_kind": "none",
+      "job_id": 135006631440,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/44361142957/job/135006631440"
+    },
+    {
+      "campaign": "modules:01-09",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-18T19:08:41Z",
+      "completed_at": "2026-11-18T19:22:37Z",
+      "duration_s": 836,
+      "failure_kind": "none",
+      "job_id": 135006631249,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/44361142957/job/135006631249"
+    },
+    {
+      "campaign": "modules:10-19",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-18T19:26:35Z",
+      "completed_at": "2026-11-18T19:35:35Z",
+      "duration_s": 540,
+      "failure_kind": "none",
+      "job_id": 135006631516,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/44361142957/job/135006631516"
+    },
+    {
+      "campaign": "modules:20-29",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-18T19:21:41Z",
+      "completed_at": "2026-11-18T19:47:57Z",
+      "duration_s": 1576,
+      "failure_kind": "none",
+      "job_id": 135006631682,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/44361142957/job/135006631682"
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-18T19:22:01Z",
+      "completed_at": "2026-11-18T19:35:20Z",
+      "duration_s": 799,
+      "failure_kind": "none",
+      "job_id": 135006631501,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/44361142957/job/135006631501"
+    },
+    {
+      "campaign": "regression",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-18T19:27:41Z",
+      "completed_at": "2026-11-18T19:35:45Z",
+      "duration_s": 484,
+      "failure_kind": "none",
+      "job_id": 135006631548,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/44361142957/job/135006631548"
+    },
+    {
+      "campaign": "sanity",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-18T19:32:23Z",
+      "completed_at": "2026-11-18T19:40:50Z",
+      "duration_s": 507,
+      "failure_kind": "none",
+      "job_id": 135006632290,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/44361142957/job/135006632290"
+    },
+    {
+      "campaign": "functional:BO:international:01",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-18T21:02:08Z",
+      "completed_at": "2026-11-18T21:16:52Z",
+      "duration_s": 884,
+      "failure_kind": "none",
+      "job_id": 135130223153,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/44361142957/job/135130223153"
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-18T21:02:08Z",
+      "completed_at": "2026-11-18T21:15:52Z",
+      "duration_s": 824,
+      "failure_kind": "none",
+      "job_id": 135130222925,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/44361142957/job/135130222925"
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-18T21:02:07Z",
+      "completed_at": "2026-11-18T21:33:08Z",
+      "duration_s": 1861,
+      "failure_kind": "none",
+      "job_id": 135130223261,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/44361142957/job/135130223261"
+    }
+  ]
+}

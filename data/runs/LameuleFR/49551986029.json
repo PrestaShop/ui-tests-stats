@@ -1,0 +1,2310 @@
+{
+  "repo": "LameuleFR/ga.tests.ui.pr",
+  "owner": "LameuleFR",
+  "run_id": 49551986029,
+  "run_number": 96,
+  "run_attempt": 6,
+  "workflow": "pr_test_one.yml",
+  "status": "completed",
+  "conclusion": "failure",
+  "created_at": "2026-12-15T13:32:36Z",
+  "updated_at": "2026-12-15T16:35:26Z",
+  "html_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029",
+  "is_security": false,
+  "aborted": false,
+  "final": true,
+  "pr_number": 43935,
+  "db": "mariadb",
+  "branch_key": "develop",
+  "branch_key_source": "resolved-log",
+  "base_branch": "develop",
+  "ps_version": "9.3.0",
+  "raw_job_rows": 276,
+  "executions": [
+    {
+      "campaign": "audit",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-15T14:27:05Z",
+      "completed_at": "2026-12-15T14:45:38Z",
+      "duration_s": 1113,
+      "failure_kind": "none",
+      "job_id": 152568630668,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152568630668"
+    },
+    {
+      "campaign": "cldr",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-15T14:11:09Z",
+      "completed_at": "2026-12-15T14:18:41Z",
+      "duration_s": 452,
+      "failure_kind": "none",
+      "job_id": 152568630448,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152568630448"
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T14:10:10Z",
+      "completed_at": "2026-12-15T14:19:58Z",
+      "duration_s": 588,
+      "failure_kind": "test",
+      "job_id": 152568630711,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152568630711",
+      "failing_tests": [
+        {
+          "suite": "API : Check endpoints > Check endpoints",
+          "title": "should check endpoints",
+          "error": "AssertionError: expected [ '/addresses/bulk-delete: DELETE', '/addresses/carts/{cartId}: PATCH', '/addresses/customers/{addressId}: GET', '/addresses/customers/{addressId}: PATCH', '/addresses/customers: POST', '/addresses/manufacturers/{addressId}: GET', '/addresses/manufacturers/{addressId}: PATCH', '/addresses/manufacturers: POST', '/addresses/orders/{orderId}: PATCH', '/addresses/{addressId}: …",
+          "file": "campaigns/functional/API/02_checkEndpoints.ts",
+          "line": 669
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check endpoints\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 62,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:01-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-15T14:23:05Z",
+      "completed_at": "2026-12-15T14:38:10Z",
+      "duration_s": 905,
+      "failure_kind": "none",
+      "job_id": 152568630630,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152568630630"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:07-10",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-15T14:21:50Z",
+      "completed_at": "2026-12-15T14:40:05Z",
+      "duration_s": 1095,
+      "failure_kind": "none",
+      "job_id": 152568630871,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152568630871"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:11-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-15T14:23:56Z",
+      "completed_at": "2026-12-15T14:30:31Z",
+      "duration_s": 395,
+      "failure_kind": "none",
+      "job_id": 152568630984,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152568630984"
+    },
+    {
+      "campaign": "functional:BO:catalog:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-15T14:11:40Z",
+      "completed_at": "2026-12-15T14:36:43Z",
+      "duration_s": 1503,
+      "failure_kind": "none",
+      "job_id": 152568630639,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152568630639"
+    },
+    {
+      "campaign": "functional:BO:catalog:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-15T14:18:43Z",
+      "completed_at": "2026-12-15T14:40:46Z",
+      "duration_s": 1323,
+      "failure_kind": "none",
+      "job_id": 152568630659,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152568630659"
+    },
+    {
+      "campaign": "functional:BO:catalog:05-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-15T14:04:01Z",
+      "completed_at": "2026-12-15T14:16:18Z",
+      "duration_s": 737,
+      "failure_kind": "none",
+      "job_id": 152568630683,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152568630683"
+    },
+    {
+      "campaign": "functional:BO:catalog:07-08",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-15T14:08:33Z",
+      "completed_at": "2026-12-15T14:58:18Z",
+      "duration_s": 2985,
+      "failure_kind": "none",
+      "job_id": 152568630680,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152568630680"
+    },
+    {
+      "campaign": "functional:BO:community",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-15T14:25:44Z",
+      "completed_at": "2026-12-15T14:31:07Z",
+      "duration_s": 323,
+      "failure_kind": "none",
+      "job_id": 152568630898,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152568630898"
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T14:12:41Z",
+      "completed_at": "2026-12-15T14:22:23Z",
+      "duration_s": 582,
+      "failure_kind": "test",
+      "job_id": 152568630553,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152568630553",
+      "failing_tests": [
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the header of the return PDF",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 310
+        }
+      ],
+      "test_counts": {
+        "passing": 296,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-15T14:11:51Z",
+      "completed_at": "2026-12-15T14:21:28Z",
+      "duration_s": 577,
+      "failure_kind": "none",
+      "job_id": 152568630688,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152568630688"
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T14:11:04Z",
+      "completed_at": "2026-12-15T14:20:52Z",
+      "duration_s": 588,
+      "failure_kind": "test",
+      "job_id": 152568630667,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152568630667",
+      "failing_tests": [
+        {
+          "suite": "BO - Customers - Outstanding : View invoice > View invoice from the outstanding page",
+          "title": "should check reference in the invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/04_customers/03_outstanding/03_viewInvoice.ts",
+          "line": 161
+        }
+      ],
+      "test_counts": {
+        "passing": 143,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:dashboard",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-15T13:59:23Z",
+      "completed_at": "2026-12-15T14:07:21Z",
+      "duration_s": 478,
+      "failure_kind": "none",
+      "job_id": 152568630464,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152568630464"
+    },
+    {
+      "campaign": "functional:BO:design",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-15T14:09:24Z",
+      "completed_at": "2026-12-15T14:29:10Z",
+      "duration_s": 1186,
+      "failure_kind": "none",
+      "job_id": 152568630784,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152568630784"
+    },
+    {
+      "campaign": "functional:BO:header",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-15T14:21:52Z",
+      "completed_at": "2026-12-15T14:43:47Z",
+      "duration_s": 1315,
+      "failure_kind": "none",
+      "job_id": 152568630947,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152568630947"
+    },
+    {
+      "campaign": "functional:BO:international:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-15T14:07:23Z",
+      "completed_at": "2026-12-15T14:23:03Z",
+      "duration_s": 940,
+      "failure_kind": "none",
+      "job_id": 152568630756,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152568630756"
+    },
+    {
+      "campaign": "functional:BO:international:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-15T13:58:09Z",
+      "completed_at": "2026-12-15T14:10:08Z",
+      "duration_s": 719,
+      "failure_kind": "none",
+      "job_id": 152568630685,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152568630685"
+    },
+    {
+      "campaign": "functional:BO:international:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-15T14:20:55Z",
+      "completed_at": "2026-12-15T14:32:30Z",
+      "duration_s": 695,
+      "failure_kind": "none",
+      "job_id": 152568630997,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152568630997"
+    },
+    {
+      "campaign": "functional:BO:login",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-15T14:07:05Z",
+      "completed_at": "2026-12-15T14:12:39Z",
+      "duration_s": 334,
+      "failure_kind": "none",
+      "job_id": 152568630562,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152568630562"
+    },
+    {
+      "campaign": "functional:BO:modules",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-15T14:00:33Z",
+      "completed_at": "2026-12-15T14:11:30Z",
+      "duration_s": 657,
+      "failure_kind": "none",
+      "job_id": 152568630598,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152568630598"
+    },
+    {
+      "campaign": "functional:BO:orders:01-create-orders",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-15T14:05:23Z",
+      "completed_at": "2026-12-15T14:23:54Z",
+      "duration_s": 1111,
+      "failure_kind": "none",
+      "job_id": 152568630549,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152568630549"
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T14:05:00Z",
+      "completed_at": "2026-12-15T14:19:45Z",
+      "duration_s": 885,
+      "failure_kind": "test",
+      "job_id": 152568630526,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152568630526",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - View and edit order : Check payment Block > Click on payment accepted and check result",
+          "title": "should download the invoice and check payment method and amount",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/viewAndEditOrder/08_paymentBlock.ts",
+          "line": 507
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should download the invoice and check payment method and amount\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 516,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T14:05:31Z",
+      "completed_at": "2026-12-15T14:13:11Z",
+      "duration_s": 460,
+      "failure_kind": "test",
+      "job_id": 152568630534,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152568630534",
+      "failing_tests": [
+        {
+          "suite": "BO - orders : Update order status > Change orders status in BO then check it in FO > Change orders status to 'Payment accepted' in BO",
+          "title": "should check invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/04_updateStatus.ts",
+          "line": 178
+        }
+      ],
+      "test_counts": {
+        "passing": 76,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T14:03:48Z",
+      "completed_at": "2026-12-15T14:11:01Z",
+      "duration_s": 433,
+      "failure_kind": "test",
+      "job_id": 152568630724,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152568630724",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Invoices : Enable/Disable tax breakdown > Enable tax breakdown then check it in the invoice > Generate the invoice and check the tax breakdown",
+          "title": "should check the tax breakdown",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/02_invoices/03_invoiceOptions/02_enableDisableTaxBreakdown.ts",
+          "line": 337
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the tax breakdown\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 65,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T14:07:09Z",
+      "completed_at": "2026-12-15T14:21:49Z",
+      "duration_s": 880,
+      "failure_kind": "test",
+      "job_id": 152568630741,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152568630741",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Delivery slips : Enable/Disable product image > Enable product image in delivery slip then check the file created > Generate the delivery slip and check that there is a product image displayed",
+          "title": "should check that there is a product image displayed in the PDF File",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/04_deliverySlips/02_deliverySlipOptions/03_enableDisableProductImage.ts",
+          "line": 243
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check that there is a product image displayed in the PDF File\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 281,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:payment",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-15T14:00:26Z",
+      "completed_at": "2026-12-15T14:11:07Z",
+      "duration_s": 641,
+      "failure_kind": "none",
+      "job_id": 152568630606,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152568630606"
+    },
+    {
+      "campaign": "functional:BO:shipping",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-15T14:10:44Z",
+      "completed_at": "2026-12-15T14:27:01Z",
+      "duration_s": 977,
+      "failure_kind": "none",
+      "job_id": 152568630754,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152568630754"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-15T14:05:34Z",
+      "completed_at": "2026-12-15T14:24:10Z",
+      "duration_s": 1116,
+      "failure_kind": "none",
+      "job_id": 152568630738,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152568630738"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-15T14:20:00Z",
+      "completed_at": "2026-12-15T14:39:44Z",
+      "duration_s": 1184,
+      "failure_kind": "none",
+      "job_id": 152568631006,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152568631006"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:05-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-15T14:00:04Z",
+      "completed_at": "2026-12-15T14:21:50Z",
+      "duration_s": 1306,
+      "failure_kind": "none",
+      "job_id": 152568630793,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152568630793"
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T14:11:32Z",
+      "completed_at": "2026-12-15T14:24:45Z",
+      "duration_s": 793,
+      "failure_kind": "test",
+      "job_id": 152568630966,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152568630966",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 326
+        }
+      ],
+      "test_counts": {
+        "passing": 257,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:classic:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-15T14:22:25Z",
+      "completed_at": "2026-12-15T14:39:06Z",
+      "duration_s": 1001,
+      "failure_kind": "none",
+      "job_id": 152568630926,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152568630926"
+    },
+    {
+      "campaign": "functional:FO:classic:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-15T14:21:29Z",
+      "completed_at": "2026-12-15T15:05:49Z",
+      "duration_s": 2660,
+      "failure_kind": "none",
+      "job_id": 152568631013,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152568631013"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T14:02:11Z",
+      "completed_at": "2026-12-15T14:09:23Z",
+      "duration_s": 432,
+      "failure_kind": "test",
+      "job_id": 152568630930,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152568630930",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 323
+        }
+      ],
+      "test_counts": {
+        "passing": 196,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:hummingbird:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-15T14:24:47Z",
+      "completed_at": "2026-12-15T14:32:56Z",
+      "duration_s": 489,
+      "failure_kind": "none",
+      "job_id": 152568631140,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152568631140"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-15T14:29:12Z",
+      "completed_at": "2026-12-15T14:59:08Z",
+      "duration_s": 1796,
+      "failure_kind": "none",
+      "job_id": 152568631309,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152568631309"
+    },
+    {
+      "campaign": "functional:WS",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-15T14:24:25Z",
+      "completed_at": "2026-12-15T14:36:28Z",
+      "duration_s": 723,
+      "failure_kind": "none",
+      "job_id": 152568631039,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152568631039"
+    },
+    {
+      "campaign": "modules:01-09",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-15T14:20:54Z",
+      "completed_at": "2026-12-15T14:36:09Z",
+      "duration_s": 915,
+      "failure_kind": "none",
+      "job_id": 152568631142,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152568631142"
+    },
+    {
+      "campaign": "modules:10-19",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-15T14:16:20Z",
+      "completed_at": "2026-12-15T14:25:42Z",
+      "duration_s": 562,
+      "failure_kind": "none",
+      "job_id": 152568631171,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152568631171"
+    },
+    {
+      "campaign": "modules:20-29",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-15T14:19:47Z",
+      "completed_at": "2026-12-15T14:45:28Z",
+      "duration_s": 1541,
+      "failure_kind": "none",
+      "job_id": 152568631221,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152568631221"
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T14:24:12Z",
+      "completed_at": "2026-12-15T14:36:50Z",
+      "duration_s": 758,
+      "failure_kind": "test",
+      "job_id": 152568631118,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152568631118",
+      "failing_tests": [
+        {
+          "suite": "BO - Modules - GDPR: Customer activity tracking > Customer activity tracking",
+          "title": "should click on the \"PDF\" button",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/modules/37_psgdpr/02_configuration/04_customerActivityTracking.ts",
+          "line": 367
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should click on the \"PDF\" button\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 164,
+        "failing": 2,
+        "pending": 1
+      }
+    },
+    {
+      "campaign": "regression",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-15T14:30:32Z",
+      "completed_at": "2026-12-15T14:37:27Z",
+      "duration_s": 415,
+      "failure_kind": "none",
+      "job_id": 152568631343,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152568631343"
+    },
+    {
+      "campaign": "sanity",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-15T14:13:13Z",
+      "completed_at": "2026-12-15T14:20:52Z",
+      "duration_s": 459,
+      "failure_kind": "none",
+      "job_id": 152568631259,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152568631259"
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T15:06:06Z",
+      "completed_at": "2026-12-15T15:14:09Z",
+      "duration_s": 483,
+      "failure_kind": "test",
+      "job_id": 152637398618,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152637398618",
+      "failing_tests": [
+        {
+          "suite": "API : Check endpoints > Check endpoints",
+          "title": "should check endpoints",
+          "error": "AssertionError: expected [ '/addresses/bulk-delete: DELETE', '/addresses/carts/{cartId}: PATCH', '/addresses/customers/{addressId}: GET', '/addresses/customers/{addressId}: PATCH', '/addresses/customers: POST', '/addresses/manufacturers/{addressId}: GET', '/addresses/manufacturers/{addressId}: PATCH', '/addresses/manufacturers: POST', '/addresses/orders/{orderId}: PATCH', '/addresses/{addressId}: …",
+          "file": "campaigns/functional/API/02_checkEndpoints.ts",
+          "line": 669
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check endpoints\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 62,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T15:06:06Z",
+      "completed_at": "2026-12-15T15:15:55Z",
+      "duration_s": 589,
+      "failure_kind": "test",
+      "job_id": 152637398748,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152637398748",
+      "failing_tests": [
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the header of the return PDF",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 310
+        }
+      ],
+      "test_counts": {
+        "passing": 296,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T15:06:07Z",
+      "completed_at": "2026-12-15T15:15:25Z",
+      "duration_s": 558,
+      "failure_kind": "test",
+      "job_id": 152637398848,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152637398848",
+      "failing_tests": [
+        {
+          "suite": "BO - Customers - Outstanding : View invoice > View invoice from the outstanding page",
+          "title": "should check reference in the invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/04_customers/03_outstanding/03_viewInvoice.ts",
+          "line": 161
+        }
+      ],
+      "test_counts": {
+        "passing": 143,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T15:06:06Z",
+      "completed_at": "2026-12-15T15:21:38Z",
+      "duration_s": 932,
+      "failure_kind": "test",
+      "job_id": 152637398902,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152637398902",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - View and edit order : Check payment Block > Click on payment accepted and check result",
+          "title": "should download the invoice and check payment method and amount",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/viewAndEditOrder/08_paymentBlock.ts",
+          "line": 507
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should download the invoice and check payment method and amount\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 516,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T15:06:06Z",
+      "completed_at": "2026-12-15T15:13:34Z",
+      "duration_s": 448,
+      "failure_kind": "test",
+      "job_id": 152637398715,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152637398715",
+      "failing_tests": [
+        {
+          "suite": "BO - orders : Update order status > Change orders status in BO then check it in FO > Change orders status to 'Payment accepted' in BO",
+          "title": "should check invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/04_updateStatus.ts",
+          "line": 178
+        }
+      ],
+      "test_counts": {
+        "passing": 76,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T15:06:06Z",
+      "completed_at": "2026-12-15T15:13:01Z",
+      "duration_s": 415,
+      "failure_kind": "test",
+      "job_id": 152637399604,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152637399604",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Invoices : Enable/Disable tax breakdown > Enable tax breakdown then check it in the invoice > Generate the invoice and check the tax breakdown",
+          "title": "should check the tax breakdown",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/02_invoices/03_invoiceOptions/02_enableDisableTaxBreakdown.ts",
+          "line": 337
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the tax breakdown\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 65,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T15:06:06Z",
+      "completed_at": "2026-12-15T15:19:43Z",
+      "duration_s": 817,
+      "failure_kind": "test",
+      "job_id": 152637398753,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152637398753",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Delivery slips : Enable/Disable product image > Enable product image in delivery slip then check the file created > Generate the delivery slip and check that there is a product image displayed",
+          "title": "should check that there is a product image displayed in the PDF File",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/04_deliverySlips/02_deliverySlipOptions/03_enableDisableProductImage.ts",
+          "line": 243
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check that there is a product image displayed in the PDF File\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 281,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T15:06:06Z",
+      "completed_at": "2026-12-15T15:18:41Z",
+      "duration_s": 755,
+      "failure_kind": "test",
+      "job_id": 152637398577,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152637398577",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 326
+        }
+      ],
+      "test_counts": {
+        "passing": 257,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T15:06:07Z",
+      "completed_at": "2026-12-15T15:14:09Z",
+      "duration_s": 482,
+      "failure_kind": "test",
+      "job_id": 152637398633,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152637398633",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 323
+        }
+      ],
+      "test_counts": {
+        "passing": 196,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T15:06:06Z",
+      "completed_at": "2026-12-15T15:16:21Z",
+      "duration_s": 615,
+      "failure_kind": "test",
+      "job_id": 152637398785,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152637398785",
+      "failing_tests": [
+        {
+          "suite": "BO - Modules - GDPR: Customer activity tracking > Customer activity tracking",
+          "title": "should click on the \"PDF\" button",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/modules/37_psgdpr/02_configuration/04_customerActivityTracking.ts",
+          "line": 367
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should click on the \"PDF\" button\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 164,
+        "failing": 2,
+        "pending": 1
+      }
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T15:21:55Z",
+      "completed_at": "2026-12-15T15:31:09Z",
+      "duration_s": 554,
+      "failure_kind": "test",
+      "job_id": 152649920250,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152649920250",
+      "failing_tests": [
+        {
+          "suite": "API : Check endpoints > Check endpoints",
+          "title": "should check endpoints",
+          "error": "AssertionError: expected [ '/addresses/bulk-delete: DELETE', '/addresses/carts/{cartId}: PATCH', '/addresses/customers/{addressId}: GET', '/addresses/customers/{addressId}: PATCH', '/addresses/customers: POST', '/addresses/manufacturers/{addressId}: GET', '/addresses/manufacturers/{addressId}: PATCH', '/addresses/manufacturers: POST', '/addresses/orders/{orderId}: PATCH', '/addresses/{addressId}: …",
+          "file": "campaigns/functional/API/02_checkEndpoints.ts",
+          "line": 669
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check endpoints\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 62,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T15:21:54Z",
+      "completed_at": "2026-12-15T15:33:11Z",
+      "duration_s": 677,
+      "failure_kind": "test",
+      "job_id": 152649919961,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152649919961",
+      "failing_tests": [
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the header of the return PDF",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 310
+        }
+      ],
+      "test_counts": {
+        "passing": 296,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T15:21:54Z",
+      "completed_at": "2026-12-15T15:32:11Z",
+      "duration_s": 617,
+      "failure_kind": "test",
+      "job_id": 152649919971,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152649919971",
+      "failing_tests": [
+        {
+          "suite": "BO - Customers - Outstanding : View invoice > View invoice from the outstanding page",
+          "title": "should check reference in the invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/04_customers/03_outstanding/03_viewInvoice.ts",
+          "line": 161
+        }
+      ],
+      "test_counts": {
+        "passing": 143,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T15:21:54Z",
+      "completed_at": "2026-12-15T15:38:21Z",
+      "duration_s": 987,
+      "failure_kind": "test",
+      "job_id": 152649919924,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152649919924",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - View and edit order : Check payment Block > Click on payment accepted and check result",
+          "title": "should download the invoice and check payment method and amount",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/viewAndEditOrder/08_paymentBlock.ts",
+          "line": 507
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should download the invoice and check payment method and amount\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 516,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T15:21:54Z",
+      "completed_at": "2026-12-15T15:29:46Z",
+      "duration_s": 472,
+      "failure_kind": "test",
+      "job_id": 152649920064,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152649920064",
+      "failing_tests": [
+        {
+          "suite": "BO - orders : Update order status > Change orders status in BO then check it in FO > Change orders status to 'Payment accepted' in BO",
+          "title": "should check invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/04_updateStatus.ts",
+          "line": 178
+        }
+      ],
+      "test_counts": {
+        "passing": 76,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T15:21:54Z",
+      "completed_at": "2026-12-15T15:30:57Z",
+      "duration_s": 543,
+      "failure_kind": "test",
+      "job_id": 152649919976,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152649919976",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Invoices : Enable/Disable tax breakdown > Enable tax breakdown then check it in the invoice > Generate the invoice and check the tax breakdown",
+          "title": "should check the tax breakdown",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/02_invoices/03_invoiceOptions/02_enableDisableTaxBreakdown.ts",
+          "line": 337
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the tax breakdown\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 65,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T15:21:54Z",
+      "completed_at": "2026-12-15T15:33:44Z",
+      "duration_s": 710,
+      "failure_kind": "test",
+      "job_id": 152649919921,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152649919921",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Delivery slips : Enable/Disable product image > Enable product image in delivery slip then check the file created > Generate the delivery slip and check that there is a product image displayed",
+          "title": "should check that there is a product image displayed in the PDF File",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/04_deliverySlips/02_deliverySlipOptions/03_enableDisableProductImage.ts",
+          "line": 243
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check that there is a product image displayed in the PDF File\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 281,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T15:21:54Z",
+      "completed_at": "2026-12-15T15:38:54Z",
+      "duration_s": 1020,
+      "failure_kind": "test",
+      "job_id": 152649920243,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152649920243",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 326
+        }
+      ],
+      "test_counts": {
+        "passing": 257,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T15:21:54Z",
+      "completed_at": "2026-12-15T15:35:49Z",
+      "duration_s": 835,
+      "failure_kind": "test",
+      "job_id": 152649920053,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152649920053",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 323
+        }
+      ],
+      "test_counts": {
+        "passing": 196,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T15:21:54Z",
+      "completed_at": "2026-12-15T15:37:11Z",
+      "duration_s": 917,
+      "failure_kind": "test",
+      "job_id": 152649919898,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152649919898",
+      "failing_tests": [
+        {
+          "suite": "BO - Modules - GDPR: Customer activity tracking > Customer activity tracking",
+          "title": "should click on the \"PDF\" button",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/modules/37_psgdpr/02_configuration/04_customerActivityTracking.ts",
+          "line": 367
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should click on the \"PDF\" button\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 164,
+        "failing": 2,
+        "pending": 1
+      }
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T15:39:10Z",
+      "completed_at": "2026-12-15T15:47:19Z",
+      "duration_s": 489,
+      "failure_kind": "test",
+      "job_id": 152663770241,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152663770241",
+      "failing_tests": [
+        {
+          "suite": "API : Check endpoints > Check endpoints",
+          "title": "should check endpoints",
+          "error": "AssertionError: expected [ '/addresses/bulk-delete: DELETE', '/addresses/carts/{cartId}: PATCH', '/addresses/customers/{addressId}: GET', '/addresses/customers/{addressId}: PATCH', '/addresses/customers: POST', '/addresses/manufacturers/{addressId}: GET', '/addresses/manufacturers/{addressId}: PATCH', '/addresses/manufacturers: POST', '/addresses/orders/{orderId}: PATCH', '/addresses/{addressId}: …",
+          "file": "campaigns/functional/API/02_checkEndpoints.ts",
+          "line": 669
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check endpoints\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 62,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T15:39:10Z",
+      "completed_at": "2026-12-15T15:51:30Z",
+      "duration_s": 740,
+      "failure_kind": "test",
+      "job_id": 152663770394,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152663770394",
+      "failing_tests": [
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the header of the return PDF",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 310
+        }
+      ],
+      "test_counts": {
+        "passing": 296,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T15:39:09Z",
+      "completed_at": "2026-12-15T15:48:59Z",
+      "duration_s": 590,
+      "failure_kind": "test",
+      "job_id": 152663770239,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152663770239",
+      "failing_tests": [
+        {
+          "suite": "BO - Customers - Outstanding : View invoice > View invoice from the outstanding page",
+          "title": "should check reference in the invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/04_customers/03_outstanding/03_viewInvoice.ts",
+          "line": 161
+        }
+      ],
+      "test_counts": {
+        "passing": 143,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T15:39:10Z",
+      "completed_at": "2026-12-15T15:57:50Z",
+      "duration_s": 1120,
+      "failure_kind": "test",
+      "job_id": 152663770280,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152663770280",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - View and edit order : Check payment Block > Click on payment accepted and check result",
+          "title": "should download the invoice and check payment method and amount",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/viewAndEditOrder/08_paymentBlock.ts",
+          "line": 507
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should download the invoice and check payment method and amount\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 516,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T15:39:10Z",
+      "completed_at": "2026-12-15T15:45:00Z",
+      "duration_s": 350,
+      "failure_kind": "test",
+      "job_id": 152663770300,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152663770300",
+      "failing_tests": [
+        {
+          "suite": "BO - orders : Update order status > Change orders status in BO then check it in FO > Change orders status to 'Payment accepted' in BO",
+          "title": "should check invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/04_updateStatus.ts",
+          "line": 178
+        }
+      ],
+      "test_counts": {
+        "passing": 76,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T15:39:09Z",
+      "completed_at": "2026-12-15T15:47:17Z",
+      "duration_s": 488,
+      "failure_kind": "test",
+      "job_id": 152663770343,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152663770343",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Invoices : Enable/Disable tax breakdown > Enable tax breakdown then check it in the invoice > Generate the invoice and check the tax breakdown",
+          "title": "should check the tax breakdown",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/02_invoices/03_invoiceOptions/02_enableDisableTaxBreakdown.ts",
+          "line": 337
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the tax breakdown\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 65,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T15:39:09Z",
+      "completed_at": "2026-12-15T15:52:30Z",
+      "duration_s": 801,
+      "failure_kind": "test",
+      "job_id": 152663770344,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152663770344",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Delivery slips : Enable/Disable product image > Enable product image in delivery slip then check the file created > Generate the delivery slip and check that there is a product image displayed",
+          "title": "should check that there is a product image displayed in the PDF File",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/04_deliverySlips/02_deliverySlipOptions/03_enableDisableProductImage.ts",
+          "line": 243
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check that there is a product image displayed in the PDF File\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 281,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T15:39:09Z",
+      "completed_at": "2026-12-15T15:50:07Z",
+      "duration_s": 658,
+      "failure_kind": "test",
+      "job_id": 152663770370,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152663770370",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 326
+        }
+      ],
+      "test_counts": {
+        "passing": 257,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T15:39:10Z",
+      "completed_at": "2026-12-15T15:49:08Z",
+      "duration_s": 598,
+      "failure_kind": "test",
+      "job_id": 152663770330,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152663770330",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 323
+        }
+      ],
+      "test_counts": {
+        "passing": 196,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T15:39:09Z",
+      "completed_at": "2026-12-15T15:50:22Z",
+      "duration_s": 673,
+      "failure_kind": "test",
+      "job_id": 152663770360,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152663770360",
+      "failing_tests": [
+        {
+          "suite": "BO - Modules - GDPR: Customer activity tracking > Customer activity tracking",
+          "title": "should click on the \"PDF\" button",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/modules/37_psgdpr/02_configuration/04_customerActivityTracking.ts",
+          "line": 367
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should click on the \"PDF\" button\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 164,
+        "failing": 2,
+        "pending": 1
+      }
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T15:58:05Z",
+      "completed_at": "2026-12-15T16:05:52Z",
+      "duration_s": 467,
+      "failure_kind": "test",
+      "job_id": 152678852604,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152678852604",
+      "failing_tests": [
+        {
+          "suite": "API : Check endpoints > Check endpoints",
+          "title": "should check endpoints",
+          "error": "AssertionError: expected [ '/addresses/bulk-delete: DELETE', '/addresses/carts/{cartId}: PATCH', '/addresses/customers/{addressId}: GET', '/addresses/customers/{addressId}: PATCH', '/addresses/customers: POST', '/addresses/manufacturers/{addressId}: GET', '/addresses/manufacturers/{addressId}: PATCH', '/addresses/manufacturers: POST', '/addresses/orders/{orderId}: PATCH', '/addresses/{addressId}: …",
+          "file": "campaigns/functional/API/02_checkEndpoints.ts",
+          "line": 669
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check endpoints\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 62,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T15:58:05Z",
+      "completed_at": "2026-12-15T16:10:12Z",
+      "duration_s": 727,
+      "failure_kind": "test",
+      "job_id": 152678852497,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152678852497",
+      "failing_tests": [
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the header of the return PDF",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 310
+        }
+      ],
+      "test_counts": {
+        "passing": 296,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T15:58:05Z",
+      "completed_at": "2026-12-15T16:06:52Z",
+      "duration_s": 527,
+      "failure_kind": "test",
+      "job_id": 152678852540,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152678852540",
+      "failing_tests": [
+        {
+          "suite": "BO - Customers - Outstanding : View invoice > View invoice from the outstanding page",
+          "title": "should check reference in the invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/04_customers/03_outstanding/03_viewInvoice.ts",
+          "line": 161
+        }
+      ],
+      "test_counts": {
+        "passing": 143,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T15:58:05Z",
+      "completed_at": "2026-12-15T16:16:13Z",
+      "duration_s": 1088,
+      "failure_kind": "test",
+      "job_id": 152678852713,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152678852713",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - View and edit order : Check payment Block > Click on payment accepted and check result",
+          "title": "should download the invoice and check payment method and amount",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/viewAndEditOrder/08_paymentBlock.ts",
+          "line": 507
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should download the invoice and check payment method and amount\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 516,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T15:58:05Z",
+      "completed_at": "2026-12-15T16:06:11Z",
+      "duration_s": 486,
+      "failure_kind": "test",
+      "job_id": 152678852502,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152678852502",
+      "failing_tests": [
+        {
+          "suite": "BO - orders : Update order status > Change orders status in BO then check it in FO > Change orders status to 'Payment accepted' in BO",
+          "title": "should check invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/04_updateStatus.ts",
+          "line": 178
+        }
+      ],
+      "test_counts": {
+        "passing": 76,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T15:58:05Z",
+      "completed_at": "2026-12-15T16:06:49Z",
+      "duration_s": 524,
+      "failure_kind": "test",
+      "job_id": 152678852506,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152678852506",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Invoices : Enable/Disable tax breakdown > Enable tax breakdown then check it in the invoice > Generate the invoice and check the tax breakdown",
+          "title": "should check the tax breakdown",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/02_invoices/03_invoiceOptions/02_enableDisableTaxBreakdown.ts",
+          "line": 337
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the tax breakdown\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 65,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T15:58:05Z",
+      "completed_at": "2026-12-15T16:16:44Z",
+      "duration_s": 1119,
+      "failure_kind": "test",
+      "job_id": 152678852494,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152678852494",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Delivery slips : Enable/Disable product image > Enable product image in delivery slip then check the file created > Generate the delivery slip and check that there is a product image displayed",
+          "title": "should check that there is a product image displayed in the PDF File",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/04_deliverySlips/02_deliverySlipOptions/03_enableDisableProductImage.ts",
+          "line": 243
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check that there is a product image displayed in the PDF File\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 281,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T15:58:05Z",
+      "completed_at": "2026-12-15T16:08:59Z",
+      "duration_s": 654,
+      "failure_kind": "test",
+      "job_id": 152678852582,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152678852582",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 326
+        }
+      ],
+      "test_counts": {
+        "passing": 257,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T15:58:05Z",
+      "completed_at": "2026-12-15T16:06:46Z",
+      "duration_s": 521,
+      "failure_kind": "test",
+      "job_id": 152678852634,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152678852634",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 323
+        }
+      ],
+      "test_counts": {
+        "passing": 196,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T15:58:05Z",
+      "completed_at": "2026-12-15T16:08:34Z",
+      "duration_s": 629,
+      "failure_kind": "test",
+      "job_id": 152678852617,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152678852617",
+      "failing_tests": [
+        {
+          "suite": "BO - Modules - GDPR: Customer activity tracking > Customer activity tracking",
+          "title": "should click on the \"PDF\" button",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/modules/37_psgdpr/02_configuration/04_customerActivityTracking.ts",
+          "line": 367
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should click on the \"PDF\" button\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 164,
+        "failing": 2,
+        "pending": 1
+      }
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T16:17:01Z",
+      "completed_at": "2026-12-15T16:25:03Z",
+      "duration_s": 482,
+      "failure_kind": "test",
+      "job_id": 152694029591,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152694029591",
+      "failing_tests": [
+        {
+          "suite": "API : Check endpoints > Check endpoints",
+          "title": "should check endpoints",
+          "error": "AssertionError: expected [ '/addresses/bulk-delete: DELETE', '/addresses/carts/{cartId}: PATCH', '/addresses/customers/{addressId}: GET', '/addresses/customers/{addressId}: PATCH', '/addresses/customers: POST', '/addresses/manufacturers/{addressId}: GET', '/addresses/manufacturers/{addressId}: PATCH', '/addresses/manufacturers: POST', '/addresses/orders/{orderId}: PATCH', '/addresses/{addressId}: …",
+          "file": "campaigns/functional/API/02_checkEndpoints.ts",
+          "line": 669
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check endpoints\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 62,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T16:17:01Z",
+      "completed_at": "2026-12-15T16:27:15Z",
+      "duration_s": 614,
+      "failure_kind": "test",
+      "job_id": 152694029592,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152694029592",
+      "failing_tests": [
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the header of the return PDF",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 310
+        }
+      ],
+      "test_counts": {
+        "passing": 296,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T16:17:01Z",
+      "completed_at": "2026-12-15T16:26:35Z",
+      "duration_s": 574,
+      "failure_kind": "test",
+      "job_id": 152694029502,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152694029502",
+      "failing_tests": [
+        {
+          "suite": "BO - Customers - Outstanding : View invoice > View invoice from the outstanding page",
+          "title": "should check reference in the invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/04_customers/03_outstanding/03_viewInvoice.ts",
+          "line": 161
+        }
+      ],
+      "test_counts": {
+        "passing": 143,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T16:17:00Z",
+      "completed_at": "2026-12-15T16:35:25Z",
+      "duration_s": 1105,
+      "failure_kind": "test",
+      "job_id": 152694029610,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152694029610",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - View and edit order : Check payment Block > Click on payment accepted and check result",
+          "title": "should download the invoice and check payment method and amount",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/viewAndEditOrder/08_paymentBlock.ts",
+          "line": 507
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should download the invoice and check payment method and amount\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 516,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T16:17:01Z",
+      "completed_at": "2026-12-15T16:23:47Z",
+      "duration_s": 406,
+      "failure_kind": "test",
+      "job_id": 152694029446,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152694029446",
+      "failing_tests": [
+        {
+          "suite": "BO - orders : Update order status > Change orders status in BO then check it in FO > Change orders status to 'Payment accepted' in BO",
+          "title": "should check invoice pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/01_orders/04_updateStatus.ts",
+          "line": 178
+        }
+      ],
+      "test_counts": {
+        "passing": 76,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T16:17:00Z",
+      "completed_at": "2026-12-15T16:24:00Z",
+      "duration_s": 420,
+      "failure_kind": "test",
+      "job_id": 152694029442,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152694029442",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Invoices : Enable/Disable tax breakdown > Enable tax breakdown then check it in the invoice > Generate the invoice and check the tax breakdown",
+          "title": "should check the tax breakdown",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/02_invoices/03_invoiceOptions/02_enableDisableTaxBreakdown.ts",
+          "line": 337
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check the tax breakdown\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 65,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T16:17:01Z",
+      "completed_at": "2026-12-15T16:31:37Z",
+      "duration_s": 876,
+      "failure_kind": "test",
+      "job_id": 152694029574,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152694029574",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Delivery slips : Enable/Disable product image > Enable product image in delivery slip then check the file created > Generate the delivery slip and check that there is a product image displayed",
+          "title": "should check that there is a product image displayed in the PDF File",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/BO/02_orders/04_deliverySlips/02_deliverySlipOptions/03_enableDisableProductImage.ts",
+          "line": 243
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check that there is a product image displayed in the PDF File\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 281,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T16:17:00Z",
+      "completed_at": "2026-12-15T16:31:10Z",
+      "duration_s": 850,
+      "failure_kind": "test",
+      "job_id": 152694029604,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152694029604",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/classic/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 326
+        }
+      ],
+      "test_counts": {
+        "passing": 257,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T16:17:00Z",
+      "completed_at": "2026-12-15T16:25:26Z",
+      "duration_s": 506,
+      "failure_kind": "test",
+      "job_id": 152694029859,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152694029859",
+      "failing_tests": [
+        {
+          "suite": "FO - Consult credit slip list & View PDF Credit slip & View order > Consult Credit slip list in FO > Check there are credit slips in FO",
+          "title": "should check credit slip pdf file",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/01_creditSlips/01_consultCreditSlip.ts",
+          "line": 323
+        }
+      ],
+      "test_counts": {
+        "passing": 196,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T16:17:00Z",
+      "completed_at": "2026-12-15T16:27:03Z",
+      "duration_s": 603,
+      "failure_kind": "test",
+      "job_id": 152694029634,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/49551986029/job/152694029634",
+      "failing_tests": [
+        {
+          "suite": "BO - Modules - GDPR: Customer activity tracking > Customer activity tracking",
+          "title": "should click on the \"PDF\" button",
+          "error": "TypeError: Promise.withResolvers is not a function",
+          "file": "campaigns/modules/37_psgdpr/02_configuration/04_customerActivityTracking.ts",
+          "line": 367
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should click on the \"PDF\" button\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 164,
+        "failing": 2,
+        "pending": 1
+      }
+    }
+  ]
+}

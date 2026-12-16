@@ -1,0 +1,65 @@
+{
+  "repo": "jf-viguier/PrestaShop",
+  "owner": "jf-viguier",
+  "run_id": 49674245515,
+  "run_number": 3,
+  "run_attempt": 2,
+  "workflow": "ui_tests.yml",
+  "status": "completed",
+  "conclusion": "success",
+  "created_at": "2026-12-15T23:29:30Z",
+  "updated_at": "2026-12-16T00:45:28Z",
+  "html_url": "https://github.com/jf-viguier/PrestaShop/actions/runs/49674245515",
+  "is_security": false,
+  "aborted": false,
+  "final": true,
+  "pr_number": null,
+  "db": "mysql",
+  "branch_key": "unknown",
+  "branch_key_source": "none",
+  "base_branch": null,
+  "ps_version": null,
+  "raw_job_rows": 6,
+  "executions": [
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T23:30:38Z",
+      "completed_at": "2026-12-15T23:58:19Z",
+      "duration_s": 1661,
+      "failure_kind": "test",
+      "job_id": 153006770239,
+      "job_url": "https://github.com/jf-viguier/PrestaShop/actions/runs/49674245515/job/153006770239",
+      "failing_tests": [
+        {
+          "suite": "API : POST /admin-api/discounts > API : Create the Discount",
+          "title": "should check the JSON Response",
+          "error": "AssertionError: expected '2026-12-16 00:58:13' to include '2026-12-15'",
+          "file": "campaigns/functional/API/02_endpoints/discount/04_postDiscounts.ts",
+          "line": 200
+        }
+      ],
+      "test_counts": {
+        "passing": 1017,
+        "failing": 1,
+        "pending": 3
+      }
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-15T23:58:45Z",
+      "completed_at": "2026-12-16T00:45:22Z",
+      "duration_s": 2797,
+      "failure_kind": "none",
+      "job_id": 153022801312,
+      "job_url": "https://github.com/jf-viguier/PrestaShop/actions/runs/49674245515/job/153022801312"
+    }
+  ]
+}

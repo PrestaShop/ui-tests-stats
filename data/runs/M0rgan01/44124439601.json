@@ -1,0 +1,882 @@
+{
+  "repo": "M0rgan01/ga.tests.ui.pr",
+  "owner": "M0rgan01",
+  "run_id": 44124439601,
+  "run_number": 27,
+  "run_attempt": 6,
+  "workflow": "pr_test_one.yml",
+  "status": "completed",
+  "conclusion": "failure",
+  "created_at": "2026-11-17T16:19:27Z",
+  "updated_at": "2026-11-17T19:15:56Z",
+  "html_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601",
+  "is_security": false,
+  "aborted": false,
+  "final": true,
+  "pr_number": 43540,
+  "db": "mysql",
+  "branch_key": "develop",
+  "branch_key_source": "resolved-log",
+  "base_branch": "develop",
+  "ps_version": "9.3.0",
+  "raw_job_rows": 276,
+  "executions": [
+    {
+      "campaign": "audit",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-17T16:50:21Z",
+      "completed_at": "2026-11-17T17:07:13Z",
+      "duration_s": 1012,
+      "failure_kind": "none",
+      "job_id": 134184509605,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134184509605"
+    },
+    {
+      "campaign": "cldr",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-17T16:34:43Z",
+      "completed_at": "2026-11-17T16:45:43Z",
+      "duration_s": 660,
+      "failure_kind": "none",
+      "job_id": 134184509301,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134184509301"
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-17T16:44:50Z",
+      "completed_at": "2026-11-17T16:51:53Z",
+      "duration_s": 423,
+      "failure_kind": "test",
+      "job_id": 134184509072,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134184509072",
+      "failing_tests": [
+        {
+          "suite": "API : Check endpoints > Check endpoints",
+          "title": "should check endpoints",
+          "error": "AssertionError: expected [ '/addresses/bulk-delete: DELETE', '/addresses/carts/{cartId}: PATCH', '/addresses/customers/{addressId}: GET', '/addresses/customers/{addressId}: PATCH', '/addresses/customers: POST', '/addresses/manufacturers/{addressId}: GET', '/addresses/manufacturers/{addressId}: PATCH', '/addresses/manufacturers: POST', '/addresses/orders/{orderId}: PATCH', '/addresses/{addressId}: …",
+          "file": "campaigns/functional/API/02_checkEndpoints.ts",
+          "line": 637
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check endpoints\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 62,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:01-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-17T16:19:52Z",
+      "completed_at": "2026-11-17T16:34:41Z",
+      "duration_s": 889,
+      "failure_kind": "none",
+      "job_id": 134184509479,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134184509479"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:07-10",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-17T16:39:53Z",
+      "completed_at": "2026-11-17T16:55:22Z",
+      "duration_s": 929,
+      "failure_kind": "test",
+      "job_id": 134184509767,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134184509767",
+      "failing_tests": [
+        {
+          "suite": "BO - Advanced Parameters - Multistore : Filter, sort and pagination shops > Create 19 shops",
+          "title": "should create shop n°18",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        }
+      ],
+      "test_counts": {
+        "passing": 460,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:11-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-17T16:37:25Z",
+      "completed_at": "2026-11-17T16:44:31Z",
+      "duration_s": 426,
+      "failure_kind": "none",
+      "job_id": 134184509533,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134184509533"
+    },
+    {
+      "campaign": "functional:BO:catalog:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-17T16:19:52Z",
+      "completed_at": "2026-11-17T16:44:49Z",
+      "duration_s": 1497,
+      "failure_kind": "none",
+      "job_id": 134184509059,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134184509059"
+    },
+    {
+      "campaign": "functional:BO:catalog:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-17T16:37:51Z",
+      "completed_at": "2026-11-17T16:56:01Z",
+      "duration_s": 1090,
+      "failure_kind": "none",
+      "job_id": 134184509421,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134184509421"
+    },
+    {
+      "campaign": "functional:BO:catalog:05-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-17T16:30:46Z",
+      "completed_at": "2026-11-17T16:42:35Z",
+      "duration_s": 709,
+      "failure_kind": "none",
+      "job_id": 134184509198,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134184509198"
+    },
+    {
+      "campaign": "functional:BO:catalog:07-08",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-17T16:19:52Z",
+      "completed_at": "2026-11-17T17:12:19Z",
+      "duration_s": 3147,
+      "failure_kind": "none",
+      "job_id": 134184509283,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134184509283"
+    },
+    {
+      "campaign": "functional:BO:community",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-17T16:45:45Z",
+      "completed_at": "2026-11-17T16:51:54Z",
+      "duration_s": 369,
+      "failure_kind": "none",
+      "job_id": 134184509665,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134184509665"
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-17T16:39:59Z",
+      "completed_at": "2026-11-17T16:50:19Z",
+      "duration_s": 620,
+      "failure_kind": "none",
+      "job_id": 134184509176,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134184509176"
+    },
+    {
+      "campaign": "functional:BO:customer:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-17T16:36:03Z",
+      "completed_at": "2026-11-17T16:49:08Z",
+      "duration_s": 785,
+      "failure_kind": "none",
+      "job_id": 134184509162,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134184509162"
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-17T16:19:52Z",
+      "completed_at": "2026-11-17T16:34:47Z",
+      "duration_s": 895,
+      "failure_kind": "none",
+      "job_id": 134184509289,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134184509289"
+    },
+    {
+      "campaign": "functional:BO:dashboard",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-17T16:29:03Z",
+      "completed_at": "2026-11-17T16:35:52Z",
+      "duration_s": 409,
+      "failure_kind": "none",
+      "job_id": 134184509384,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134184509384"
+    },
+    {
+      "campaign": "functional:BO:design",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-17T16:19:52Z",
+      "completed_at": "2026-11-17T16:39:57Z",
+      "duration_s": 1205,
+      "failure_kind": "none",
+      "job_id": 134184509345,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134184509345"
+    },
+    {
+      "campaign": "functional:BO:header",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-17T16:19:52Z",
+      "completed_at": "2026-11-17T16:41:19Z",
+      "duration_s": 1287,
+      "failure_kind": "none",
+      "job_id": 134184509593,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134184509593"
+    },
+    {
+      "campaign": "functional:BO:international:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-17T16:19:52Z",
+      "completed_at": "2026-11-17T16:35:56Z",
+      "duration_s": 964,
+      "failure_kind": "none",
+      "job_id": 134184509307,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134184509307"
+    },
+    {
+      "campaign": "functional:BO:international:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-17T16:37:29Z",
+      "completed_at": "2026-11-17T16:47:22Z",
+      "duration_s": 593,
+      "failure_kind": "none",
+      "job_id": 134184509304,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134184509304"
+    },
+    {
+      "campaign": "functional:BO:international:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-17T16:19:52Z",
+      "completed_at": "2026-11-17T16:31:01Z",
+      "duration_s": 669,
+      "failure_kind": "none",
+      "job_id": 134184509511,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134184509511"
+    },
+    {
+      "campaign": "functional:BO:login",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-17T16:31:21Z",
+      "completed_at": "2026-11-17T16:38:06Z",
+      "duration_s": 405,
+      "failure_kind": "none",
+      "job_id": 134184509154,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134184509154"
+    },
+    {
+      "campaign": "functional:BO:modules",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-17T16:29:26Z",
+      "completed_at": "2026-11-17T16:40:38Z",
+      "duration_s": 672,
+      "failure_kind": "none",
+      "job_id": 134184509331,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134184509331"
+    },
+    {
+      "campaign": "functional:BO:orders:01-create-orders",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-17T16:19:52Z",
+      "completed_at": "2026-11-17T16:37:49Z",
+      "duration_s": 1077,
+      "failure_kind": "none",
+      "job_id": 134184509227,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134184509227"
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-17T16:19:53Z",
+      "completed_at": "2026-11-17T16:39:51Z",
+      "duration_s": 1198,
+      "failure_kind": "none",
+      "job_id": 134184509152,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134184509152"
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-17T16:34:49Z",
+      "completed_at": "2026-11-17T16:47:38Z",
+      "duration_s": 769,
+      "failure_kind": "none",
+      "job_id": 134184509160,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134184509160"
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-17T16:19:52Z",
+      "completed_at": "2026-11-17T16:31:19Z",
+      "duration_s": 687,
+      "failure_kind": "none",
+      "job_id": 134184509148,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134184509148"
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-17T16:19:52Z",
+      "completed_at": "2026-11-17T16:26:31Z",
+      "duration_s": 399,
+      "failure_kind": "test",
+      "job_id": 134184509161,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134184509161",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Credit slips : Sort (by ID, Date and OrderID) and Pagination of Credit Slips > Create Credit slip n°4",
+          "title": "should check the existence of the Credit slip document",
+          "error": "AssertionError: expected 'Delivery slip' to equal 'Credit slip'",
+          "file": "campaigns/functional/BO/02_orders/03_creditSlips/02_sortAndPaginationCreditSlips.ts",
+          "line": 150
+        }
+      ],
+      "test_counts": {
+        "passing": 82,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:payment",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-17T16:19:52Z",
+      "completed_at": "2026-11-17T16:30:44Z",
+      "duration_s": 652,
+      "failure_kind": "none",
+      "job_id": 134184509451,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134184509451"
+    },
+    {
+      "campaign": "functional:BO:shipping",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-17T16:31:40Z",
+      "completed_at": "2026-11-17T16:47:51Z",
+      "duration_s": 971,
+      "failure_kind": "none",
+      "job_id": 134184509393,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134184509393"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-17T16:19:52Z",
+      "completed_at": "2026-11-17T16:37:27Z",
+      "duration_s": 1055,
+      "failure_kind": "none",
+      "job_id": 134184509324,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134184509324"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-17T16:45:38Z",
+      "completed_at": "2026-11-17T17:06:26Z",
+      "duration_s": 1248,
+      "failure_kind": "none",
+      "job_id": 134184509520,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134184509520"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:05-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-17T16:44:32Z",
+      "completed_at": "2026-11-17T17:04:22Z",
+      "duration_s": 1190,
+      "failure_kind": "test",
+      "job_id": 134184509444,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134184509444",
+      "failing_tests": [
+        {
+          "suite": "BO - Shop Parameters - Search : Create, update and delete tag in BO > Create tag in BO",
+          "title": "should create tag and check result",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 723,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-17T16:40:39Z",
+      "completed_at": "2026-11-17T17:09:28Z",
+      "duration_s": 1729,
+      "failure_kind": "none",
+      "job_id": 134184509457,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134184509457"
+    },
+    {
+      "campaign": "functional:FO:classic:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-17T16:38:07Z",
+      "completed_at": "2026-11-17T16:53:16Z",
+      "duration_s": 909,
+      "failure_kind": "none",
+      "job_id": 134184509601,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134184509601"
+    },
+    {
+      "campaign": "functional:FO:classic:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-17T16:26:33Z",
+      "completed_at": "2026-11-17T17:21:28Z",
+      "duration_s": 3295,
+      "failure_kind": "none",
+      "job_id": 134184509487,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134184509487"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-17T16:19:52Z",
+      "completed_at": "2026-11-17T16:37:23Z",
+      "duration_s": 1051,
+      "failure_kind": "none",
+      "job_id": 134184509328,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134184509328"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-17T16:19:52Z",
+      "completed_at": "2026-11-17T16:29:00Z",
+      "duration_s": 548,
+      "failure_kind": "none",
+      "job_id": 134184509395,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134184509395"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-17T16:47:24Z",
+      "completed_at": "2026-11-17T17:15:20Z",
+      "duration_s": 1676,
+      "failure_kind": "none",
+      "job_id": 134184509818,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134184509818"
+    },
+    {
+      "campaign": "functional:WS",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-17T16:19:52Z",
+      "completed_at": "2026-11-17T16:29:25Z",
+      "duration_s": 573,
+      "failure_kind": "none",
+      "job_id": 134184509458,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134184509458"
+    },
+    {
+      "campaign": "modules:01-09",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-17T16:49:10Z",
+      "completed_at": "2026-11-17T17:03:10Z",
+      "duration_s": 840,
+      "failure_kind": "none",
+      "job_id": 134184510376,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134184510376"
+    },
+    {
+      "campaign": "modules:10-19",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-17T16:42:37Z",
+      "completed_at": "2026-11-17T16:50:36Z",
+      "duration_s": 479,
+      "failure_kind": "none",
+      "job_id": 134184509683,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134184509683"
+    },
+    {
+      "campaign": "modules:20-29",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-17T16:47:40Z",
+      "completed_at": "2026-11-17T17:13:30Z",
+      "duration_s": 1550,
+      "failure_kind": "none",
+      "job_id": 134184509643,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134184509643"
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-17T16:41:21Z",
+      "completed_at": "2026-11-17T16:52:42Z",
+      "duration_s": 681,
+      "failure_kind": "none",
+      "job_id": 134184509712,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134184509712"
+    },
+    {
+      "campaign": "regression",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-17T16:47:53Z",
+      "completed_at": "2026-11-17T16:54:12Z",
+      "duration_s": 379,
+      "failure_kind": "none",
+      "job_id": 134184509930,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134184509930"
+    },
+    {
+      "campaign": "sanity",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-17T16:35:54Z",
+      "completed_at": "2026-11-17T16:45:36Z",
+      "duration_s": 582,
+      "failure_kind": "none",
+      "job_id": 134184509621,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134184509621"
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-17T18:11:56Z",
+      "completed_at": "2026-11-17T18:21:55Z",
+      "duration_s": 599,
+      "failure_kind": "test",
+      "job_id": 134227646386,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134227646386",
+      "failing_tests": [
+        {
+          "suite": "API : Check endpoints > Check endpoints",
+          "title": "should check endpoints",
+          "error": "AssertionError: expected [ '/addresses/bulk-delete: DELETE', '/addresses/carts/{cartId}: PATCH', '/addresses/customers/{addressId}: GET', '/addresses/customers/{addressId}: PATCH', '/addresses/customers: POST', '/addresses/manufacturers/{addressId}: GET', '/addresses/manufacturers/{addressId}: PATCH', '/addresses/manufacturers: POST', '/addresses/orders/{orderId}: PATCH', '/addresses/{addressId}: …",
+          "file": "campaigns/functional/API/02_checkEndpoints.ts",
+          "line": 637
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check endpoints\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 62,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:07-10",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-17T18:14:51Z",
+      "completed_at": "2026-11-17T18:33:27Z",
+      "duration_s": 1116,
+      "failure_kind": "none",
+      "job_id": 134227646520,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134227646520"
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-17T18:15:20Z",
+      "completed_at": "2026-11-17T18:33:26Z",
+      "duration_s": 1086,
+      "failure_kind": "none",
+      "job_id": 134227646493,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134227646493"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:05-07",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-17T18:15:10Z",
+      "completed_at": "2026-11-17T18:38:10Z",
+      "duration_s": 1380,
+      "failure_kind": "none",
+      "job_id": 134227647059,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134227647059"
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-17T18:38:30Z",
+      "completed_at": "2026-11-17T18:46:12Z",
+      "duration_s": 462,
+      "failure_kind": "test",
+      "job_id": 134275484356,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134275484356",
+      "failing_tests": [
+        {
+          "suite": "API : Check endpoints > Check endpoints",
+          "title": "should check endpoints",
+          "error": "AssertionError: expected [ '/addresses/bulk-delete: DELETE', '/addresses/carts/{cartId}: PATCH', '/addresses/customers/{addressId}: GET', '/addresses/customers/{addressId}: PATCH', '/addresses/customers: POST', '/addresses/manufacturers/{addressId}: GET', '/addresses/manufacturers/{addressId}: PATCH', '/addresses/manufacturers: POST', '/addresses/orders/{orderId}: PATCH', '/addresses/{addressId}: …",
+          "file": "campaigns/functional/API/02_checkEndpoints.ts",
+          "line": 637
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check endpoints\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 62,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-17T18:46:30Z",
+      "completed_at": "2026-11-17T18:56:09Z",
+      "duration_s": 579,
+      "failure_kind": "test",
+      "job_id": 134280571999,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134280571999",
+      "failing_tests": [
+        {
+          "suite": "API : Check endpoints > Check endpoints",
+          "title": "should check endpoints",
+          "error": "AssertionError: expected [ '/addresses/bulk-delete: DELETE', '/addresses/carts/{cartId}: PATCH', '/addresses/customers/{addressId}: GET', '/addresses/customers/{addressId}: PATCH', '/addresses/customers: POST', '/addresses/manufacturers/{addressId}: GET', '/addresses/manufacturers/{addressId}: PATCH', '/addresses/manufacturers: POST', '/addresses/orders/{orderId}: PATCH', '/addresses/{addressId}: …",
+          "file": "campaigns/functional/API/02_checkEndpoints.ts",
+          "line": 637
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check endpoints\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 62,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-17T18:56:22Z",
+      "completed_at": "2026-11-17T19:05:17Z",
+      "duration_s": 535,
+      "failure_kind": "test",
+      "job_id": 134286761768,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134286761768",
+      "failing_tests": [
+        {
+          "suite": "API : Check endpoints > Check endpoints",
+          "title": "should check endpoints",
+          "error": "AssertionError: expected [ '/addresses/bulk-delete: DELETE', '/addresses/carts/{cartId}: PATCH', '/addresses/customers/{addressId}: GET', '/addresses/customers/{addressId}: PATCH', '/addresses/customers: POST', '/addresses/manufacturers/{addressId}: GET', '/addresses/manufacturers/{addressId}: PATCH', '/addresses/manufacturers: POST', '/addresses/orders/{orderId}: PATCH', '/addresses/{addressId}: …",
+          "file": "campaigns/functional/API/02_checkEndpoints.ts",
+          "line": 637
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check endpoints\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 62,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-17T19:05:33Z",
+      "completed_at": "2026-11-17T19:15:55Z",
+      "duration_s": 622,
+      "failure_kind": "test",
+      "job_id": 134292586746,
+      "job_url": "https://github.com/M0rgan01/ga.tests.ui.pr/actions/runs/44124439601/job/134292586746",
+      "failing_tests": [
+        {
+          "suite": "API : Check endpoints > Check endpoints",
+          "title": "should check endpoints",
+          "error": "AssertionError: expected [ '/addresses/bulk-delete: DELETE', '/addresses/carts/{cartId}: PATCH', '/addresses/customers/{addressId}: GET', '/addresses/customers/{addressId}: PATCH', '/addresses/customers: POST', '/addresses/manufacturers/{addressId}: GET', '/addresses/manufacturers/{addressId}: PATCH', '/addresses/manufacturers: POST', '/addresses/orders/{orderId}: PATCH', '/addresses/{addressId}: …",
+          "file": "campaigns/functional/API/02_checkEndpoints.ts",
+          "line": 637
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check endpoints\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 62,
+        "failing": 2,
+        "pending": 0
+      }
+    }
+  ]
+}
