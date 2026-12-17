@@ -1,0 +1,962 @@
+{
+  "repo": "LameuleFR/ga.tests.ui.pr",
+  "owner": "LameuleFR",
+  "run_id": 42434373294,
+  "run_number": 55,
+  "run_attempt": 6,
+  "workflow": "pr_test_one.yml",
+  "status": "completed",
+  "conclusion": "failure",
+  "created_at": "2026-11-08T01:28:07Z",
+  "updated_at": "2026-11-08T06:00:46Z",
+  "html_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294",
+  "is_security": false,
+  "aborted": false,
+  "final": true,
+  "pr_number": 43366,
+  "db": "mysql",
+  "branch_key": "develop",
+  "branch_key_source": "resolved-log",
+  "base_branch": "develop",
+  "ps_version": "9.3.0",
+  "raw_job_rows": 276,
+  "executions": [
+    {
+      "campaign": "audit",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-08T03:46:30Z",
+      "completed_at": "2026-11-08T04:06:34Z",
+      "duration_s": 1204,
+      "failure_kind": "none",
+      "job_id": 128590021663,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128590021663"
+    },
+    {
+      "campaign": "cldr",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-08T03:45:02Z",
+      "completed_at": "2026-11-08T03:54:13Z",
+      "duration_s": 551,
+      "failure_kind": "none",
+      "job_id": 128590021673,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128590021673"
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-08T03:50:49Z",
+      "completed_at": "2026-11-08T04:38:01Z",
+      "duration_s": 2832,
+      "failure_kind": "none",
+      "job_id": 128590021670,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128590021670"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:01-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-08T04:17:26Z",
+      "completed_at": "2026-11-08T04:31:40Z",
+      "duration_s": 854,
+      "failure_kind": "none",
+      "job_id": 128590021842,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128590021842"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:07-10",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-08T04:01:20Z",
+      "completed_at": "2026-11-08T04:14:08Z",
+      "duration_s": 768,
+      "failure_kind": "test",
+      "job_id": 128590021867,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128590021867",
+      "failing_tests": [
+        {
+          "suite": "BO - Advanced Parameters - Multistore : Filter, sort and pagination shops > Create 19 shops",
+          "title": "should create shop n°12",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        }
+      ],
+      "test_counts": {
+        "passing": 448,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:11-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-08T04:04:35Z",
+      "completed_at": "2026-11-08T04:12:09Z",
+      "duration_s": 454,
+      "failure_kind": "none",
+      "job_id": 128590021964,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128590021964"
+    },
+    {
+      "campaign": "functional:BO:catalog:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-08T04:00:57Z",
+      "completed_at": "2026-11-08T04:22:11Z",
+      "duration_s": 1274,
+      "failure_kind": "none",
+      "job_id": 128590021767,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128590021767"
+    },
+    {
+      "campaign": "functional:BO:catalog:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-08T04:00:18Z",
+      "completed_at": "2026-11-08T04:20:02Z",
+      "duration_s": 1184,
+      "failure_kind": "none",
+      "job_id": 128590021777,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128590021777"
+    },
+    {
+      "campaign": "functional:BO:catalog:05-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-08T03:51:08Z",
+      "completed_at": "2026-11-08T04:03:53Z",
+      "duration_s": 765,
+      "failure_kind": "none",
+      "job_id": 128590021780,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128590021780"
+    },
+    {
+      "campaign": "functional:BO:catalog:07-08",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-08T03:54:37Z",
+      "completed_at": "2026-11-08T04:47:19Z",
+      "duration_s": 3162,
+      "failure_kind": "none",
+      "job_id": 128590021785,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128590021785"
+    },
+    {
+      "campaign": "functional:BO:community",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-08T03:50:59Z",
+      "completed_at": "2026-11-08T03:57:35Z",
+      "duration_s": 396,
+      "failure_kind": "test",
+      "job_id": 128590021838,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128590021838",
+      "failing_tests": [
+        {
+          "suite": "BO - Community : Wall of Fame - Top Contributors > Top Contributors card",
+          "title": "should check the GitHub username is displayed in the modal",
+          "error": "AssertionError: Modal should display the GitHub username: expected 'Mintfull Agency' to include 'lefevre.dev'",
+          "file": "campaigns/functional/BO/16_wallOfFame/03_topContributors.ts",
+          "line": 102
+        }
+      ],
+      "test_counts": {
+        "passing": 18,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-08T04:06:45Z",
+      "completed_at": "2026-11-08T04:18:18Z",
+      "duration_s": 693,
+      "failure_kind": "none",
+      "job_id": 128590021792,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128590021792"
+    },
+    {
+      "campaign": "functional:BO:customer:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-08T03:54:55Z",
+      "completed_at": "2026-11-08T04:06:44Z",
+      "duration_s": 709,
+      "failure_kind": "none",
+      "job_id": 128590021789,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128590021789"
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-08T03:58:01Z",
+      "completed_at": "2026-11-08T04:12:35Z",
+      "duration_s": 874,
+      "failure_kind": "none",
+      "job_id": 128590021749,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128590021749"
+    },
+    {
+      "campaign": "functional:BO:dashboard",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-08T03:46:23Z",
+      "completed_at": "2026-11-08T03:54:53Z",
+      "duration_s": 510,
+      "failure_kind": "none",
+      "job_id": 128590021668,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128590021668"
+    },
+    {
+      "campaign": "functional:BO:design",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-08T04:13:48Z",
+      "completed_at": "2026-11-08T04:30:43Z",
+      "duration_s": 1015,
+      "failure_kind": "none",
+      "job_id": 128590021859,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128590021859"
+    },
+    {
+      "campaign": "functional:BO:header",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-08T03:51:43Z",
+      "completed_at": "2026-11-08T04:14:13Z",
+      "duration_s": 1350,
+      "failure_kind": "none",
+      "job_id": 128590021948,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128590021948"
+    },
+    {
+      "campaign": "functional:BO:international:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-08T04:19:21Z",
+      "completed_at": "2026-11-08T04:32:54Z",
+      "duration_s": 813,
+      "failure_kind": "none",
+      "job_id": 128590021884,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128590021884"
+    },
+    {
+      "campaign": "functional:BO:international:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-08T03:47:59Z",
+      "completed_at": "2026-11-08T04:00:17Z",
+      "duration_s": 738,
+      "failure_kind": "none",
+      "job_id": 128590021740,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128590021740"
+    },
+    {
+      "campaign": "functional:BO:international:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-08T04:06:27Z",
+      "completed_at": "2026-11-08T04:18:04Z",
+      "duration_s": 697,
+      "failure_kind": "none",
+      "job_id": 128590021872,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128590021872"
+    },
+    {
+      "campaign": "functional:BO:login",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-08T03:54:14Z",
+      "completed_at": "2026-11-08T04:00:56Z",
+      "duration_s": 402,
+      "failure_kind": "none",
+      "job_id": 128590021712,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128590021712"
+    },
+    {
+      "campaign": "functional:BO:modules",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-08T03:56:08Z",
+      "completed_at": "2026-11-08T04:04:12Z",
+      "duration_s": 484,
+      "failure_kind": "none",
+      "job_id": 128590021799,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128590021799"
+    },
+    {
+      "campaign": "functional:BO:orders:01-create-orders",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-08T03:50:31Z",
+      "completed_at": "2026-11-08T04:07:21Z",
+      "duration_s": 1010,
+      "failure_kind": "none",
+      "job_id": 128590021692,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128590021692"
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-08T03:49:06Z",
+      "completed_at": "2026-11-08T03:58:00Z",
+      "duration_s": 534,
+      "failure_kind": "test",
+      "job_id": 128590021684,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128590021684",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - View and edit order : Check product block in view order page > Check product block > Update price and quantity of the first ordered product in the list",
+          "title": "should update the price",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 158,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-08T03:51:31Z",
+      "completed_at": "2026-11-08T04:04:34Z",
+      "duration_s": 783,
+      "failure_kind": "none",
+      "job_id": 128590021686,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128590021686"
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-08T04:11:14Z",
+      "completed_at": "2026-11-08T04:16:20Z",
+      "duration_s": 306,
+      "failure_kind": "test",
+      "job_id": 128590021756,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128590021756",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Invoices : Generate PDF file by status > Generate invoice by status",
+          "title": "should check the error message when there is no invoice in the status selected",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        }
+      ],
+      "test_counts": {
+        "passing": 17,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-08T04:20:04Z",
+      "completed_at": "2026-11-08T04:40:37Z",
+      "duration_s": 1233,
+      "failure_kind": "none",
+      "job_id": 128590021917,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128590021917"
+    },
+    {
+      "campaign": "functional:BO:payment",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-08T04:14:10Z",
+      "completed_at": "2026-11-08T04:25:05Z",
+      "duration_s": 655,
+      "failure_kind": "none",
+      "job_id": 128590021840,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128590021840"
+    },
+    {
+      "campaign": "functional:BO:shipping",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-08T04:17:01Z",
+      "completed_at": "2026-11-08T04:33:28Z",
+      "duration_s": 987,
+      "failure_kind": "none",
+      "job_id": 128590021759,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128590021759"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-08T04:14:14Z",
+      "completed_at": "2026-11-08T04:30:01Z",
+      "duration_s": 947,
+      "failure_kind": "none",
+      "job_id": 128590021887,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128590021887"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-08T03:57:37Z",
+      "completed_at": "2026-11-08T04:19:19Z",
+      "duration_s": 1302,
+      "failure_kind": "none",
+      "job_id": 128590021822,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128590021822"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:05-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-08T04:16:21Z",
+      "completed_at": "2026-11-08T04:38:36Z",
+      "duration_s": 1335,
+      "failure_kind": "none",
+      "job_id": 128590021815,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128590021815"
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-08T04:04:14Z",
+      "completed_at": "2026-11-08T04:32:58Z",
+      "duration_s": 1724,
+      "failure_kind": "none",
+      "job_id": 128590021868,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128590021868"
+    },
+    {
+      "campaign": "functional:FO:classic:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-08T04:18:42Z",
+      "completed_at": "2026-11-08T04:34:29Z",
+      "duration_s": 947,
+      "failure_kind": "none",
+      "job_id": 128590021979,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128590021979"
+    },
+    {
+      "campaign": "functional:FO:classic:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-08T04:01:08Z",
+      "completed_at": "2026-11-08T04:56:05Z",
+      "duration_s": 3297,
+      "failure_kind": "none",
+      "job_id": 128590021879,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128590021879"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-08T04:01:50Z",
+      "completed_at": "2026-11-08T04:17:25Z",
+      "duration_s": 935,
+      "failure_kind": "none",
+      "job_id": 128590021937,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128590021937"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-08T04:18:19Z",
+      "completed_at": "2026-11-08T04:26:04Z",
+      "duration_s": 465,
+      "failure_kind": "none",
+      "job_id": 128590022014,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128590022014"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-08T04:17:31Z",
+      "completed_at": "2026-11-08T04:46:45Z",
+      "duration_s": 1754,
+      "failure_kind": "none",
+      "job_id": 128590021898,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128590021898"
+    },
+    {
+      "campaign": "functional:WS",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-08T04:06:35Z",
+      "completed_at": "2026-11-08T04:17:00Z",
+      "duration_s": 625,
+      "failure_kind": "none",
+      "job_id": 128590021933,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128590021933"
+    },
+    {
+      "campaign": "modules:01-09",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-08T04:12:10Z",
+      "completed_at": "2026-11-08T04:27:37Z",
+      "duration_s": 927,
+      "failure_kind": "none",
+      "job_id": 128590021892,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128590021892"
+    },
+    {
+      "campaign": "modules:10-19",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-08T04:07:22Z",
+      "completed_at": "2026-11-08T04:17:29Z",
+      "duration_s": 607,
+      "failure_kind": "none",
+      "job_id": 128590021920,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128590021920"
+    },
+    {
+      "campaign": "modules:20-29",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-08T03:48:54Z",
+      "completed_at": "2026-11-08T04:13:46Z",
+      "duration_s": 1492,
+      "failure_kind": "none",
+      "job_id": 128590021910,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128590021910"
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-08T04:12:36Z",
+      "completed_at": "2026-11-08T04:25:30Z",
+      "duration_s": 774,
+      "failure_kind": "none",
+      "job_id": 128590021925,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128590021925"
+    },
+    {
+      "campaign": "regression",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-08T04:03:54Z",
+      "completed_at": "2026-11-08T04:11:12Z",
+      "duration_s": 438,
+      "failure_kind": "none",
+      "job_id": 128590021956,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128590021956"
+    },
+    {
+      "campaign": "sanity",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-08T04:18:06Z",
+      "completed_at": "2026-11-08T04:27:52Z",
+      "duration_s": 586,
+      "failure_kind": "none",
+      "job_id": 128590021966,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128590021966"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:07-10",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-08T05:09:18Z",
+      "completed_at": "2026-11-08T05:27:33Z",
+      "duration_s": 1095,
+      "failure_kind": "none",
+      "job_id": 128633796187,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128633796187"
+    },
+    {
+      "campaign": "functional:BO:community",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-08T05:11:08Z",
+      "completed_at": "2026-11-08T05:17:21Z",
+      "duration_s": 373,
+      "failure_kind": "test",
+      "job_id": 128633796231,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128633796231",
+      "failing_tests": [
+        {
+          "suite": "BO - Community : Wall of Fame - Top Contributors > Top Contributors card",
+          "title": "should check the GitHub username is displayed in the modal",
+          "error": "AssertionError: Modal should display the GitHub username: expected 'Mintfull Agency' to include 'lefevre.dev'",
+          "file": "campaigns/functional/BO/16_wallOfFame/03_topContributors.ts",
+          "line": 102
+        }
+      ],
+      "test_counts": {
+        "passing": 18,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-08T05:10:07Z",
+      "completed_at": "2026-11-08T05:32:55Z",
+      "duration_s": 1368,
+      "failure_kind": "none",
+      "job_id": 128633796208,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128633796208"
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-08T05:10:05Z",
+      "completed_at": "2026-11-08T05:16:16Z",
+      "duration_s": 371,
+      "failure_kind": "test",
+      "job_id": 128633796182,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128633796182",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Invoices : Generate PDF file by status > Generate invoice by status",
+          "title": "should check the error message when there is no invoice in the status selected",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        }
+      ],
+      "test_counts": {
+        "passing": 17,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:community",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-08T05:33:06Z",
+      "completed_at": "2026-11-08T05:39:38Z",
+      "duration_s": 392,
+      "failure_kind": "test",
+      "job_id": 128640630044,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128640630044",
+      "failing_tests": [
+        {
+          "suite": "BO - Community : Wall of Fame - Top Contributors > Top Contributors card",
+          "title": "should check the GitHub username is displayed in the modal",
+          "error": "AssertionError: Modal should display the GitHub username: expected 'Mintfull Agency' to include 'lefevre.dev'",
+          "file": "campaigns/functional/BO/16_wallOfFame/03_topContributors.ts",
+          "line": 102
+        }
+      ],
+      "test_counts": {
+        "passing": 18,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-08T05:33:06Z",
+      "completed_at": "2026-11-08T05:38:20Z",
+      "duration_s": 314,
+      "failure_kind": "test",
+      "job_id": 128640630054,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128640630054",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Invoices : Generate PDF file by status > Generate invoice by status",
+          "title": "should check the error message when there is no invoice in the status selected",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        }
+      ],
+      "test_counts": {
+        "passing": 17,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:community",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-08T05:39:49Z",
+      "completed_at": "2026-11-08T05:46:02Z",
+      "duration_s": 373,
+      "failure_kind": "test",
+      "job_id": 128641939002,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128641939002",
+      "failing_tests": [
+        {
+          "suite": "BO - Community : Wall of Fame - Top Contributors > Top Contributors card",
+          "title": "should check the GitHub username is displayed in the modal",
+          "error": "AssertionError: Modal should display the GitHub username: expected 'Mintfull Agency' to include 'lefevre.dev'",
+          "file": "campaigns/functional/BO/16_wallOfFame/03_topContributors.ts",
+          "line": 102
+        }
+      ],
+      "test_counts": {
+        "passing": 18,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-08T05:39:49Z",
+      "completed_at": "2026-11-08T05:46:00Z",
+      "duration_s": 371,
+      "failure_kind": "test",
+      "job_id": 128641939072,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128641939072",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Invoices : Generate PDF file by status > Generate invoice by status",
+          "title": "should check the error message when there is no invoice in the status selected",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        }
+      ],
+      "test_counts": {
+        "passing": 17,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:community",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-08T05:46:15Z",
+      "completed_at": "2026-11-08T05:52:31Z",
+      "duration_s": 376,
+      "failure_kind": "test",
+      "job_id": 128643177316,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128643177316",
+      "failing_tests": [
+        {
+          "suite": "BO - Community : Wall of Fame - Top Contributors > Top Contributors card",
+          "title": "should check the GitHub username is displayed in the modal",
+          "error": "AssertionError: Modal should display the GitHub username: expected 'Mintfull Agency' to include 'lefevre.dev'",
+          "file": "campaigns/functional/BO/16_wallOfFame/03_topContributors.ts",
+          "line": 102
+        }
+      ],
+      "test_counts": {
+        "passing": 18,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-08T05:46:14Z",
+      "completed_at": "2026-11-08T05:53:11Z",
+      "duration_s": 417,
+      "failure_kind": "test",
+      "job_id": 128643177192,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128643177192",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Invoices : Generate PDF file by status > Generate invoice by status",
+          "title": "should check the error message when there is no invoice in the status selected",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        }
+      ],
+      "test_counts": {
+        "passing": 17,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:community",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-08T05:53:23Z",
+      "completed_at": "2026-11-08T06:00:26Z",
+      "duration_s": 423,
+      "failure_kind": "test",
+      "job_id": 128644539127,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128644539127",
+      "failing_tests": [
+        {
+          "suite": "BO - Community : Wall of Fame - Top Contributors > Top Contributors card",
+          "title": "should check the GitHub username is displayed in the modal",
+          "error": "AssertionError: Modal should display the GitHub username: expected 'Mintfull Agency' to include 'lefevre.dev'",
+          "file": "campaigns/functional/BO/16_wallOfFame/03_topContributors.ts",
+          "line": 102
+        }
+      ],
+      "test_counts": {
+        "passing": 18,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-08T05:53:23Z",
+      "completed_at": "2026-11-08T06:00:45Z",
+      "duration_s": 442,
+      "failure_kind": "test",
+      "job_id": 128644539146,
+      "job_url": "https://github.com/LameuleFR/ga.tests.ui.pr/actions/runs/42434373294/job/128644539146",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Invoices : Generate PDF file by status > Generate invoice by status",
+          "title": "should check the error message when there is no invoice in the status selected",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        }
+      ],
+      "test_counts": {
+        "passing": 17,
+        "failing": 1,
+        "pending": 0
+      }
+    }
+  ]
+}

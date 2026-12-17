@@ -1,0 +1,988 @@
+{
+  "repo": "soledis-contributeur/ga.tests.ui.pr",
+  "owner": "soledis-contributeur",
+  "run_id": 43328792348,
+  "run_number": 29,
+  "run_attempt": 3,
+  "workflow": "pr_test_one.yml",
+  "status": "completed",
+  "conclusion": "success",
+  "created_at": "2026-11-12T23:25:52Z",
+  "updated_at": "2026-11-13T11:01:49Z",
+  "html_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348",
+  "is_security": false,
+  "aborted": false,
+  "final": true,
+  "pr_number": 43293,
+  "db": "mysql",
+  "branch_key": "develop",
+  "branch_key_source": "resolved-log",
+  "base_branch": "develop",
+  "ps_version": "9.3.0",
+  "raw_job_rows": 138,
+  "executions": [
+    {
+      "campaign": "audit",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T23:26:11Z",
+      "completed_at": "2026-11-12T23:46:17Z",
+      "duration_s": 1206,
+      "failure_kind": "none",
+      "job_id": 131568054587,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131568054587"
+    },
+    {
+      "campaign": "cldr",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T23:26:12Z",
+      "completed_at": "2026-11-12T23:34:15Z",
+      "duration_s": 483,
+      "failure_kind": "none",
+      "job_id": 131568054544,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131568054544"
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-12T23:26:12Z",
+      "completed_at": "2026-11-12T23:51:37Z",
+      "duration_s": 1525,
+      "failure_kind": "test",
+      "job_id": 131568054494,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131568054494",
+      "failing_tests": [
+        {
+          "suite": "API : POST /admin-api/discounts > API : Create the Discount",
+          "title": "should check the JSON Response",
+          "error": "AssertionError: expected '2026-11-13 00:51:31' to include '2026-11-12'",
+          "file": "campaigns/functional/API/02_endpoints/discount/04_postDiscounts.ts",
+          "line": 200
+        }
+      ],
+      "test_counts": {
+        "passing": 972,
+        "failing": 1,
+        "pending": 3
+      }
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:01-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T23:26:11Z",
+      "completed_at": "2026-11-12T23:43:49Z",
+      "duration_s": 1058,
+      "failure_kind": "none",
+      "job_id": 131568054767,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131568054767"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:07-10",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-12T23:37:41Z",
+      "completed_at": "2026-11-12T23:47:08Z",
+      "duration_s": 567,
+      "failure_kind": "test",
+      "job_id": 131568054687,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131568054687",
+      "failing_tests": [
+        {
+          "suite": "BO - Advanced Parameters - Logs : Filter, sort and pagination logs table > Filter Logs table",
+          "title": "should filter logs by date sent 'From' and 'To'",
+          "error": "AssertionError: expected +0 to be at least 11",
+          "file": "campaigns/functional/BO/14_advancedParameters/08_logs/01_filterSortAndPagination.ts",
+          "line": 336
+        }
+      ],
+      "test_counts": {
+        "passing": 164,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:11-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T23:46:09Z",
+      "completed_at": "2026-11-12T23:53:56Z",
+      "duration_s": 467,
+      "failure_kind": "none",
+      "job_id": 131568054968,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131568054968"
+    },
+    {
+      "campaign": "functional:BO:catalog:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-12T23:26:11Z",
+      "completed_at": "2026-11-12T23:34:00Z",
+      "duration_s": 469,
+      "failure_kind": "test",
+      "job_id": 131568054481,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131568054481",
+      "failing_tests": [
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Edit combinations",
+          "title": "should check the recent stock movement in the modal",
+          "error": "AssertionError: expected '2026-11-13 00:33:56' to include '2026-11-12'",
+          "file": "campaigns/functional/BO/03_catalog/01_products/03_CRUDProductWithCombinations.ts",
+          "line": 284
+        }
+      ],
+      "test_counts": {
+        "passing": 63,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:catalog:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T23:26:11Z",
+      "completed_at": "2026-11-12T23:46:07Z",
+      "duration_s": 1196,
+      "failure_kind": "none",
+      "job_id": 131568054521,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131568054521"
+    },
+    {
+      "campaign": "functional:BO:catalog:05-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T23:26:11Z",
+      "completed_at": "2026-11-12T23:37:39Z",
+      "duration_s": 688,
+      "failure_kind": "none",
+      "job_id": 131568054715,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131568054715"
+    },
+    {
+      "campaign": "functional:BO:catalog:07-08",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-12T23:26:11Z",
+      "completed_at": "2026-11-12T23:32:51Z",
+      "duration_s": 400,
+      "failure_kind": "test",
+      "job_id": 131568054599,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131568054599",
+      "failing_tests": [
+        {
+          "suite": "BO - Catalog - Cart rules : CRUD cart rule with priority > Delete the created cart rules by bulk actions",
+          "title": "should bulk delete cart rules",
+          "error": "AssertionError: expected '× Successful creation' to include 'The selection has been successfully deleted.'",
+          "file": "campaigns/functional/BO/03_catalog/07_discounts/01_cartRules/01_CRUDCartRule/01_information/03_priority.ts",
+          "line": 227
+        }
+      ],
+      "test_counts": {
+        "passing": 88,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:community",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T23:47:20Z",
+      "completed_at": "2026-11-12T23:52:33Z",
+      "duration_s": 313,
+      "failure_kind": "none",
+      "job_id": 131568054832,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131568054832"
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-12T23:26:11Z",
+      "completed_at": "2026-11-12T23:36:19Z",
+      "duration_s": 608,
+      "failure_kind": "test",
+      "job_id": 131568054586,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131568054586",
+      "failing_tests": [
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the header of the return PDF",
+          "error": "The header of the PDF is not correct!",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 311
+        }
+      ],
+      "test_counts": {
+        "passing": 296,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-12T23:26:11Z",
+      "completed_at": "2026-11-12T23:34:04Z",
+      "duration_s": 473,
+      "failure_kind": "test",
+      "job_id": 131568054548,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131568054548",
+      "failing_tests": [
+        {
+          "suite": "BO - Customers - Customers : Pagination and sort customers table > PRE-TEST: Import file 'customers.csv'",
+          "title": "should check that the import is completed",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        }
+      ],
+      "test_counts": {
+        "passing": 74,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-12T23:49:49Z",
+      "completed_at": "2026-11-13T00:01:44Z",
+      "duration_s": 715,
+      "failure_kind": "test",
+      "job_id": 131568054643,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131568054643",
+      "failing_tests": [
+        {
+          "suite": "BO - Customers - Outstanding : Filter and sort the Outstanding table > Filter outstanding table",
+          "title": "should filter the outstanding table by 'Date from' and 'Date to'",
+          "error": "AssertionError: expected '11/13/2026 01:01:22' to include '11/12/2026'",
+          "file": "campaigns/functional/BO/04_customers/03_outstanding/05_sortFilterOutstanding.ts",
+          "line": 248
+        }
+      ],
+      "test_counts": {
+        "passing": 343,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:dashboard",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T23:26:11Z",
+      "completed_at": "2026-11-12T23:34:34Z",
+      "duration_s": 503,
+      "failure_kind": "none",
+      "job_id": 131568054512,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131568054512"
+    },
+    {
+      "campaign": "functional:BO:design",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T23:32:54Z",
+      "completed_at": "2026-11-12T23:54:48Z",
+      "duration_s": 1314,
+      "failure_kind": "none",
+      "job_id": 131568054607,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131568054607"
+    },
+    {
+      "campaign": "functional:BO:header",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T23:26:11Z",
+      "completed_at": "2026-11-12T23:47:17Z",
+      "duration_s": 1266,
+      "failure_kind": "none",
+      "job_id": 131568054746,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131568054746"
+    },
+    {
+      "campaign": "functional:BO:international:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T23:38:32Z",
+      "completed_at": "2026-11-12T23:51:16Z",
+      "duration_s": 764,
+      "failure_kind": "none",
+      "job_id": 131568054656,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131568054656"
+    },
+    {
+      "campaign": "functional:BO:international:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T23:38:16Z",
+      "completed_at": "2026-11-12T23:49:48Z",
+      "duration_s": 692,
+      "failure_kind": "none",
+      "job_id": 131568054624,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131568054624"
+    },
+    {
+      "campaign": "functional:BO:international:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T23:26:11Z",
+      "completed_at": "2026-11-12T23:38:29Z",
+      "duration_s": 738,
+      "failure_kind": "none",
+      "job_id": 131568054690,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131568054690"
+    },
+    {
+      "campaign": "functional:BO:login",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T23:26:11Z",
+      "completed_at": "2026-11-12T23:33:17Z",
+      "duration_s": 426,
+      "failure_kind": "none",
+      "job_id": 131568054595,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131568054595"
+    },
+    {
+      "campaign": "functional:BO:modules",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T23:26:11Z",
+      "completed_at": "2026-11-12T23:55:49Z",
+      "duration_s": 1778,
+      "failure_kind": "none",
+      "job_id": 131568054570,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131568054570"
+    },
+    {
+      "campaign": "functional:BO:orders:01-create-orders",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-12T23:26:11Z",
+      "completed_at": "2026-11-12T23:33:45Z",
+      "duration_s": 454,
+      "failure_kind": "test",
+      "job_id": 131568054558,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131568054558",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Create Order : Select Previous Carts > Check the Carts table",
+          "title": "should check the shopping cart date",
+          "error": "AssertionError: expected '2026-11-13 00:33:22' to include '2026-11-12'",
+          "file": "campaigns/functional/BO/02_orders/01_orders/createOrders/04_selectPreviousCarts.ts",
+          "line": 380
+        }
+      ],
+      "test_counts": {
+        "passing": 101,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-12T23:26:11Z",
+      "completed_at": "2026-11-12T23:38:14Z",
+      "duration_s": 723,
+      "failure_kind": "test",
+      "job_id": 131568054542,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131568054542",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - View and edit order : Check order status tab > Check history table after some edits by default employee",
+          "title": "should check the date from the table",
+          "error": "AssertionError: expected '11/13/2026 00:38:08' to include '11/12/2026'",
+          "file": "campaigns/functional/BO/02_orders/01_orders/viewAndEditOrder/03_statusTab.ts",
+          "line": 246
+        }
+      ],
+      "test_counts": {
+        "passing": 221,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T23:26:11Z",
+      "completed_at": "2026-11-12T23:37:12Z",
+      "duration_s": 661,
+      "failure_kind": "none",
+      "job_id": 131568054526,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131568054526"
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-12T23:49:51Z",
+      "completed_at": "2026-11-12T23:57:07Z",
+      "duration_s": 436,
+      "failure_kind": "test",
+      "job_id": 131568054478,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131568054478",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Invoices : Generate PDF file by date > Generate invoice by date",
+          "title": "should generate PDF file by date and check the file existence",
+          "error": "page.waitForEvent: Timeout 30000ms exceeded while waiting for event \"download\"",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        }
+      ],
+      "test_counts": {
+        "passing": 6,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-12T23:26:11Z",
+      "completed_at": "2026-11-12T23:39:46Z",
+      "duration_s": 815,
+      "failure_kind": "test",
+      "job_id": 131568054598,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131568054598",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Shopping carts: Filter shopping cart table > Filter the Shopping carts table",
+          "title": "should filter by date 'From' and 'To' in the future",
+          "error": "AssertionError: expected 23 to equal +0",
+          "file": "campaigns/functional/BO/02_orders/05_shoppingCarts/01_filterShoppingCarts.ts",
+          "line": 235
+        }
+      ],
+      "test_counts": {
+        "passing": 332,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:payment",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T23:37:14Z",
+      "completed_at": "2026-11-12T23:47:56Z",
+      "duration_s": 642,
+      "failure_kind": "none",
+      "job_id": 131568054609,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131568054609"
+    },
+    {
+      "campaign": "functional:BO:shipping",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T23:26:11Z",
+      "completed_at": "2026-11-12T23:45:14Z",
+      "duration_s": 1143,
+      "failure_kind": "none",
+      "job_id": 131568054734,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131568054734"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T23:46:20Z",
+      "completed_at": "2026-11-13T00:01:51Z",
+      "duration_s": 931,
+      "failure_kind": "none",
+      "job_id": 131568054589,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131568054589"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T23:33:20Z",
+      "completed_at": "2026-11-12T23:51:24Z",
+      "duration_s": 1084,
+      "failure_kind": "none",
+      "job_id": 131568054625,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131568054625"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:05-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T23:33:47Z",
+      "completed_at": "2026-11-12T23:56:48Z",
+      "duration_s": 1381,
+      "failure_kind": "none",
+      "job_id": 131568054794,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131568054794"
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-12T23:47:59Z",
+      "completed_at": "2026-11-13T00:05:03Z",
+      "duration_s": 1024,
+      "failure_kind": "test",
+      "job_id": 131568054865,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131568054865",
+      "failing_tests": [
+        {
+          "suite": "FO - Account - Order history : Consult order list > Check that one order has been placed in order history",
+          "title": "should check the order information",
+          "error": "AssertionError: expected '11/13/2026' to equal '11/12/2026'",
+          "file": "campaigns/functional/FO/classic/03_userAccount/02_orderHistory/01_consultOrderList.ts",
+          "line": 160
+        }
+      ],
+      "test_counts": {
+        "passing": 387,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:classic:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T23:36:22Z",
+      "completed_at": "2026-11-12T23:49:46Z",
+      "duration_s": 804,
+      "failure_kind": "none",
+      "job_id": 131568054928,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131568054928"
+    },
+    {
+      "campaign": "functional:FO:classic:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T23:34:51Z",
+      "completed_at": "2026-11-13T00:19:08Z",
+      "duration_s": 2657,
+      "failure_kind": "none",
+      "job_id": 131568054945,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131568054945"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-12T23:41:57Z",
+      "completed_at": "2026-11-12T23:53:51Z",
+      "duration_s": 714,
+      "failure_kind": "test",
+      "job_id": 131568054932,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131568054932",
+      "failing_tests": [
+        {
+          "suite": "FO - User account - Order history : Consult details and Reorder > Check that one order has been placed in order history",
+          "title": "should check the order information",
+          "error": "AssertionError: expected '11/13/2026' to equal '11/12/2026'",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/02_orderHistory/01_consultDetailsAndReorder.ts",
+          "line": 156
+        }
+      ],
+      "test_counts": {
+        "passing": 303,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:hummingbird:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T23:51:19Z",
+      "completed_at": "2026-11-13T00:01:09Z",
+      "duration_s": 590,
+      "failure_kind": "none",
+      "job_id": 131568054941,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131568054941"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T23:34:03Z",
+      "completed_at": "2026-11-13T00:03:55Z",
+      "duration_s": 1792,
+      "failure_kind": "none",
+      "job_id": 131568054957,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131568054957"
+    },
+    {
+      "campaign": "functional:WS",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T23:43:48Z",
+      "completed_at": "2026-11-12T23:53:22Z",
+      "duration_s": 574,
+      "failure_kind": "none",
+      "job_id": 131568054925,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131568054925"
+    },
+    {
+      "campaign": "modules:01-09",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T23:39:49Z",
+      "completed_at": "2026-11-12T23:53:43Z",
+      "duration_s": 834,
+      "failure_kind": "none",
+      "job_id": 131568054859,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131568054859"
+    },
+    {
+      "campaign": "modules:10-19",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T23:45:18Z",
+      "completed_at": "2026-11-12T23:53:40Z",
+      "duration_s": 502,
+      "failure_kind": "none",
+      "job_id": 131568054790,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131568054790"
+    },
+    {
+      "campaign": "modules:20-29",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T23:43:52Z",
+      "completed_at": "2026-11-13T00:12:01Z",
+      "duration_s": 1689,
+      "failure_kind": "none",
+      "job_id": 131568054967,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131568054967"
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T23:47:11Z",
+      "completed_at": "2026-11-13T00:00:58Z",
+      "duration_s": 827,
+      "failure_kind": "none",
+      "job_id": 131568054836,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131568054836"
+    },
+    {
+      "campaign": "regression",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T23:34:07Z",
+      "completed_at": "2026-11-12T23:41:55Z",
+      "duration_s": 468,
+      "failure_kind": "none",
+      "job_id": 131568054914,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131568054914"
+    },
+    {
+      "campaign": "sanity",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T23:34:18Z",
+      "completed_at": "2026-11-12T23:43:46Z",
+      "duration_s": 568,
+      "failure_kind": "none",
+      "job_id": 131568055038,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131568055038"
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-13T07:55:15Z",
+      "completed_at": "2026-11-13T08:38:46Z",
+      "duration_s": 2611,
+      "failure_kind": "none",
+      "job_id": 131764801688,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131764801688"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:07-10",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-13T07:55:15Z",
+      "completed_at": "2026-11-13T08:13:13Z",
+      "duration_s": 1078,
+      "failure_kind": "none",
+      "job_id": 131764801694,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131764801694"
+    },
+    {
+      "campaign": "functional:BO:catalog:01-02",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-13T07:55:15Z",
+      "completed_at": "2026-11-13T08:21:55Z",
+      "duration_s": 1600,
+      "failure_kind": "none",
+      "job_id": 131764801594,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131764801594"
+    },
+    {
+      "campaign": "functional:BO:catalog:07-08",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-13T07:55:14Z",
+      "completed_at": "2026-11-13T08:23:15Z",
+      "duration_s": 1681,
+      "failure_kind": "test",
+      "job_id": 131764801613,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131764801613",
+      "failing_tests": [
+        {
+          "suite": "BO - Catalog price Rules : Bulk actions > Bulk actions",
+          "title": "should try to bulk delete cart rules",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        }
+      ],
+      "test_counts": {
+        "passing": 873,
+        "failing": 1,
+        "pending": 27
+      }
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-13T07:55:15Z",
+      "completed_at": "2026-11-13T08:06:29Z",
+      "duration_s": 674,
+      "failure_kind": "none",
+      "job_id": 131764801684,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131764801684"
+    },
+    {
+      "campaign": "functional:BO:customer:01",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-13T07:55:14Z",
+      "completed_at": "2026-11-13T08:06:48Z",
+      "duration_s": 694,
+      "failure_kind": "none",
+      "job_id": 131764801708,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131764801708"
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-13T07:55:14Z",
+      "completed_at": "2026-11-13T08:09:05Z",
+      "duration_s": 831,
+      "failure_kind": "none",
+      "job_id": 131764801630,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131764801630"
+    },
+    {
+      "campaign": "functional:BO:orders:01-create-orders",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-13T07:55:20Z",
+      "completed_at": "2026-11-13T08:15:19Z",
+      "duration_s": 1199,
+      "failure_kind": "none",
+      "job_id": 131764801619,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131764801619"
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-13T07:55:14Z",
+      "completed_at": "2026-11-13T08:18:44Z",
+      "duration_s": 1410,
+      "failure_kind": "none",
+      "job_id": 131764801581,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131764801581"
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-13T07:55:15Z",
+      "completed_at": "2026-11-13T08:07:13Z",
+      "duration_s": 718,
+      "failure_kind": "none",
+      "job_id": 131764801626,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131764801626"
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-13T07:55:15Z",
+      "completed_at": "2026-11-13T08:15:49Z",
+      "duration_s": 1234,
+      "failure_kind": "none",
+      "job_id": 131764801605,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131764801605"
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-13T07:55:15Z",
+      "completed_at": "2026-11-13T08:23:09Z",
+      "duration_s": 1674,
+      "failure_kind": "none",
+      "job_id": 131764801696,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131764801696"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-13T07:55:14Z",
+      "completed_at": "2026-11-13T08:14:38Z",
+      "duration_s": 1164,
+      "failure_kind": "none",
+      "job_id": 131764801664,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131764801664"
+    },
+    {
+      "campaign": "functional:BO:catalog:07-08",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-13T10:08:40Z",
+      "completed_at": "2026-11-13T11:01:48Z",
+      "duration_s": 3188,
+      "failure_kind": "none",
+      "job_id": 131823202763,
+      "job_url": "https://github.com/soledis-contributeur/ga.tests.ui.pr/actions/runs/43328792348/job/131823202763"
+    }
+  ]
+}

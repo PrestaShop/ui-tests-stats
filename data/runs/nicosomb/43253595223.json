@@ -1,0 +1,880 @@
+{
+  "repo": "nicosomb/ga.tests.ui.pr",
+  "owner": "nicosomb",
+  "run_id": 43253595223,
+  "run_number": 267,
+  "run_attempt": 9,
+  "workflow": "pr_test_one.yml",
+  "status": "completed",
+  "conclusion": "failure",
+  "created_at": "2026-11-12T15:58:40Z",
+  "updated_at": "2026-11-13T08:32:39Z",
+  "html_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223",
+  "is_security": false,
+  "aborted": false,
+  "final": true,
+  "pr_number": 43433,
+  "db": "mysql",
+  "branch_key": "develop",
+  "branch_key_source": "resolved-log",
+  "base_branch": "develop",
+  "ps_version": "9.3.0",
+  "raw_job_rows": 414,
+  "executions": [
+    {
+      "campaign": "audit",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T16:21:49Z",
+      "completed_at": "2026-11-12T16:41:23Z",
+      "duration_s": 1174,
+      "failure_kind": "none",
+      "job_id": 131305914392,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131305914392"
+    },
+    {
+      "campaign": "cldr",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T16:18:58Z",
+      "completed_at": "2026-11-12T16:29:02Z",
+      "duration_s": 604,
+      "failure_kind": "none",
+      "job_id": 131305914442,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131305914442"
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T15:58:59Z",
+      "completed_at": "2026-11-12T16:51:03Z",
+      "duration_s": 3124,
+      "failure_kind": "none",
+      "job_id": 131305914298,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131305914298"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:01-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T16:08:30Z",
+      "completed_at": "2026-11-12T16:24:17Z",
+      "duration_s": 947,
+      "failure_kind": "none",
+      "job_id": 131305914584,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131305914584"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:07-10",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T16:24:33Z",
+      "completed_at": "2026-11-12T16:40:11Z",
+      "duration_s": 938,
+      "failure_kind": "none",
+      "job_id": 131305914885,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131305914885"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:11-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T16:15:33Z",
+      "completed_at": "2026-11-12T16:22:29Z",
+      "duration_s": 416,
+      "failure_kind": "none",
+      "job_id": 131305914800,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131305914800"
+    },
+    {
+      "campaign": "functional:BO:catalog:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T15:59:00Z",
+      "completed_at": "2026-11-12T16:23:32Z",
+      "duration_s": 1472,
+      "failure_kind": "none",
+      "job_id": 131305914414,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131305914414"
+    },
+    {
+      "campaign": "functional:BO:catalog:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T16:24:19Z",
+      "completed_at": "2026-11-12T16:42:09Z",
+      "duration_s": 1070,
+      "failure_kind": "none",
+      "job_id": 131305914388,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131305914388"
+    },
+    {
+      "campaign": "functional:BO:catalog:05-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T15:59:01Z",
+      "completed_at": "2026-11-12T16:11:08Z",
+      "duration_s": 727,
+      "failure_kind": "none",
+      "job_id": 131305914381,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131305914381"
+    },
+    {
+      "campaign": "functional:BO:catalog:07-08",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T15:58:59Z",
+      "completed_at": "2026-11-12T16:49:34Z",
+      "duration_s": 3035,
+      "failure_kind": "none",
+      "job_id": 131305914479,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131305914479"
+    },
+    {
+      "campaign": "functional:BO:community",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T16:23:35Z",
+      "completed_at": "2026-11-12T16:28:49Z",
+      "duration_s": 314,
+      "failure_kind": "none",
+      "job_id": 131305914865,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131305914865"
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T16:10:39Z",
+      "completed_at": "2026-11-12T16:21:47Z",
+      "duration_s": 668,
+      "failure_kind": "none",
+      "job_id": 131305914618,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131305914618"
+    },
+    {
+      "campaign": "functional:BO:customer:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T16:12:58Z",
+      "completed_at": "2026-11-12T16:25:16Z",
+      "duration_s": 738,
+      "failure_kind": "none",
+      "job_id": 131305914418,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131305914418"
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T15:59:00Z",
+      "completed_at": "2026-11-12T16:12:56Z",
+      "duration_s": 836,
+      "failure_kind": "none",
+      "job_id": 131305914633,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131305914633"
+    },
+    {
+      "campaign": "functional:BO:dashboard",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T15:59:00Z",
+      "completed_at": "2026-11-12T16:08:39Z",
+      "duration_s": 579,
+      "failure_kind": "none",
+      "job_id": 131305914295,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131305914295"
+    },
+    {
+      "campaign": "functional:BO:design",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-12T15:59:00Z",
+      "completed_at": "2026-11-12T16:14:34Z",
+      "duration_s": 934,
+      "failure_kind": "test",
+      "job_id": 131305914415,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131305914415",
+      "failing_tests": [
+        {
+          "suite": "BO - Design - Image Settings : Check stores image format > Image Generation - Store - Image Format : PNG",
+          "title": "should check that images are generated",
+          "error": "The file /home/runner/work/ga.tests.ui.pr/ga.tests.ui.pr/img/st/6-stores_default.webp doesn't exist!",
+          "file": "campaigns/functional/BO/08_design/06_imageSettings/15_checkStoreImageFormat.ts",
+          "line": 218
+        }
+      ],
+      "test_counts": {
+        "passing": 659,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:header",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T15:59:00Z",
+      "completed_at": "2026-11-12T16:22:02Z",
+      "duration_s": 1382,
+      "failure_kind": "none",
+      "job_id": 131305914723,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131305914723"
+    },
+    {
+      "campaign": "functional:BO:international:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T15:59:00Z",
+      "completed_at": "2026-11-12T16:14:50Z",
+      "duration_s": 950,
+      "failure_kind": "none",
+      "job_id": 131305914541,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131305914541"
+    },
+    {
+      "campaign": "functional:BO:international:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T16:24:42Z",
+      "completed_at": "2026-11-12T16:36:50Z",
+      "duration_s": 728,
+      "failure_kind": "none",
+      "job_id": 131305914678,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131305914678"
+    },
+    {
+      "campaign": "functional:BO:international:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-12T15:58:59Z",
+      "completed_at": "2026-11-12T16:08:26Z",
+      "duration_s": 567,
+      "failure_kind": "test",
+      "job_id": 131305914457,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131305914457",
+      "failing_tests": [
+        {
+          "suite": "BO - International - Translation : Modify translation > Case 2 - Front office translations with classic theme",
+          "title": "should check the translation",
+          "error": "AssertionError: expected 'Popular Products' to include 'translate'",
+          "file": "campaigns/functional/BO/11_international/04_translations/01_modifyTranslation.ts",
+          "line": 185
+        }
+      ],
+      "test_counts": {
+        "passing": 174,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:login",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T15:58:59Z",
+      "completed_at": "2026-11-12T16:06:04Z",
+      "duration_s": 425,
+      "failure_kind": "none",
+      "job_id": 131305914250,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131305914250"
+    },
+    {
+      "campaign": "functional:BO:modules",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T16:14:37Z",
+      "completed_at": "2026-11-12T16:24:31Z",
+      "duration_s": 594,
+      "failure_kind": "none",
+      "job_id": 131305914509,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131305914509"
+    },
+    {
+      "campaign": "functional:BO:orders:01-create-orders",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T15:58:59Z",
+      "completed_at": "2026-11-12T16:17:02Z",
+      "duration_s": 1083,
+      "failure_kind": "none",
+      "job_id": 131305914455,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131305914455"
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T16:22:07Z",
+      "completed_at": "2026-11-12T16:46:26Z",
+      "duration_s": 1459,
+      "failure_kind": "none",
+      "job_id": 131305915356,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131305915356"
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T16:22:31Z",
+      "completed_at": "2026-11-12T16:34:21Z",
+      "duration_s": 710,
+      "failure_kind": "none",
+      "job_id": 131305914991,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131305914991"
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T15:59:00Z",
+      "completed_at": "2026-11-12T16:10:20Z",
+      "duration_s": 680,
+      "failure_kind": "none",
+      "job_id": 131305914458,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131305914458"
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T15:58:59Z",
+      "completed_at": "2026-11-12T16:16:43Z",
+      "duration_s": 1064,
+      "failure_kind": "none",
+      "job_id": 131305914349,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131305914349"
+    },
+    {
+      "campaign": "functional:BO:payment",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T15:59:00Z",
+      "completed_at": "2026-11-12T16:10:37Z",
+      "duration_s": 697,
+      "failure_kind": "none",
+      "job_id": 131305914490,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131305914490"
+    },
+    {
+      "campaign": "functional:BO:shipping",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T16:14:53Z",
+      "completed_at": "2026-11-12T16:33:21Z",
+      "duration_s": 1108,
+      "failure_kind": "none",
+      "job_id": 131305914645,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131305914645"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T15:59:00Z",
+      "completed_at": "2026-11-12T16:15:30Z",
+      "duration_s": 990,
+      "failure_kind": "none",
+      "job_id": 131305914699,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131305914699"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-12T15:59:00Z",
+      "completed_at": "2026-11-12T16:54:01Z",
+      "duration_s": 3301,
+      "failure_kind": "unknown",
+      "job_id": 131305914605,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131305914605"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:05-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T15:59:00Z",
+      "completed_at": "2026-11-12T16:24:39Z",
+      "duration_s": 1539,
+      "failure_kind": "none",
+      "job_id": 131305914821,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131305914821"
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T16:10:23Z",
+      "completed_at": "2026-11-12T16:41:22Z",
+      "duration_s": 1859,
+      "failure_kind": "none",
+      "job_id": 131305914802,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131305914802"
+    },
+    {
+      "campaign": "functional:FO:classic:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T16:11:10Z",
+      "completed_at": "2026-11-12T16:25:14Z",
+      "duration_s": 844,
+      "failure_kind": "none",
+      "job_id": 131305914917,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131305914917"
+    },
+    {
+      "campaign": "functional:FO:classic:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T16:17:06Z",
+      "completed_at": "2026-11-12T17:09:19Z",
+      "duration_s": 3133,
+      "failure_kind": "none",
+      "job_id": 131305914840,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131305914840"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T16:06:43Z",
+      "completed_at": "2026-11-12T16:24:43Z",
+      "duration_s": 1080,
+      "failure_kind": "none",
+      "job_id": 131305914928,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131305914928"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T16:08:42Z",
+      "completed_at": "2026-11-12T16:18:42Z",
+      "duration_s": 600,
+      "failure_kind": "none",
+      "job_id": 131305914786,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131305914786"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T16:24:33Z",
+      "completed_at": "2026-11-12T16:51:56Z",
+      "duration_s": 1643,
+      "failure_kind": "none",
+      "job_id": 131305915022,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131305915022"
+    },
+    {
+      "campaign": "functional:WS",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T16:16:46Z",
+      "completed_at": "2026-11-12T16:28:01Z",
+      "duration_s": 675,
+      "failure_kind": "none",
+      "job_id": 131305915119,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131305915119"
+    },
+    {
+      "campaign": "modules:01-09",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T16:18:44Z",
+      "completed_at": "2026-11-12T16:33:13Z",
+      "duration_s": 869,
+      "failure_kind": "none",
+      "job_id": 131305914822,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131305914822"
+    },
+    {
+      "campaign": "modules:10-19",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T16:25:16Z",
+      "completed_at": "2026-11-12T16:33:23Z",
+      "duration_s": 487,
+      "failure_kind": "none",
+      "job_id": 131305915021,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131305915021"
+    },
+    {
+      "campaign": "modules:20-29",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T15:59:00Z",
+      "completed_at": "2026-11-12T16:24:30Z",
+      "duration_s": 1530,
+      "failure_kind": "none",
+      "job_id": 131305915097,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131305915097"
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T16:06:07Z",
+      "completed_at": "2026-11-12T16:18:55Z",
+      "duration_s": 768,
+      "failure_kind": "none",
+      "job_id": 131305915013,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131305915013"
+    },
+    {
+      "campaign": "regression",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T15:59:00Z",
+      "completed_at": "2026-11-12T16:06:41Z",
+      "duration_s": 461,
+      "failure_kind": "none",
+      "job_id": 131305914954,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131305914954"
+    },
+    {
+      "campaign": "sanity",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T16:24:46Z",
+      "completed_at": "2026-11-12T16:34:59Z",
+      "duration_s": 613,
+      "failure_kind": "none",
+      "job_id": 131305915016,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131305915016"
+    },
+    {
+      "campaign": "functional:BO:design",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-12T17:09:37Z",
+      "completed_at": "2026-11-12T17:28:33Z",
+      "duration_s": 1136,
+      "failure_kind": "test",
+      "job_id": 131351113311,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131351113311",
+      "failing_tests": [
+        {
+          "suite": "BO - Design - Image Settings : Check stores image format > Image Generation - Store - Image Format : PNG",
+          "title": "should check that images are generated",
+          "error": "The file /home/runner/work/ga.tests.ui.pr/ga.tests.ui.pr/img/st/6-stores_default.webp doesn't exist!",
+          "file": "campaigns/functional/BO/08_design/06_imageSettings/15_checkStoreImageFormat.ts",
+          "line": 218
+        }
+      ],
+      "test_counts": {
+        "passing": 659,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:international:03-04",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T17:09:37Z",
+      "completed_at": "2026-11-12T17:21:44Z",
+      "duration_s": 727,
+      "failure_kind": "none",
+      "job_id": 131351113255,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131351113255"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:03-04",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-12T17:09:37Z",
+      "completed_at": "2026-11-12T17:30:24Z",
+      "duration_s": 1247,
+      "failure_kind": "none",
+      "job_id": 131351113372,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131351113372"
+    },
+    {
+      "campaign": "functional:BO:design",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-12T17:30:57Z",
+      "completed_at": "2026-11-12T17:50:04Z",
+      "duration_s": 1147,
+      "failure_kind": "test",
+      "job_id": 131364490264,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131364490264",
+      "failing_tests": [
+        {
+          "suite": "BO - Design - Image Settings : Check stores image format > Image Generation - Store - Image Format : PNG",
+          "title": "should check that images are generated",
+          "error": "The file /home/runner/work/ga.tests.ui.pr/ga.tests.ui.pr/img/st/6-stores_default.webp doesn't exist!",
+          "file": "campaigns/functional/BO/08_design/06_imageSettings/15_checkStoreImageFormat.ts",
+          "line": 218
+        }
+      ],
+      "test_counts": {
+        "passing": 659,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:design",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-12T17:50:28Z",
+      "completed_at": "2026-11-12T18:08:05Z",
+      "duration_s": 1057,
+      "failure_kind": "test",
+      "job_id": 131376127151,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131376127151",
+      "failing_tests": [
+        {
+          "suite": "BO - Design - Image Settings : Check stores image format > Image Generation - Store - Image Format : PNG",
+          "title": "should check that images are generated",
+          "error": "The file /home/runner/work/ga.tests.ui.pr/ga.tests.ui.pr/img/st/6-stores_default.webp doesn't exist!",
+          "file": "campaigns/functional/BO/08_design/06_imageSettings/15_checkStoreImageFormat.ts",
+          "line": 218
+        }
+      ],
+      "test_counts": {
+        "passing": 659,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:design",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-12T18:08:21Z",
+      "completed_at": "2026-11-12T18:25:02Z",
+      "duration_s": 1001,
+      "failure_kind": "test",
+      "job_id": 131386831102,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131386831102",
+      "failing_tests": [
+        {
+          "suite": "BO - Design - Image Settings : Check stores image format > Image Generation - Store - Image Format : PNG",
+          "title": "should check that images are generated",
+          "error": "The file /home/runner/work/ga.tests.ui.pr/ga.tests.ui.pr/img/st/6-stores_default.webp doesn't exist!",
+          "file": "campaigns/functional/BO/08_design/06_imageSettings/15_checkStoreImageFormat.ts",
+          "line": 218
+        }
+      ],
+      "test_counts": {
+        "passing": 659,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:design",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-12T18:25:19Z",
+      "completed_at": "2026-11-12T18:44:23Z",
+      "duration_s": 1144,
+      "failure_kind": "test",
+      "job_id": 131397168691,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131397168691",
+      "failing_tests": [
+        {
+          "suite": "BO - Design - Image Settings : Check stores image format > Image Generation - Store - Image Format : PNG",
+          "title": "should check that images are generated",
+          "error": "The file /home/runner/work/ga.tests.ui.pr/ga.tests.ui.pr/img/st/6-stores_default.webp doesn't exist!",
+          "file": "campaigns/functional/BO/08_design/06_imageSettings/15_checkStoreImageFormat.ts",
+          "line": 218
+        }
+      ],
+      "test_counts": {
+        "passing": 659,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:design",
+      "branch": null,
+      "attempt": 7,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-12T19:03:42Z",
+      "completed_at": "2026-11-12T19:22:43Z",
+      "duration_s": 1141,
+      "failure_kind": "test",
+      "job_id": 131420271522,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131420271522",
+      "failing_tests": [
+        {
+          "suite": "BO - Design - Image Settings : Check stores image format > Image Generation - Store - Image Format : PNG",
+          "title": "should check that images are generated",
+          "error": "The file /home/runner/work/ga.tests.ui.pr/ga.tests.ui.pr/img/st/6-stores_default.webp doesn't exist!",
+          "file": "campaigns/functional/BO/08_design/06_imageSettings/15_checkStoreImageFormat.ts",
+          "line": 218
+        }
+      ],
+      "test_counts": {
+        "passing": 659,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:design",
+      "branch": null,
+      "attempt": 8,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-13T07:56:55Z",
+      "completed_at": "2026-11-13T08:14:19Z",
+      "duration_s": 1044,
+      "failure_kind": "test",
+      "job_id": 131765449921,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131765449921",
+      "failing_tests": [
+        {
+          "suite": "BO - Design - Image Settings : Check stores image format > Image Generation - Store - Image Format : PNG",
+          "title": "should check that images are generated",
+          "error": "The file /home/runner/work/ga.tests.ui.pr/ga.tests.ui.pr/img/st/6-stores_default.webp doesn't exist!",
+          "file": "campaigns/functional/BO/08_design/06_imageSettings/15_checkStoreImageFormat.ts",
+          "line": 218
+        }
+      ],
+      "test_counts": {
+        "passing": 659,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:design",
+      "branch": null,
+      "attempt": 9,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-13T08:16:25Z",
+      "completed_at": "2026-11-13T08:32:39Z",
+      "duration_s": 974,
+      "failure_kind": "test",
+      "job_id": 131773657092,
+      "job_url": "https://github.com/nicosomb/ga.tests.ui.pr/actions/runs/43253595223/job/131773657092",
+      "failing_tests": [
+        {
+          "suite": "BO - Design - Image Settings : Check stores image format > Image Generation - Store - Image Format : PNG",
+          "title": "should check that images are generated",
+          "error": "The file /home/runner/work/ga.tests.ui.pr/ga.tests.ui.pr/img/st/6-stores_default.webp doesn't exist!",
+          "file": "campaigns/functional/BO/08_design/06_imageSettings/15_checkStoreImageFormat.ts",
+          "line": 218
+        }
+      ],
+      "test_counts": {
+        "passing": 659,
+        "failing": 1,
+        "pending": 0
+      }
+    }
+  ]
+}
