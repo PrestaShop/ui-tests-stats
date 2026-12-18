@@ -1,0 +1,1135 @@
+{
+  "repo": "mattgoud/ga.tests.ui.pr",
+  "owner": "mattgoud",
+  "run_id": 41628179257,
+  "run_number": 134,
+  "run_attempt": 4,
+  "workflow": "pr_test_one.yml",
+  "status": "completed",
+  "conclusion": "success",
+  "created_at": "2026-11-03T11:31:16Z",
+  "updated_at": "2026-11-03T13:48:33Z",
+  "html_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257",
+  "is_security": false,
+  "aborted": false,
+  "final": true,
+  "pr_number": 43440,
+  "db": "mysql",
+  "branch_key": "9.2.x",
+  "branch_key_source": "resolved-log",
+  "base_branch": "9.2.x",
+  "ps_version": "9.2.1",
+  "raw_job_rows": 184,
+  "executions": [
+    {
+      "campaign": "audit",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-03T11:44:37Z",
+      "completed_at": "2026-11-03T12:03:19Z",
+      "duration_s": 1122,
+      "failure_kind": "none",
+      "job_id": 125890856660,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125890856660"
+    },
+    {
+      "campaign": "cldr",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-03T11:31:36Z",
+      "completed_at": "2026-11-03T11:38:55Z",
+      "duration_s": 439,
+      "failure_kind": "none",
+      "job_id": 125890856656,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125890856656"
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-03T11:31:36Z",
+      "completed_at": "2026-11-03T12:25:25Z",
+      "duration_s": 3229,
+      "failure_kind": "none",
+      "job_id": 125890856604,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125890856604"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:01-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-03T11:45:27Z",
+      "completed_at": "2026-11-03T12:02:36Z",
+      "duration_s": 1029,
+      "failure_kind": "none",
+      "job_id": 125890856790,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125890856790"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:07-10",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-03T11:43:48Z",
+      "completed_at": "2026-11-03T12:07:58Z",
+      "duration_s": 1450,
+      "failure_kind": "test",
+      "job_id": 125890856912,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125890856912",
+      "failing_tests": [
+        {
+          "suite": "BO - Advanced Parameters - Multistore : Filter, sort and pagination shops > Create 19 shops",
+          "title": "should create shop n°12",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Advanced Parameters - Multistore : Filter, sort and pagination shops > Create 19 shops",
+          "title": "should go to add new shop page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/14_advancedParameters/10_multistore/04_filterSortAndPaginationShops.ts",
+          "line": 102
+        },
+        {
+          "suite": "BO - Advanced Parameters - Multistore : Filter, sort and pagination shops > Filter shops table",
+          "title": "should reset filter and check the number of shops",
+          "error": "AssertionError: expected 20 to be above 20",
+          "file": "campaigns/functional/BO/14_advancedParameters/10_multistore/04_filterSortAndPaginationShops.ts",
+          "line": 143
+        },
+        {
+          "suite": "BO - Advanced Parameters - Multistore : Filter, sort and pagination shops > Filter shops table",
+          "title": "should reset filter and check the number of shops",
+          "error": "AssertionError: expected 20 to be above 20",
+          "file": "campaigns/functional/BO/14_advancedParameters/10_multistore/04_filterSortAndPaginationShops.ts",
+          "line": 143
+        },
+        {
+          "suite": "BO - Advanced Parameters - Multistore : Filter, sort and pagination shops > Filter shops table",
+          "title": "should reset filter and check the number of shops",
+          "error": "AssertionError: expected 20 to be above 20",
+          "file": "campaigns/functional/BO/14_advancedParameters/10_multistore/04_filterSortAndPaginationShops.ts",
+          "line": 143
+        },
+        {
+          "suite": "BO - Advanced Parameters - Multistore : Filter, sort and pagination shops > Filter shops table",
+          "title": "should reset filter and check the number of shops",
+          "error": "AssertionError: expected 20 to be above 20",
+          "file": "campaigns/functional/BO/14_advancedParameters/10_multistore/04_filterSortAndPaginationShops.ts",
+          "line": 143
+        },
+        {
+          "suite": "BO - Advanced Parameters - Multistore : Filter, sort and pagination shops > Filter shops table",
+          "title": "should reset filter and check the number of shops",
+          "error": "AssertionError: expected 20 to be above 20",
+          "file": "campaigns/functional/BO/14_advancedParameters/10_multistore/04_filterSortAndPaginationShops.ts",
+          "line": 143
+        },
+        {
+          "suite": "BO - Advanced Parameters - Multistore : Filter, sort and pagination shops > Pagination next and previous",
+          "title": "should change the items number to 20 per page",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "campaigns/functional/BO/14_advancedParameters/10_multistore/04_filterSortAndPaginationShops.ts",
+          "line": 153
+        },
+        {
+          "suite": "BO - Advanced Parameters - Multistore : Filter, sort and pagination shops > Pagination next and previous",
+          "title": "should click on next",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/14_advancedParameters/10_multistore/04_filterSortAndPaginationShops.ts",
+          "line": 160
+        },
+        {
+          "suite": "BO - Advanced Parameters - Multistore : Filter, sort and pagination shops > Pagination next and previous",
+          "title": "should click on previous",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/14_advancedParameters/10_multistore/04_filterSortAndPaginationShops.ts",
+          "line": 167
+        },
+        {
+          "suite": "BO - Advanced Parameters - Multistore : Filter, sort and pagination shops > Pagination next and previous",
+          "title": "should change the items number to 50 per page",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "campaigns/functional/BO/14_advancedParameters/10_multistore/04_filterSortAndPaginationShops.ts",
+          "line": 174
+        },
+        {
+          "suite": "BO - Advanced Parameters - Multistore : Filter, sort and pagination shops > delete all shops created",
+          "title": "should delete the shop 'Todelete12'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Advanced Parameters - Multistore : Filter, sort and pagination shops > delete all shops created",
+          "title": "should delete the shop 'Todelete13'",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Advanced Parameters - Multistore : Filter, sort and pagination shops > Disable the multistore",
+          "title": "should disable the multistore",
+          "error": "locator.setChecked: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Advanced Parameters - Multistore : Filter, sort and pagination shop Urls > Disable the multistore",
+          "title": "should disable the multistore",
+          "error": "locator.setChecked: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Advanced Parameters - Multistore : Quick edit and bulk actions shop Urls > Disable the multistore",
+          "title": "should disable the multistore",
+          "error": "locator.setChecked: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Advanced Parameters - Multistore : Edit URL options > Disable the multistore",
+          "title": "should disable the multistore",
+          "error": "locator.setChecked: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Advanced Parameters - Multistore : Multistore options > Disable the multistore",
+          "title": "should disable the multistore",
+          "error": "locator.setChecked: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        }
+      ],
+      "test_counts": {
+        "passing": 644,
+        "failing": 18,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:11-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-03T11:31:37Z",
+      "completed_at": "2026-11-03T11:39:24Z",
+      "duration_s": 467,
+      "failure_kind": "none",
+      "job_id": 125890857133,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125890857133"
+    },
+    {
+      "campaign": "functional:BO:catalog:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-03T11:38:58Z",
+      "completed_at": "2026-11-03T12:03:40Z",
+      "duration_s": 1482,
+      "failure_kind": "none",
+      "job_id": 125890856891,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125890856891"
+    },
+    {
+      "campaign": "functional:BO:catalog:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-03T11:31:36Z",
+      "completed_at": "2026-11-03T11:52:34Z",
+      "duration_s": 1258,
+      "failure_kind": "none",
+      "job_id": 125890856691,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125890856691"
+    },
+    {
+      "campaign": "functional:BO:catalog:05-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-03T11:31:36Z",
+      "completed_at": "2026-11-03T11:43:00Z",
+      "duration_s": 684,
+      "failure_kind": "none",
+      "job_id": 125890856725,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125890856725"
+    },
+    {
+      "campaign": "functional:BO:catalog:07-08",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-03T11:31:36Z",
+      "completed_at": "2026-11-03T12:24:24Z",
+      "duration_s": 3168,
+      "failure_kind": "none",
+      "job_id": 125890856663,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125890856663"
+    },
+    {
+      "campaign": "functional:BO:community",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-03T11:57:27Z",
+      "completed_at": "2026-11-03T12:04:04Z",
+      "duration_s": 397,
+      "failure_kind": "none",
+      "job_id": 125890856992,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125890856992"
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-03T11:43:15Z",
+      "completed_at": "2026-11-03T11:55:18Z",
+      "duration_s": 723,
+      "failure_kind": "none",
+      "job_id": 125890856892,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125890856892"
+    },
+    {
+      "campaign": "functional:BO:customer:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-03T11:55:51Z",
+      "completed_at": "2026-11-03T12:06:00Z",
+      "duration_s": 609,
+      "failure_kind": "none",
+      "job_id": 125890856804,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125890856804"
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-03T11:31:36Z",
+      "completed_at": "2026-11-03T11:46:01Z",
+      "duration_s": 865,
+      "failure_kind": "none",
+      "job_id": 125890856693,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125890856693"
+    },
+    {
+      "campaign": "functional:BO:dashboard",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-03T11:37:53Z",
+      "completed_at": "2026-11-03T11:45:24Z",
+      "duration_s": 451,
+      "failure_kind": "none",
+      "job_id": 125890856680,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125890856680"
+    },
+    {
+      "campaign": "functional:BO:design",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-03T11:31:36Z",
+      "completed_at": "2026-11-03T11:49:23Z",
+      "duration_s": 1067,
+      "failure_kind": "none",
+      "job_id": 125890856789,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125890856789"
+    },
+    {
+      "campaign": "functional:BO:header",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-03T11:50:24Z",
+      "completed_at": "2026-11-03T12:13:22Z",
+      "duration_s": 1378,
+      "failure_kind": "none",
+      "job_id": 125890857079,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125890857079"
+    },
+    {
+      "campaign": "functional:BO:international:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-03T11:58:47Z",
+      "completed_at": "2026-11-03T12:15:17Z",
+      "duration_s": 990,
+      "failure_kind": "none",
+      "job_id": 125890857066,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125890857066"
+    },
+    {
+      "campaign": "functional:BO:international:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-03T11:31:39Z",
+      "completed_at": "2026-11-03T11:43:45Z",
+      "duration_s": 726,
+      "failure_kind": "none",
+      "job_id": 125890856803,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125890856803"
+    },
+    {
+      "campaign": "functional:BO:international:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-03T11:31:36Z",
+      "completed_at": "2026-11-03T11:44:02Z",
+      "duration_s": 746,
+      "failure_kind": "none",
+      "job_id": 125890856816,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125890856816"
+    },
+    {
+      "campaign": "functional:BO:login",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-03T11:31:36Z",
+      "completed_at": "2026-11-03T11:37:51Z",
+      "duration_s": 375,
+      "failure_kind": "none",
+      "job_id": 125890856736,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125890856736"
+    },
+    {
+      "campaign": "functional:BO:modules",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-03T11:31:36Z",
+      "completed_at": "2026-11-03T11:42:49Z",
+      "duration_s": 673,
+      "failure_kind": "none",
+      "job_id": 125890856723,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125890856723"
+    },
+    {
+      "campaign": "functional:BO:orders:01-create-orders",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-03T11:31:35Z",
+      "completed_at": "2026-11-03T11:46:38Z",
+      "duration_s": 903,
+      "failure_kind": "none",
+      "job_id": 125890856626,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125890856626"
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-03T11:44:04Z",
+      "completed_at": "2026-11-03T12:04:20Z",
+      "duration_s": 1216,
+      "failure_kind": "test",
+      "job_id": 125890856702,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125890856702",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - View and edit order : Check product block in view order page > Check product block > Update price and quantity of the first ordered product in the list",
+          "title": "should update the price",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Orders - View and edit order : Check product block in view order page > Check product block > Check items per page > Paginate between pages",
+          "title": "should display 8 items",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/02_orders/01_orders/viewAndEditOrder/02_productBlock.ts",
+          "line": 891
+        },
+        {
+          "suite": "BO - Orders - View and edit order : Check product block in view order page > Check product block > Check items per page > Paginate between pages",
+          "title": "should click on next",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "campaigns/functional/BO/02_orders/01_orders/viewAndEditOrder/02_productBlock.ts",
+          "line": 898
+        },
+        {
+          "suite": "BO - Orders - View and edit order : Check product block in view order page > Check product block > Check items per page > Paginate between pages",
+          "title": "should click on previous",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Orders - View and edit order : Check product block in view order page > Check product block > Check items per page > Paginate between pages",
+          "title": "should display 20 items",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/02_orders/01_orders/viewAndEditOrder/02_productBlock.ts",
+          "line": 912
+        },
+        {
+          "suite": "BO - Orders - View and edit order : Check product block in view order page > Check product block > Check items per page > Paginate between pages",
+          "title": "should display 8 items",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/02_orders/01_orders/viewAndEditOrder/02_productBlock.ts",
+          "line": 919
+        }
+      ],
+      "test_counts": {
+        "passing": 860,
+        "failing": 6,
+        "pending": 4
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-03T11:31:36Z",
+      "completed_at": "2026-11-03T11:44:35Z",
+      "duration_s": 779,
+      "failure_kind": "test",
+      "job_id": 125890856618,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125890856618",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders : Bulk open on new tab > Open on new tab by bulk actions",
+          "title": "should check the first opened order page",
+          "error": "AssertionError: expected 'account_box Mr. Norwood Kreiger View details Customer' to include 'Mrs.'",
+          "file": "campaigns/functional/BO/02_orders/01_orders/06_bulkOpenInNewTab.ts",
+          "line": 124
+        },
+        {
+          "suite": "BO - Orders : Bulk open on new tab > Open on new tab by bulk actions",
+          "title": "should check the second order page",
+          "error": "AssertionError: expected 'account_box Mrs. Lyla Kautzer View details Customer' to include 'Mr.'",
+          "file": "campaigns/functional/BO/02_orders/01_orders/06_bulkOpenInNewTab.ts",
+          "line": 143
+        }
+      ],
+      "test_counts": {
+        "passing": 323,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-03T11:31:36Z",
+      "completed_at": "2026-11-03T11:43:12Z",
+      "duration_s": 696,
+      "failure_kind": "none",
+      "job_id": 125890856661,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125890856661"
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-03T11:31:36Z",
+      "completed_at": "2026-11-03T11:49:40Z",
+      "duration_s": 1084,
+      "failure_kind": "none",
+      "job_id": 125890856584,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125890856584"
+    },
+    {
+      "campaign": "functional:BO:payment",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-03T11:31:36Z",
+      "completed_at": "2026-11-03T11:42:49Z",
+      "duration_s": 673,
+      "failure_kind": "none",
+      "job_id": 125890856682,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125890856682"
+    },
+    {
+      "campaign": "functional:BO:shipping",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-03T11:31:36Z",
+      "completed_at": "2026-11-03T11:46:40Z",
+      "duration_s": 904,
+      "failure_kind": "none",
+      "job_id": 125890856727,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125890856727"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-03T11:43:02Z",
+      "completed_at": "2026-11-03T11:57:24Z",
+      "duration_s": 862,
+      "failure_kind": "none",
+      "job_id": 125890856901,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125890856901"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-03T11:55:21Z",
+      "completed_at": "2026-11-03T12:16:33Z",
+      "duration_s": 1272,
+      "failure_kind": "none",
+      "job_id": 125890857323,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125890857323"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:05-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-03T11:46:04Z",
+      "completed_at": "2026-11-03T12:05:09Z",
+      "duration_s": 1145,
+      "failure_kind": "none",
+      "job_id": 125890856847,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125890856847"
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-03T11:52:37Z",
+      "completed_at": "2026-11-03T12:24:23Z",
+      "duration_s": 1906,
+      "failure_kind": "none",
+      "job_id": 125890857036,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125890857036"
+    },
+    {
+      "campaign": "functional:FO:classic:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-03T11:42:51Z",
+      "completed_at": "2026-11-03T11:55:49Z",
+      "duration_s": 778,
+      "failure_kind": "none",
+      "job_id": 125890856870,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125890856870"
+    },
+    {
+      "campaign": "functional:FO:classic:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-03T11:31:36Z",
+      "completed_at": "2026-11-03T12:23:17Z",
+      "duration_s": 3101,
+      "failure_kind": "test",
+      "job_id": 125890856926,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125890856926",
+      "failing_tests": [
+        {
+          "suite": "FO - Order confirmation : Display of product customization > Create new order in FO",
+          "title": "should select the first carrier and go to payment step",
+          "error": "AssertionError: expected false to equal true",
+          "file": "campaigns/functional/FO/classic/12_orderConfirmation/02_displayOfProductCustomization.ts",
+          "line": 123
+        },
+        {
+          "suite": "FO - Order confirmation : Display of product customization > Create new order in FO",
+          "title": "should Pay by bank wire and confirm order",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "FO - Order confirmation : Display of product customization > Check list of ordered products",
+          "title": "should check the payment information",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/FO/classic/12_orderConfirmation/02_displayOfProductCustomization.ts",
+          "line": 145
+        },
+        {
+          "suite": "FO - Order confirmation : Display of product customization > Check list of ordered products",
+          "title": "should check the order details",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/FO/classic/12_orderConfirmation/02_displayOfProductCustomization.ts",
+          "line": 154
+        },
+        {
+          "suite": "FO - Order confirmation : Display of product customization > Check list of ordered products",
+          "title": "should check the products number",
+          "error": "AssertionError: expected +0 to equal 1",
+          "file": "campaigns/functional/FO/classic/12_orderConfirmation/02_displayOfProductCustomization.ts",
+          "line": 164
+        },
+        {
+          "suite": "FO - Order confirmation : Display of product customization > Check list of ordered products",
+          "title": "should check the details of the first product in list",
+          "error": "locator.getAttribute: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/FO/classic/12_orderConfirmation/02_displayOfProductCustomization.ts",
+          "line": 170
+        },
+        {
+          "suite": "FO - Order confirmation : Display of product customization > Check list of ordered products",
+          "title": "should click on the button Customized and check the modal",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/FO/classic/12_orderConfirmation/02_displayOfProductCustomization.ts",
+          "line": 182
+        },
+        {
+          "suite": "FO - Order confirmation : Display of product customization > Check list of ordered products",
+          "title": "should check the modal content",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/FO/classic/12_orderConfirmation/02_displayOfProductCustomization.ts",
+          "line": 189
+        },
+        {
+          "suite": "FO - Order confirmation : Display of product customization > Check list of ordered products",
+          "title": "should close the modal",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/FO/classic/12_orderConfirmation/02_displayOfProductCustomization.ts",
+          "line": 196
+        }
+      ],
+      "test_counts": {
+        "passing": 1438,
+        "failing": 9,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-03T11:31:36Z",
+      "completed_at": "2026-11-03T11:50:24Z",
+      "duration_s": 1128,
+      "failure_kind": "none",
+      "job_id": 125890856973,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125890856973"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-03T11:49:43Z",
+      "completed_at": "2026-11-03T11:59:33Z",
+      "duration_s": 590,
+      "failure_kind": "none",
+      "job_id": 125890857193,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125890857193"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-03T11:59:34Z",
+      "completed_at": "2026-11-03T12:28:17Z",
+      "duration_s": 1723,
+      "failure_kind": "none",
+      "job_id": 125890857141,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125890857141"
+    },
+    {
+      "campaign": "functional:WS",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-03T11:39:26Z",
+      "completed_at": "2026-11-03T11:50:22Z",
+      "duration_s": 656,
+      "failure_kind": "none",
+      "job_id": 125890856949,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125890856949"
+    },
+    {
+      "campaign": "modules:01-09",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-03T11:49:27Z",
+      "completed_at": "2026-11-03T12:05:04Z",
+      "duration_s": 937,
+      "failure_kind": "none",
+      "job_id": 125890857090,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125890857090"
+    },
+    {
+      "campaign": "modules:10-19",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-03T11:42:52Z",
+      "completed_at": "2026-11-03T11:53:16Z",
+      "duration_s": 624,
+      "failure_kind": "none",
+      "job_id": 125890857064,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125890857064"
+    },
+    {
+      "campaign": "modules:20-29",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-03T11:46:43Z",
+      "completed_at": "2026-11-03T12:12:02Z",
+      "duration_s": 1519,
+      "failure_kind": "none",
+      "job_id": 125890857060,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125890857060"
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-03T11:46:40Z",
+      "completed_at": "2026-11-03T11:59:31Z",
+      "duration_s": 771,
+      "failure_kind": "none",
+      "job_id": 125890857257,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125890857257"
+    },
+    {
+      "campaign": "regression",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-03T11:50:36Z",
+      "completed_at": "2026-11-03T11:58:44Z",
+      "duration_s": 488,
+      "failure_kind": "none",
+      "job_id": 125890857071,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125890857071"
+    },
+    {
+      "campaign": "sanity",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-03T11:53:19Z",
+      "completed_at": "2026-11-03T12:03:24Z",
+      "duration_s": 605,
+      "failure_kind": "none",
+      "job_id": 125890857213,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125890857213"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:07-10",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-03T12:28:32Z",
+      "completed_at": "2026-11-03T12:51:25Z",
+      "duration_s": 1373,
+      "failure_kind": "test",
+      "job_id": 125917231031,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125917231031",
+      "failing_tests": [
+        {
+          "suite": "BO - Advanced Parameters - Multistore : Filter, sort and pagination shops > Create 19 shops",
+          "title": "should create shop n°16",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Advanced Parameters - Multistore : Filter, sort and pagination shops > Create 19 shops",
+          "title": "should go to add new shop page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/14_advancedParameters/10_multistore/04_filterSortAndPaginationShops.ts",
+          "line": 102
+        },
+        {
+          "suite": "BO - Advanced Parameters - Multistore : Filter, sort and pagination shops > Filter shops table",
+          "title": "should reset filter and check the number of shops",
+          "error": "AssertionError: expected 20 to be above 20",
+          "file": "campaigns/functional/BO/14_advancedParameters/10_multistore/04_filterSortAndPaginationShops.ts",
+          "line": 143
+        },
+        {
+          "suite": "BO - Advanced Parameters - Multistore : Filter, sort and pagination shops > Filter shops table",
+          "title": "should reset filter and check the number of shops",
+          "error": "AssertionError: expected 20 to be above 20",
+          "file": "campaigns/functional/BO/14_advancedParameters/10_multistore/04_filterSortAndPaginationShops.ts",
+          "line": 143
+        },
+        {
+          "suite": "BO - Advanced Parameters - Multistore : Filter, sort and pagination shops > Filter shops table",
+          "title": "should reset filter and check the number of shops",
+          "error": "AssertionError: expected 20 to be above 20",
+          "file": "campaigns/functional/BO/14_advancedParameters/10_multistore/04_filterSortAndPaginationShops.ts",
+          "line": 143
+        },
+        {
+          "suite": "BO - Advanced Parameters - Multistore : Filter, sort and pagination shops > Filter shops table",
+          "title": "should reset filter and check the number of shops",
+          "error": "AssertionError: expected 20 to be above 20",
+          "file": "campaigns/functional/BO/14_advancedParameters/10_multistore/04_filterSortAndPaginationShops.ts",
+          "line": 143
+        },
+        {
+          "suite": "BO - Advanced Parameters - Multistore : Filter, sort and pagination shops > Filter shops table",
+          "title": "should reset filter and check the number of shops",
+          "error": "AssertionError: expected 20 to be above 20",
+          "file": "campaigns/functional/BO/14_advancedParameters/10_multistore/04_filterSortAndPaginationShops.ts",
+          "line": 143
+        },
+        {
+          "suite": "BO - Advanced Parameters - Multistore : Filter, sort and pagination shops > Pagination next and previous",
+          "title": "should change the items number to 20 per page",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "campaigns/functional/BO/14_advancedParameters/10_multistore/04_filterSortAndPaginationShops.ts",
+          "line": 153
+        },
+        {
+          "suite": "BO - Advanced Parameters - Multistore : Filter, sort and pagination shops > Pagination next and previous",
+          "title": "should click on next",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/14_advancedParameters/10_multistore/04_filterSortAndPaginationShops.ts",
+          "line": 160
+        },
+        {
+          "suite": "BO - Advanced Parameters - Multistore : Filter, sort and pagination shops > Pagination next and previous",
+          "title": "should click on previous",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/14_advancedParameters/10_multistore/04_filterSortAndPaginationShops.ts",
+          "line": 167
+        },
+        {
+          "suite": "BO - Advanced Parameters - Multistore : Filter, sort and pagination shops > Pagination next and previous",
+          "title": "should change the items number to 50 per page",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "campaigns/functional/BO/14_advancedParameters/10_multistore/04_filterSortAndPaginationShops.ts",
+          "line": 174
+        },
+        {
+          "suite": "BO - Advanced Parameters - Multistore : Filter, sort and pagination shops > delete all shops created",
+          "title": "should delete the shop 'Todelete16'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Advanced Parameters - Multistore : Filter, sort and pagination shops > delete all shops created",
+          "title": "should delete the shop 'Todelete17'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Advanced Parameters - Multistore : Filter, sort and pagination shops > Disable the multistore",
+          "title": "should disable the multistore",
+          "error": "locator.setChecked: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Advanced Parameters - Multistore : Filter, sort and pagination shop Urls > Disable the multistore",
+          "title": "should disable the multistore",
+          "error": "locator.setChecked: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Advanced Parameters - Multistore : Quick edit and bulk actions shop Urls > Disable the multistore",
+          "title": "should disable the multistore",
+          "error": "locator.setChecked: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Advanced Parameters - Multistore : Edit URL options > Disable the multistore",
+          "title": "should disable the multistore",
+          "error": "locator.setChecked: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Advanced Parameters - Multistore : Multistore options > Disable the multistore",
+          "title": "should disable the multistore",
+          "error": "locator.setChecked: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        }
+      ],
+      "test_counts": {
+        "passing": 644,
+        "failing": 18,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-03T12:28:32Z",
+      "completed_at": "2026-11-03T12:52:01Z",
+      "duration_s": 1409,
+      "failure_kind": "none",
+      "job_id": 125917230997,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125917230997"
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-03T12:28:32Z",
+      "completed_at": "2026-11-03T12:42:23Z",
+      "duration_s": 831,
+      "failure_kind": "test",
+      "job_id": 125917231144,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125917231144",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders : Bulk open on new tab > Open on new tab by bulk actions",
+          "title": "should check the second order page",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/02_orders/01_orders/06_bulkOpenInNewTab.ts",
+          "line": 142
+        }
+      ],
+      "test_counts": {
+        "passing": 324,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:classic:08-12",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-03T12:28:32Z",
+      "completed_at": "2026-11-03T13:18:08Z",
+      "duration_s": 2976,
+      "failure_kind": "none",
+      "job_id": 125917231162,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125917231162"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:07-10",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-03T13:18:24Z",
+      "completed_at": "2026-11-03T13:35:17Z",
+      "duration_s": 1013,
+      "failure_kind": "none",
+      "job_id": 125941505297,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125941505297"
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-11-03T13:18:24Z",
+      "completed_at": "2026-11-03T13:32:23Z",
+      "duration_s": 839,
+      "failure_kind": "test",
+      "job_id": 125941505250,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125941505250",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders : Bulk open on new tab > Open on new tab by bulk actions",
+          "title": "should check the second order page",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/02_orders/01_orders/06_bulkOpenInNewTab.ts",
+          "line": 142
+        }
+      ],
+      "test_counts": {
+        "passing": 324,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-11-03T13:35:31Z",
+      "completed_at": "2026-11-03T13:48:32Z",
+      "duration_s": 781,
+      "failure_kind": "none",
+      "job_id": 125950278665,
+      "job_url": "https://github.com/mattgoud/ga.tests.ui.pr/actions/runs/41628179257/job/125950278665"
+    }
+  ]
+}

@@ -1,0 +1,908 @@
+{
+  "repo": "wiktor-fornalczyk-bb/ga.tests.ui.pr",
+  "owner": "wiktor-fornalczyk-bb",
+  "run_id": 50058316065,
+  "run_number": 37,
+  "run_attempt": 6,
+  "workflow": "pr_test_one.yml",
+  "status": "completed",
+  "conclusion": "failure",
+  "created_at": "2026-12-17T12:58:25Z",
+  "updated_at": "2026-12-17T15:41:54Z",
+  "html_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065",
+  "is_security": false,
+  "aborted": false,
+  "final": true,
+  "pr_number": 43934,
+  "db": "mysql",
+  "branch_key": "9.2.x",
+  "branch_key_source": "resolved-log",
+  "base_branch": "9.2.x",
+  "ps_version": "9.2.2",
+  "raw_job_rows": 276,
+  "executions": [
+    {
+      "campaign": "audit",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-17T12:58:45Z",
+      "completed_at": "2026-12-17T13:16:41Z",
+      "duration_s": 1076,
+      "failure_kind": "none",
+      "job_id": 154322418506,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154322418506"
+    },
+    {
+      "campaign": "cldr",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-17T12:58:45Z",
+      "completed_at": "2026-12-17T13:08:38Z",
+      "duration_s": 593,
+      "failure_kind": "none",
+      "job_id": 154322418368,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154322418368"
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-17T12:58:45Z",
+      "completed_at": "2026-12-17T13:45:26Z",
+      "duration_s": 2801,
+      "failure_kind": "none",
+      "job_id": 154322418410,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154322418410"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:01-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-17T13:20:26Z",
+      "completed_at": "2026-12-17T13:26:16Z",
+      "duration_s": 350,
+      "failure_kind": "test",
+      "job_id": 154322418769,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154322418769",
+      "failing_tests": [
+        {
+          "suite": "BO - Advanced Parameters: Informations",
+          "title": "should check there are no changed files",
+          "error": "AssertionError: expected true to equal false",
+          "file": "campaigns/functional/BO/14_advancedParameters/01_informations/01_informations.ts",
+          "line": 94
+        }
+      ],
+      "test_counts": {
+        "passing": 4,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:07-10",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-17T13:12:03Z",
+      "completed_at": "2026-12-17T13:28:36Z",
+      "duration_s": 993,
+      "failure_kind": "none",
+      "job_id": 154322418856,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154322418856"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:11-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-17T12:58:45Z",
+      "completed_at": "2026-12-17T13:06:21Z",
+      "duration_s": 456,
+      "failure_kind": "none",
+      "job_id": 154322418865,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154322418865"
+    },
+    {
+      "campaign": "functional:BO:catalog:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-17T12:58:49Z",
+      "completed_at": "2026-12-17T13:18:54Z",
+      "duration_s": 1205,
+      "failure_kind": "test",
+      "job_id": 154322418497,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154322418497",
+      "failing_tests": [
+        {
+          "suite": "BO - Catalog - Products list : Bulk actions, Enable/Disable, 3-dot button > Create product > Contextual Menu : Duplicate",
+          "title": "should check that the product is displayed on the front-office",
+          "error": "AssertionError: expected 'This product is not visible to your customers. You can see it because you are in preview mode.' to equal 'This product is not visible to your customers.'",
+          "file": "campaigns/functional/BO/03_catalog/01_products/22_bulkActionsEnableDisable3DotsButton.ts",
+          "line": 292
+        }
+      ],
+      "test_counts": {
+        "passing": 771,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:catalog:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-17T12:58:45Z",
+      "completed_at": "2026-12-17T13:20:02Z",
+      "duration_s": 1277,
+      "failure_kind": "none",
+      "job_id": 154322418537,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154322418537"
+    },
+    {
+      "campaign": "functional:BO:catalog:05-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-17T12:58:52Z",
+      "completed_at": "2026-12-17T13:09:34Z",
+      "duration_s": 642,
+      "failure_kind": "none",
+      "job_id": 154322418588,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154322418588"
+    },
+    {
+      "campaign": "functional:BO:catalog:07-08",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-17T13:16:17Z",
+      "completed_at": "2026-12-17T14:07:02Z",
+      "duration_s": 3045,
+      "failure_kind": "none",
+      "job_id": 154322418502,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154322418502"
+    },
+    {
+      "campaign": "functional:BO:community",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-17T13:10:00Z",
+      "completed_at": "2026-12-17T13:16:33Z",
+      "duration_s": 393,
+      "failure_kind": "none",
+      "job_id": 154322418851,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154322418851"
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-17T12:58:45Z",
+      "completed_at": "2026-12-17T13:09:12Z",
+      "duration_s": 627,
+      "failure_kind": "none",
+      "job_id": 154322418581,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154322418581"
+    },
+    {
+      "campaign": "functional:BO:customer:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-17T12:58:45Z",
+      "completed_at": "2026-12-17T13:09:28Z",
+      "duration_s": 643,
+      "failure_kind": "none",
+      "job_id": 154322418414,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154322418414"
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-17T12:58:45Z",
+      "completed_at": "2026-12-17T13:12:19Z",
+      "duration_s": 814,
+      "failure_kind": "none",
+      "job_id": 154322418381,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154322418381"
+    },
+    {
+      "campaign": "functional:BO:dashboard",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-17T12:58:45Z",
+      "completed_at": "2026-12-17T13:06:59Z",
+      "duration_s": 494,
+      "failure_kind": "none",
+      "job_id": 154322418564,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154322418564"
+    },
+    {
+      "campaign": "functional:BO:design",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-17T12:58:45Z",
+      "completed_at": "2026-12-17T13:19:09Z",
+      "duration_s": 1224,
+      "failure_kind": "none",
+      "job_id": 154322418484,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154322418484"
+    },
+    {
+      "campaign": "functional:BO:header",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-17T13:16:51Z",
+      "completed_at": "2026-12-17T13:40:37Z",
+      "duration_s": 1426,
+      "failure_kind": "none",
+      "job_id": 154322418712,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154322418712"
+    },
+    {
+      "campaign": "functional:BO:international:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-17T12:58:50Z",
+      "completed_at": "2026-12-17T13:15:25Z",
+      "duration_s": 995,
+      "failure_kind": "none",
+      "job_id": 154322418637,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154322418637"
+    },
+    {
+      "campaign": "functional:BO:international:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-17T13:23:44Z",
+      "completed_at": "2026-12-17T13:33:17Z",
+      "duration_s": 573,
+      "failure_kind": "none",
+      "job_id": 154322418833,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154322418833"
+    },
+    {
+      "campaign": "functional:BO:international:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-17T13:16:18Z",
+      "completed_at": "2026-12-17T13:28:34Z",
+      "duration_s": 736,
+      "failure_kind": "none",
+      "job_id": 154322418717,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154322418717"
+    },
+    {
+      "campaign": "functional:BO:login",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-17T13:18:55Z",
+      "completed_at": "2026-12-17T13:23:42Z",
+      "duration_s": 287,
+      "failure_kind": "none",
+      "job_id": 154322418456,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154322418456"
+    },
+    {
+      "campaign": "functional:BO:modules",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-17T13:15:27Z",
+      "completed_at": "2026-12-17T13:25:45Z",
+      "duration_s": 618,
+      "failure_kind": "none",
+      "job_id": 154322418749,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154322418749"
+    },
+    {
+      "campaign": "functional:BO:orders:01-create-orders",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-17T12:58:49Z",
+      "completed_at": "2026-12-17T13:16:47Z",
+      "duration_s": 1078,
+      "failure_kind": "none",
+      "job_id": 154322418579,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154322418579"
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-17T13:06:28Z",
+      "completed_at": "2026-12-17T13:29:17Z",
+      "duration_s": 1369,
+      "failure_kind": "none",
+      "job_id": 154322418571,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154322418571"
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-17T12:58:45Z",
+      "completed_at": "2026-12-17T13:11:57Z",
+      "duration_s": 792,
+      "failure_kind": "none",
+      "job_id": 154322418409,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154322418409"
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-17T12:58:46Z",
+      "completed_at": "2026-12-17T13:09:59Z",
+      "duration_s": 673,
+      "failure_kind": "none",
+      "job_id": 154322418470,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154322418470"
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-17T12:58:45Z",
+      "completed_at": "2026-12-17T13:16:15Z",
+      "duration_s": 1050,
+      "failure_kind": "none",
+      "job_id": 154322418614,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154322418614"
+    },
+    {
+      "campaign": "functional:BO:payment",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-17T13:16:43Z",
+      "completed_at": "2026-12-17T13:27:36Z",
+      "duration_s": 653,
+      "failure_kind": "none",
+      "job_id": 154322418685,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154322418685"
+    },
+    {
+      "campaign": "functional:BO:shipping",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-17T13:19:11Z",
+      "completed_at": "2026-12-17T13:34:29Z",
+      "duration_s": 918,
+      "failure_kind": "none",
+      "job_id": 154322418719,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154322418719"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-17T12:58:55Z",
+      "completed_at": "2026-12-17T13:16:16Z",
+      "duration_s": 1041,
+      "failure_kind": "none",
+      "job_id": 154322419121,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154322419121"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-17T13:08:40Z",
+      "completed_at": "2026-12-17T13:26:28Z",
+      "duration_s": 1068,
+      "failure_kind": "none",
+      "job_id": 154322418898,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154322418898"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:05-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-17T12:58:45Z",
+      "completed_at": "2026-12-17T13:18:27Z",
+      "duration_s": 1182,
+      "failure_kind": "none",
+      "job_id": 154322418797,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154322418797"
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-17T13:09:35Z",
+      "completed_at": "2026-12-17T13:36:56Z",
+      "duration_s": 1641,
+      "failure_kind": "none",
+      "job_id": 154322418662,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154322418662"
+    },
+    {
+      "campaign": "functional:FO:classic:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-17T13:16:48Z",
+      "completed_at": "2026-12-17T13:32:28Z",
+      "duration_s": 940,
+      "failure_kind": "none",
+      "job_id": 154322419006,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154322419006"
+    },
+    {
+      "campaign": "functional:FO:classic:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-17T13:09:30Z",
+      "completed_at": "2026-12-17T13:52:39Z",
+      "duration_s": 2589,
+      "failure_kind": "none",
+      "job_id": 154322418808,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154322418808"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-17T13:25:47Z",
+      "completed_at": "2026-12-17T13:43:37Z",
+      "duration_s": 1070,
+      "failure_kind": "none",
+      "job_id": 154322418990,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154322418990"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-17T13:07:01Z",
+      "completed_at": "2026-12-17T13:16:49Z",
+      "duration_s": 588,
+      "failure_kind": "none",
+      "job_id": 154322418867,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154322418867"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-17T13:16:35Z",
+      "completed_at": "2026-12-17T13:45:05Z",
+      "duration_s": 1710,
+      "failure_kind": "none",
+      "job_id": 154322418983,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154322418983"
+    },
+    {
+      "campaign": "functional:WS",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-17T13:25:57Z",
+      "completed_at": "2026-12-17T13:37:32Z",
+      "duration_s": 695,
+      "failure_kind": "none",
+      "job_id": 154322419148,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154322419148"
+    },
+    {
+      "campaign": "modules:01-09",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-17T13:21:50Z",
+      "completed_at": "2026-12-17T13:34:29Z",
+      "duration_s": 759,
+      "failure_kind": "none",
+      "job_id": 154322418862,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154322418862"
+    },
+    {
+      "campaign": "modules:10-19",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-17T13:20:04Z",
+      "completed_at": "2026-12-17T13:30:58Z",
+      "duration_s": 654,
+      "failure_kind": "none",
+      "job_id": 154322418767,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154322418767"
+    },
+    {
+      "campaign": "modules:20-29",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-17T12:58:45Z",
+      "completed_at": "2026-12-17T13:26:54Z",
+      "duration_s": 1689,
+      "failure_kind": "none",
+      "job_id": 154322418897,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154322418897"
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-17T13:09:13Z",
+      "completed_at": "2026-12-17T13:21:48Z",
+      "duration_s": 755,
+      "failure_kind": "none",
+      "job_id": 154322418904,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154322418904"
+    },
+    {
+      "campaign": "regression",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-17T13:18:29Z",
+      "completed_at": "2026-12-17T13:25:56Z",
+      "duration_s": 447,
+      "failure_kind": "none",
+      "job_id": 154322418911,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154322418911"
+    },
+    {
+      "campaign": "sanity",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-17T13:12:22Z",
+      "completed_at": "2026-12-17T13:20:24Z",
+      "duration_s": 482,
+      "failure_kind": "none",
+      "job_id": 154322418829,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154322418829"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:01-06",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-17T14:07:17Z",
+      "completed_at": "2026-12-17T14:14:37Z",
+      "duration_s": 440,
+      "failure_kind": "test",
+      "job_id": 154368191702,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154368191702",
+      "failing_tests": [
+        {
+          "suite": "BO - Advanced Parameters: Informations",
+          "title": "should check there are no changed files",
+          "error": "AssertionError: expected true to equal false",
+          "file": "campaigns/functional/BO/14_advancedParameters/01_informations/01_informations.ts",
+          "line": 94
+        }
+      ],
+      "test_counts": {
+        "passing": 4,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:catalog:01-02",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-17T14:07:18Z",
+      "completed_at": "2026-12-17T14:25:41Z",
+      "duration_s": 1103,
+      "failure_kind": "test",
+      "job_id": 154368192235,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154368192235",
+      "failing_tests": [
+        {
+          "suite": "BO - Catalog - Products list : Bulk actions, Enable/Disable, 3-dot button > Create product > Contextual Menu : Duplicate",
+          "title": "should check that the product is displayed on the front-office",
+          "error": "AssertionError: expected 'This product is not visible to your customers. You can see it because you are in preview mode.' to equal 'This product is not visible to your customers.'",
+          "file": "campaigns/functional/BO/03_catalog/01_products/22_bulkActionsEnableDisable3DotsButton.ts",
+          "line": 292
+        }
+      ],
+      "test_counts": {
+        "passing": 771,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:01-06",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-17T14:26:20Z",
+      "completed_at": "2026-12-17T14:31:55Z",
+      "duration_s": 335,
+      "failure_kind": "test",
+      "job_id": 154381731721,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154381731721",
+      "failing_tests": [
+        {
+          "suite": "BO - Advanced Parameters: Informations",
+          "title": "should check there are no changed files",
+          "error": "AssertionError: expected true to equal false",
+          "file": "campaigns/functional/BO/14_advancedParameters/01_informations/01_informations.ts",
+          "line": 94
+        }
+      ],
+      "test_counts": {
+        "passing": 4,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:catalog:01-02",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-17T14:26:04Z",
+      "completed_at": "2026-12-17T14:45:50Z",
+      "duration_s": 1186,
+      "failure_kind": "test",
+      "job_id": 154381731799,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154381731799",
+      "failing_tests": [
+        {
+          "suite": "BO - Catalog - Products list : Bulk actions, Enable/Disable, 3-dot button > Create product > Contextual Menu : Duplicate",
+          "title": "should check that the product is displayed on the front-office",
+          "error": "AssertionError: expected 'This product is not visible to your customers. You can see it because you are in preview mode.' to equal 'This product is not visible to your customers.'",
+          "file": "campaigns/functional/BO/03_catalog/01_products/22_bulkActionsEnableDisable3DotsButton.ts",
+          "line": 292
+        }
+      ],
+      "test_counts": {
+        "passing": 771,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:01-06",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-17T14:46:06Z",
+      "completed_at": "2026-12-17T14:52:46Z",
+      "duration_s": 400,
+      "failure_kind": "test",
+      "job_id": 154396574667,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154396574667",
+      "failing_tests": [
+        {
+          "suite": "BO - Advanced Parameters: Informations",
+          "title": "should check there are no changed files",
+          "error": "AssertionError: expected true to equal false",
+          "file": "campaigns/functional/BO/14_advancedParameters/01_informations/01_informations.ts",
+          "line": 94
+        }
+      ],
+      "test_counts": {
+        "passing": 4,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:catalog:01-02",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-17T14:46:06Z",
+      "completed_at": "2026-12-17T15:04:33Z",
+      "duration_s": 1107,
+      "failure_kind": "test",
+      "job_id": 154396574571,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154396574571",
+      "failing_tests": [
+        {
+          "suite": "BO - Catalog - Products list : Bulk actions, Enable/Disable, 3-dot button > Create product > Contextual Menu : Duplicate",
+          "title": "should check that the product is displayed on the front-office",
+          "error": "AssertionError: expected 'This product is not visible to your customers. You can see it because you are in preview mode.' to equal 'This product is not visible to your customers.'",
+          "file": "campaigns/functional/BO/03_catalog/01_products/22_bulkActionsEnableDisable3DotsButton.ts",
+          "line": 292
+        }
+      ],
+      "test_counts": {
+        "passing": 771,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:01-06",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-17T15:04:55Z",
+      "completed_at": "2026-12-17T15:17:51Z",
+      "duration_s": 776,
+      "failure_kind": "test",
+      "job_id": 154410608093,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154410608093",
+      "failing_tests": [
+        {
+          "suite": "BO - Advanced Parameters: Informations",
+          "title": "should check there are no changed files",
+          "error": "AssertionError: expected true to equal false",
+          "file": "campaigns/functional/BO/14_advancedParameters/01_informations/01_informations.ts",
+          "line": 94
+        }
+      ],
+      "test_counts": {
+        "passing": 4,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:catalog:01-02",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-17T15:04:54Z",
+      "completed_at": "2026-12-17T15:23:23Z",
+      "duration_s": 1109,
+      "failure_kind": "test",
+      "job_id": 154410608008,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154410608008",
+      "failing_tests": [
+        {
+          "suite": "BO - Catalog - Products list : Bulk actions, Enable/Disable, 3-dot button > Create product > Contextual Menu : Duplicate",
+          "title": "should check that the product is displayed on the front-office",
+          "error": "AssertionError: expected 'This product is not visible to your customers. You can see it because you are in preview mode.' to equal 'This product is not visible to your customers.'",
+          "file": "campaigns/functional/BO/03_catalog/01_products/22_bulkActionsEnableDisable3DotsButton.ts",
+          "line": 292
+        }
+      ],
+      "test_counts": {
+        "passing": 771,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:01-06",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-17T15:23:40Z",
+      "completed_at": "2026-12-17T15:29:18Z",
+      "duration_s": 338,
+      "failure_kind": "test",
+      "job_id": 154425066292,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154425066292",
+      "failing_tests": [
+        {
+          "suite": "BO - Advanced Parameters: Informations",
+          "title": "should check there are no changed files",
+          "error": "AssertionError: expected true to equal false",
+          "file": "campaigns/functional/BO/14_advancedParameters/01_informations/01_informations.ts",
+          "line": 94
+        }
+      ],
+      "test_counts": {
+        "passing": 4,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:catalog:01-02",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-17T15:23:42Z",
+      "completed_at": "2026-12-17T15:41:53Z",
+      "duration_s": 1091,
+      "failure_kind": "test",
+      "job_id": 154425066056,
+      "job_url": "https://github.com/wiktor-fornalczyk-bb/ga.tests.ui.pr/actions/runs/50058316065/job/154425066056",
+      "failing_tests": [
+        {
+          "suite": "BO - Catalog - Products list : Bulk actions, Enable/Disable, 3-dot button > Create product > Contextual Menu : Duplicate",
+          "title": "should check that the product is displayed on the front-office",
+          "error": "AssertionError: expected 'This product is not visible to your customers. You can see it because you are in preview mode.' to equal 'This product is not visible to your customers.'",
+          "file": "campaigns/functional/BO/03_catalog/01_products/22_bulkActionsEnableDisable3DotsButton.ts",
+          "line": 292
+        }
+      ],
+      "test_counts": {
+        "passing": 771,
+        "failing": 1,
+        "pending": 0
+      }
+    }
+  ]
+}

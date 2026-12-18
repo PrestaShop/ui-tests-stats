@@ -1,0 +1,38 @@
+{
+  "repo": "mattgoud/PrestaShop",
+  "owner": "mattgoud",
+  "run_id": 50131513549,
+  "run_number": 5,
+  "run_attempt": 1,
+  "workflow": "ui_tests.yml",
+  "status": "completed",
+  "conclusion": "success",
+  "created_at": "2026-12-17T18:53:55Z",
+  "updated_at": "2026-12-17T19:51:42Z",
+  "html_url": "https://github.com/mattgoud/PrestaShop/actions/runs/50131513549",
+  "is_security": false,
+  "aborted": false,
+  "final": true,
+  "pr_number": 43974,
+  "db": "mysql",
+  "branch_key": "9.2.x",
+  "branch_key_source": "resolved-log",
+  "base_branch": "9.2.x",
+  "ps_version": "9.2.3",
+  "raw_job_rows": 3,
+  "executions": [
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-17T18:55:18Z",
+      "completed_at": "2026-12-17T19:51:31Z",
+      "duration_s": 3373,
+      "failure_kind": "none",
+      "job_id": 154580280954,
+      "job_url": "https://github.com/mattgoud/PrestaShop/actions/runs/50131513549/job/154580280954"
+    }
+  ]
+}

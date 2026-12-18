@@ -1,0 +1,1109 @@
+{
+  "repo": "Codencode/ga.tests.ui.pr",
+  "owner": "Codencode",
+  "run_id": 38466217036,
+  "run_number": 208,
+  "run_attempt": 7,
+  "workflow": "pr_test_one.yml",
+  "status": "completed",
+  "conclusion": "success",
+  "created_at": "2026-10-13T20:52:09Z",
+  "updated_at": "2026-10-14T04:42:34Z",
+  "html_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036",
+  "is_security": false,
+  "aborted": false,
+  "final": true,
+  "pr_number": 43226,
+  "db": "mysql",
+  "branch_key": "9.2.x",
+  "branch_key_source": "resolved-log",
+  "base_branch": "9.2.x",
+  "ps_version": "9.2.1",
+  "raw_job_rows": 322,
+  "executions": [
+    {
+      "campaign": "audit",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-10-13T21:12:34Z",
+      "completed_at": "2026-10-13T21:33:03Z",
+      "duration_s": 1229,
+      "failure_kind": "none",
+      "job_id": 115533684043,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115533684043"
+    },
+    {
+      "campaign": "cldr",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-10-13T20:52:29Z",
+      "completed_at": "2026-10-13T21:03:24Z",
+      "duration_s": 655,
+      "failure_kind": "none",
+      "job_id": 115533683834,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115533683834"
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-10-13T20:52:29Z",
+      "completed_at": "2026-10-13T21:42:08Z",
+      "duration_s": 2979,
+      "failure_kind": "none",
+      "job_id": 115533683838,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115533683838"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:01-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-10-13T21:01:47Z",
+      "completed_at": "2026-10-13T21:09:38Z",
+      "duration_s": 471,
+      "failure_kind": "test",
+      "job_id": 115533684138,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115533684138",
+      "failing_tests": [
+        {
+          "suite": "BO - Advanced Parameters - Performance : Optional features",
+          "title": "should check the product features list",
+          "error": "AssertionError: expected false to equal true",
+          "file": "campaigns/functional/BO/14_advancedParameters/02_performance/03_optionalFeatures.ts",
+          "line": 158
+        }
+      ],
+      "test_counts": {
+        "passing": 23,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:07-10",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-10-13T20:52:29Z",
+      "completed_at": "2026-10-13T21:13:36Z",
+      "duration_s": 1267,
+      "failure_kind": "none",
+      "job_id": 115533684336,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115533684336"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:11-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-10-13T20:52:29Z",
+      "completed_at": "2026-10-13T20:59:21Z",
+      "duration_s": 412,
+      "failure_kind": "none",
+      "job_id": 115533684095,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115533684095"
+    },
+    {
+      "campaign": "functional:BO:catalog:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-10-13T20:52:29Z",
+      "completed_at": "2026-10-13T21:17:44Z",
+      "duration_s": 1515,
+      "failure_kind": "none",
+      "job_id": 115533683889,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115533683889"
+    },
+    {
+      "campaign": "functional:BO:catalog:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-10-13T21:12:45Z",
+      "completed_at": "2026-10-13T21:33:55Z",
+      "duration_s": 1270,
+      "failure_kind": "none",
+      "job_id": 115533684068,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115533684068"
+    },
+    {
+      "campaign": "functional:BO:catalog:05-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-10-13T21:01:34Z",
+      "completed_at": "2026-10-13T21:12:42Z",
+      "duration_s": 668,
+      "failure_kind": "none",
+      "job_id": 115533683901,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115533683901"
+    },
+    {
+      "campaign": "functional:BO:catalog:07-08",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-10-13T21:00:00Z",
+      "completed_at": "2026-10-13T21:25:10Z",
+      "duration_s": 1510,
+      "failure_kind": "test",
+      "job_id": 115533683937,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115533683937",
+      "failing_tests": [
+        {
+          "suite": "BO - Catalog - Discounts : Filter, quick edit and bulk actions cart rules > Bulk actions cart rules",
+          "title": "should disable cart rules with bulk actions",
+          "error": "AssertionError: expected true to equal false",
+          "file": "campaigns/functional/BO/03_catalog/07_discounts/01_cartRules/02_filterQuickEditAndBulkActionsCartRules.ts",
+          "line": 253
+        }
+      ],
+      "test_counts": {
+        "passing": 701,
+        "failing": 1,
+        "pending": 27
+      }
+    },
+    {
+      "campaign": "functional:BO:community",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-10-13T21:11:12Z",
+      "completed_at": "2026-10-13T21:18:32Z",
+      "duration_s": 440,
+      "failure_kind": "none",
+      "job_id": 115533684297,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115533684297"
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-10-13T21:09:41Z",
+      "completed_at": "2026-10-13T21:21:49Z",
+      "duration_s": 728,
+      "failure_kind": "test",
+      "job_id": 115533683985,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115533683985",
+      "failing_tests": [
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Delete product > PRE-TEST: Create order in FO",
+          "title": "should add 3 products to the cart",
+          "error": "locator.hover: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/02_deleteProduct.ts",
+          "line": 105
+        }
+      ],
+      "test_counts": {
+        "passing": 238,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-10-13T21:19:08Z",
+      "completed_at": "2026-10-13T21:27:08Z",
+      "duration_s": 480,
+      "failure_kind": "test",
+      "job_id": 115533684264,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115533684264",
+      "failing_tests": [
+        {
+          "suite": "BO - Customers - Customers : Pagination and sort customers table > PRE-TEST: Import file 'customers.csv'",
+          "title": "should check that the import is completed",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        }
+      ],
+      "test_counts": {
+        "passing": 74,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-10-13T21:03:27Z",
+      "completed_at": "2026-10-13T21:18:28Z",
+      "duration_s": 901,
+      "failure_kind": "none",
+      "job_id": 115533684013,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115533684013"
+    },
+    {
+      "campaign": "functional:BO:dashboard",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-10-13T21:07:25Z",
+      "completed_at": "2026-10-13T21:19:05Z",
+      "duration_s": 700,
+      "failure_kind": "none",
+      "job_id": 115533684171,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115533684171"
+    },
+    {
+      "campaign": "functional:BO:design",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-10-13T20:52:29Z",
+      "completed_at": "2026-10-13T21:14:18Z",
+      "duration_s": 1309,
+      "failure_kind": "none",
+      "job_id": 115533683870,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115533683870"
+    },
+    {
+      "campaign": "functional:BO:header",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-10-13T20:52:29Z",
+      "completed_at": "2026-10-13T21:16:59Z",
+      "duration_s": 1470,
+      "failure_kind": "none",
+      "job_id": 115533684253,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115533684253"
+    },
+    {
+      "campaign": "functional:BO:international:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-10-13T20:52:29Z",
+      "completed_at": "2026-10-13T21:09:55Z",
+      "duration_s": 1046,
+      "failure_kind": "none",
+      "job_id": 115533684028,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115533684028"
+    },
+    {
+      "campaign": "functional:BO:international:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-10-13T20:52:29Z",
+      "completed_at": "2026-10-13T21:06:25Z",
+      "duration_s": 836,
+      "failure_kind": "none",
+      "job_id": 115533684162,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115533684162"
+    },
+    {
+      "campaign": "functional:BO:international:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-10-13T20:52:29Z",
+      "completed_at": "2026-10-13T21:07:22Z",
+      "duration_s": 893,
+      "failure_kind": "none",
+      "job_id": 115533684181,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115533684181"
+    },
+    {
+      "campaign": "functional:BO:login",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-10-13T20:52:29Z",
+      "completed_at": "2026-10-13T20:59:57Z",
+      "duration_s": 448,
+      "failure_kind": "none",
+      "job_id": 115533683795,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115533683795"
+    },
+    {
+      "campaign": "functional:BO:modules",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-10-13T20:52:29Z",
+      "completed_at": "2026-10-13T21:01:32Z",
+      "duration_s": 543,
+      "failure_kind": "none",
+      "job_id": 115533683868,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115533683868"
+    },
+    {
+      "campaign": "functional:BO:orders:01-create-orders",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-10-13T20:52:29Z",
+      "completed_at": "2026-10-13T21:12:32Z",
+      "duration_s": 1203,
+      "failure_kind": "none",
+      "job_id": 115533683926,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115533683926"
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-10-13T20:52:29Z",
+      "completed_at": "2026-10-13T21:14:10Z",
+      "duration_s": 1301,
+      "failure_kind": "none",
+      "job_id": 115533683923,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115533683923"
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-10-13T21:18:34Z",
+      "completed_at": "2026-10-13T21:32:59Z",
+      "duration_s": 865,
+      "failure_kind": "none",
+      "job_id": 115533684159,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115533684159"
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-10-13T20:52:29Z",
+      "completed_at": "2026-10-13T21:03:25Z",
+      "duration_s": 656,
+      "failure_kind": "none",
+      "job_id": 115533683875,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115533683875"
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-10-13T21:09:58Z",
+      "completed_at": "2026-10-13T21:31:11Z",
+      "duration_s": 1273,
+      "failure_kind": "none",
+      "job_id": 115533684020,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115533684020"
+    },
+    {
+      "campaign": "functional:BO:payment",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-10-13T20:52:29Z",
+      "completed_at": "2026-10-13T21:01:44Z",
+      "duration_s": 555,
+      "failure_kind": "none",
+      "job_id": 115533684104,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115533684104"
+    },
+    {
+      "campaign": "functional:BO:shipping",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-10-13T20:52:29Z",
+      "completed_at": "2026-10-13T21:11:09Z",
+      "duration_s": 1120,
+      "failure_kind": "none",
+      "job_id": 115533683902,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115533683902"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-10-13T21:03:27Z",
+      "completed_at": "2026-10-13T21:20:49Z",
+      "duration_s": 1042,
+      "failure_kind": "none",
+      "job_id": 115533684438,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115533684438"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-10-13T21:06:28Z",
+      "completed_at": "2026-10-13T21:25:11Z",
+      "duration_s": 1123,
+      "failure_kind": "none",
+      "job_id": 115533684382,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115533684382"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:05-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-10-13T20:59:24Z",
+      "completed_at": "2026-10-13T21:23:53Z",
+      "duration_s": 1469,
+      "failure_kind": "none",
+      "job_id": 115533684250,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115533684250"
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-10-13T21:14:13Z",
+      "completed_at": "2026-10-13T21:45:39Z",
+      "duration_s": 1886,
+      "failure_kind": "none",
+      "job_id": 115533684268,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115533684268"
+    },
+    {
+      "campaign": "functional:FO:classic:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-10-13T21:14:21Z",
+      "completed_at": "2026-10-13T21:31:59Z",
+      "duration_s": 1058,
+      "failure_kind": "none",
+      "job_id": 115533684467,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115533684467"
+    },
+    {
+      "campaign": "functional:FO:classic:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-10-13T21:12:35Z",
+      "completed_at": "2026-10-13T22:06:05Z",
+      "duration_s": 3210,
+      "failure_kind": "none",
+      "job_id": 115533684229,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115533684229"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-10-13T20:52:29Z",
+      "completed_at": "2026-10-13T21:11:47Z",
+      "duration_s": 1158,
+      "failure_kind": "none",
+      "job_id": 115533684057,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115533684057"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-10-13T21:17:47Z",
+      "completed_at": "2026-10-13T21:27:46Z",
+      "duration_s": 599,
+      "failure_kind": "none",
+      "job_id": 115533684487,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115533684487"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-10-13T21:18:31Z",
+      "completed_at": "2026-10-13T21:48:09Z",
+      "duration_s": 1778,
+      "failure_kind": "none",
+      "job_id": 115533685498,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115533685498"
+    },
+    {
+      "campaign": "functional:WS",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-10-13T21:13:39Z",
+      "completed_at": "2026-10-13T21:25:57Z",
+      "duration_s": 738,
+      "failure_kind": "none",
+      "job_id": 115533684548,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115533684548"
+    },
+    {
+      "campaign": "modules:01-09",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-10-13T20:52:29Z",
+      "completed_at": "2026-10-13T21:08:37Z",
+      "duration_s": 968,
+      "failure_kind": "none",
+      "job_id": 115533684300,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115533684300"
+    },
+    {
+      "campaign": "modules:10-19",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-10-13T21:08:39Z",
+      "completed_at": "2026-10-13T21:19:36Z",
+      "duration_s": 657,
+      "failure_kind": "none",
+      "job_id": 115533684292,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115533684292"
+    },
+    {
+      "campaign": "modules:20-29",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-10-13T21:11:50Z",
+      "completed_at": "2026-10-13T21:34:48Z",
+      "duration_s": 1378,
+      "failure_kind": "none",
+      "job_id": 115533684368,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115533684368"
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-10-13T21:17:01Z",
+      "completed_at": "2026-10-13T21:32:44Z",
+      "duration_s": 943,
+      "failure_kind": "none",
+      "job_id": 115533684742,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115533684742"
+    },
+    {
+      "campaign": "regression",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-10-13T21:03:02Z",
+      "completed_at": "2026-10-13T21:12:31Z",
+      "duration_s": 569,
+      "failure_kind": "none",
+      "job_id": 115533684357,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115533684357"
+    },
+    {
+      "campaign": "sanity",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-10-13T20:52:29Z",
+      "completed_at": "2026-10-13T21:03:00Z",
+      "duration_s": 631,
+      "failure_kind": "none",
+      "job_id": 115533684356,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115533684356"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:01-06",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-10-13T22:06:20Z",
+      "completed_at": "2026-10-13T22:12:21Z",
+      "duration_s": 361,
+      "failure_kind": "test",
+      "job_id": 115564874620,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115564874620",
+      "failing_tests": [
+        {
+          "suite": "BO - Advanced Parameters - Performance : Enable/Disable debug mode",
+          "title": "should disable debug mode",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        }
+      ],
+      "test_counts": {
+        "passing": 11,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:catalog:07-08",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-10-13T22:06:19Z",
+      "completed_at": "2026-10-13T22:31:02Z",
+      "duration_s": 1483,
+      "failure_kind": "test",
+      "job_id": 115564874598,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115564874598",
+      "failing_tests": [
+        {
+          "suite": "BO - Catalog - Discounts : Filter, quick edit and bulk actions cart rules > Bulk actions cart rules",
+          "title": "should disable cart rules with bulk actions",
+          "error": "AssertionError: expected true to equal false",
+          "file": "campaigns/functional/BO/03_catalog/07_discounts/01_cartRules/02_filterQuickEditAndBulkActionsCartRules.ts",
+          "line": 253
+        }
+      ],
+      "test_counts": {
+        "passing": 701,
+        "failing": 1,
+        "pending": 27
+      }
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-10-13T22:06:20Z",
+      "completed_at": "2026-10-13T22:22:14Z",
+      "duration_s": 954,
+      "failure_kind": "infra",
+      "job_id": 115564874572,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115564874572"
+    },
+    {
+      "campaign": "functional:BO:customer:01",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-10-13T22:06:20Z",
+      "completed_at": "2026-10-13T22:17:12Z",
+      "duration_s": 652,
+      "failure_kind": "test",
+      "job_id": 115564874614,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115564874614",
+      "failing_tests": [
+        {
+          "suite": "BO - Customers - Customers : View information about customer > View customer after creating the order",
+          "title": "should check customer personal information",
+          "error": "AssertionError: expected 'ID 13 Name Melissa Doyle Email Melissa_Doyle93@prestashop.com Social Title Mr. Age 62 years old (birth date: 01/31/1964) Registration Date 10/14/2026 00:16:46 Last Visit 10/14/2026 00:16:49 Language English (English) Registrations cancel Newsletter check Partner offers Latest Update 10/14/2026 00:16:46 Status check Active Customer type Registered customer' to include '10/…",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 328
+        }
+      ],
+      "test_counts": {
+        "passing": 158,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:01-06",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-10-13T22:31:16Z",
+      "completed_at": "2026-10-13T22:47:33Z",
+      "duration_s": 977,
+      "failure_kind": "none",
+      "job_id": 115574491137,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115574491137"
+    },
+    {
+      "campaign": "functional:BO:catalog:07-08",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-10-13T22:31:16Z",
+      "completed_at": "2026-10-13T22:59:32Z",
+      "duration_s": 1696,
+      "failure_kind": "test",
+      "job_id": 115574490991,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115574490991",
+      "failing_tests": [
+        {
+          "suite": "BO - Cart Rules : Quantity consumption > BO - Cart Rules : Quantity consumption",
+          "title": "should check that discount is applied to the cart",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        }
+      ],
+      "test_counts": {
+        "passing": 715,
+        "failing": 1,
+        "pending": 27
+      }
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-10-13T22:31:16Z",
+      "completed_at": "2026-10-13T22:44:00Z",
+      "duration_s": 764,
+      "failure_kind": "test",
+      "job_id": 115574491016,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115574491016",
+      "failing_tests": [
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the header of the return PDF",
+          "error": "The header of the PDF is not correct!",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 311
+        }
+      ],
+      "test_counts": {
+        "passing": 296,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer:01",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-10-13T22:31:16Z",
+      "completed_at": "2026-10-13T22:42:15Z",
+      "duration_s": 659,
+      "failure_kind": "test",
+      "job_id": 115574491103,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115574491103",
+      "failing_tests": [
+        {
+          "suite": "BO - Customers - Customers : View information about customer > View customer after creating the order",
+          "title": "should check customer personal information",
+          "error": "AssertionError: expected 'ID 13 Name Everett Okuneva Email Everett.Okuneva@prestashop.com Social Title Mrs. Age 55 years old (birth date: 03/10/1971) Registration Date 10/14/2026 00:41:48 Last Visit 10/14/2026 00:41:52 Language English (English) Registrations cancel Newsletter check Partner offers Latest Update 10/14/2026 00:41:48 Status check Active Customer type Registered customer' to include '…",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 328
+        }
+      ],
+      "test_counts": {
+        "passing": 158,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:catalog:07-08",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-10-13T22:59:45Z",
+      "completed_at": "2026-10-13T23:28:06Z",
+      "duration_s": 1701,
+      "failure_kind": "test",
+      "job_id": 115584669831,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115584669831",
+      "failing_tests": [
+        {
+          "suite": "BO - Cart Rules : Quantity consumption > BO - Cart Rules : Quantity consumption",
+          "title": "should check that discount is applied to the cart",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        }
+      ],
+      "test_counts": {
+        "passing": 715,
+        "failing": 1,
+        "pending": 27
+      }
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-10-13T22:59:45Z",
+      "completed_at": "2026-10-13T23:11:44Z",
+      "duration_s": 719,
+      "failure_kind": "test",
+      "job_id": 115584669925,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115584669925",
+      "failing_tests": [
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the header of the return PDF",
+          "error": "The header of the PDF is not correct!",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 311
+        }
+      ],
+      "test_counts": {
+        "passing": 296,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer:01",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-10-13T22:59:45Z",
+      "completed_at": "2026-10-13T23:10:02Z",
+      "duration_s": 617,
+      "failure_kind": "test",
+      "job_id": 115584669977,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115584669977",
+      "failing_tests": [
+        {
+          "suite": "BO - Customers - Customers : View information about customer > View customer after creating the order",
+          "title": "should check customer personal information",
+          "error": "AssertionError: expected 'ID 13 Name Maya Buckridge Email Maya_Buckridge88@prestashop.com Social Title Mrs. Age 68 years old (birth date: 04/05/1958) Registration Date 10/14/2026 01:09:35 Last Visit 10/14/2026 01:09:38 Language English (English) Registrations cancel Newsletter check Partner offers Latest Update 10/14/2026 01:09:35 Status check Active Customer type Registered customer' to include '…",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 328
+        }
+      ],
+      "test_counts": {
+        "passing": 158,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:catalog:07-08",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-10-13T23:28:23Z",
+      "completed_at": "2026-10-13T23:53:05Z",
+      "duration_s": 1482,
+      "failure_kind": "test",
+      "job_id": 115594581738,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115594581738",
+      "failing_tests": [
+        {
+          "suite": "BO - Catalog - Discounts : Filter, quick edit and bulk actions cart rules > Bulk actions cart rules",
+          "title": "should disable cart rules with bulk actions",
+          "error": "AssertionError: expected true to equal false",
+          "file": "campaigns/functional/BO/03_catalog/07_discounts/01_cartRules/02_filterQuickEditAndBulkActionsCartRules.ts",
+          "line": 253
+        }
+      ],
+      "test_counts": {
+        "passing": 701,
+        "failing": 1,
+        "pending": 27
+      }
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-10-13T23:28:23Z",
+      "completed_at": "2026-10-13T23:40:45Z",
+      "duration_s": 742,
+      "failure_kind": "test",
+      "job_id": 115594581773,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115594581773",
+      "failing_tests": [
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the header of the return PDF",
+          "error": "The header of the PDF is not correct!",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 311
+        }
+      ],
+      "test_counts": {
+        "passing": 296,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer:01",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-10-13T23:28:23Z",
+      "completed_at": "2026-10-13T23:39:27Z",
+      "duration_s": 664,
+      "failure_kind": "test",
+      "job_id": 115594581820,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115594581820",
+      "failing_tests": [
+        {
+          "suite": "BO - Customers - Customers : View information about customer > View customer after creating the order",
+          "title": "should check customer personal information",
+          "error": "AssertionError: expected 'ID 13 Name Maia Schroeder Email Maia.Schroeder@prestashop.com Social Title Mr. Age 58 years old (birth date: 08/25/1968) Registration Date 10/14/2026 01:38:59 Last Visit 10/14/2026 01:39:03 Language English (English) Registrations cancel Newsletter check Partner offers Latest Update 10/14/2026 01:38:59 Status check Active Customer type Registered customer' to include '10/…",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 328
+        }
+      ],
+      "test_counts": {
+        "passing": 158,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:catalog:07-08",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-10-13T23:53:20Z",
+      "completed_at": "2026-10-14T00:46:54Z",
+      "duration_s": 3214,
+      "failure_kind": "none",
+      "job_id": 115602734170,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115602734170"
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-10-13T23:53:20Z",
+      "completed_at": "2026-10-14T00:05:36Z",
+      "duration_s": 736,
+      "failure_kind": "test",
+      "job_id": 115602734220,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115602734220",
+      "failing_tests": [
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the header of the return PDF",
+          "error": "The header of the PDF is not correct!",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 311
+        }
+      ],
+      "test_counts": {
+        "passing": 296,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer:01",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-10-13T23:53:20Z",
+      "completed_at": "2026-10-14T00:01:00Z",
+      "duration_s": 460,
+      "failure_kind": "test",
+      "job_id": 115602734259,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115602734259",
+      "failing_tests": [
+        {
+          "suite": "BO - Customers - Customers : Pagination and sort customers table > PRE-TEST: Import file 'customers.csv'",
+          "title": "should check that the import is completed",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        }
+      ],
+      "test_counts": {
+        "passing": 74,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 7,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-10-14T04:28:25Z",
+      "completed_at": "2026-10-14T04:41:12Z",
+      "duration_s": 767,
+      "failure_kind": "none",
+      "job_id": 115680986047,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115680986047"
+    },
+    {
+      "campaign": "functional:BO:customer:01",
+      "branch": null,
+      "attempt": 7,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-10-14T04:28:25Z",
+      "completed_at": "2026-10-14T04:42:33Z",
+      "duration_s": 848,
+      "failure_kind": "none",
+      "job_id": 115680986056,
+      "job_url": "https://github.com/Codencode/ga.tests.ui.pr/actions/runs/38466217036/job/115680986056"
+    }
+  ]
+}
