@@ -1,0 +1,882 @@
+{
+  "repo": "jolelievre/PrestaShop",
+  "owner": "jolelievre",
+  "run_id": 50347838982,
+  "run_number": 18,
+  "run_attempt": 6,
+  "workflow": "ui_tests.yml",
+  "status": "completed",
+  "conclusion": "failure",
+  "created_at": "2026-12-18T17:18:32Z",
+  "updated_at": "2026-12-18T19:23:52Z",
+  "html_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982",
+  "is_security": false,
+  "aborted": false,
+  "final": true,
+  "pr_number": 43990,
+  "db": "mysql",
+  "branch_key": "develop",
+  "branch_key_source": "resolved-log",
+  "base_branch": "develop",
+  "ps_version": "9.3.0",
+  "raw_job_rows": 282,
+  "executions": [
+    {
+      "campaign": "audit",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T17:19:46Z",
+      "completed_at": "2026-12-18T17:36:52Z",
+      "duration_s": 1026,
+      "failure_kind": "none",
+      "job_id": 155317539341,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155317539341"
+    },
+    {
+      "campaign": "cldr",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T17:19:30Z",
+      "completed_at": "2026-12-18T17:29:21Z",
+      "duration_s": 591,
+      "failure_kind": "none",
+      "job_id": 155317539460,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155317539460"
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-18T17:19:30Z",
+      "completed_at": "2026-12-18T17:28:59Z",
+      "duration_s": 569,
+      "failure_kind": "test",
+      "job_id": 155317539559,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155317539559",
+      "failing_tests": [
+        {
+          "suite": "API : Check endpoints > Check endpoints",
+          "title": "should check endpoints",
+          "error": "AssertionError: expected [ '/addresses/bulk-delete: DELETE', '/addresses/carts/{cartId}: PATCH', '/addresses/customers/{addressId}: GET', '/addresses/customers/{addressId}: PATCH', '/addresses/customers: POST', '/addresses/manufacturers/{addressId}: GET', '/addresses/manufacturers/{addressId}: PATCH', '/addresses/manufacturers: POST', '/addresses/orders/{orderId}: PATCH', '/addresses/{addressId}: …",
+          "file": "campaigns/functional/API/02_checkEndpoints.ts",
+          "line": 673
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check endpoints\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 62,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:01-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T17:27:48Z",
+      "completed_at": "2026-12-18T17:44:38Z",
+      "duration_s": 1010,
+      "failure_kind": "none",
+      "job_id": 155317539842,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155317539842"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:07-10",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T17:19:30Z",
+      "completed_at": "2026-12-18T17:38:28Z",
+      "duration_s": 1138,
+      "failure_kind": "none",
+      "job_id": 155317539646,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155317539646"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:11-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T17:38:28Z",
+      "completed_at": "2026-12-18T17:45:25Z",
+      "duration_s": 417,
+      "failure_kind": "none",
+      "job_id": 155317539813,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155317539813"
+    },
+    {
+      "campaign": "functional:BO:catalog:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T17:19:41Z",
+      "completed_at": "2026-12-18T17:40:37Z",
+      "duration_s": 1256,
+      "failure_kind": "none",
+      "job_id": 155317539432,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155317539432"
+    },
+    {
+      "campaign": "functional:BO:catalog:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T17:19:46Z",
+      "completed_at": "2026-12-18T17:38:12Z",
+      "duration_s": 1106,
+      "failure_kind": "none",
+      "job_id": 155317539397,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155317539397"
+    },
+    {
+      "campaign": "functional:BO:catalog:05-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T17:27:46Z",
+      "completed_at": "2026-12-18T17:38:21Z",
+      "duration_s": 635,
+      "failure_kind": "none",
+      "job_id": 155317539613,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155317539613"
+    },
+    {
+      "campaign": "functional:BO:catalog:07-08",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T17:19:29Z",
+      "completed_at": "2026-12-18T18:10:02Z",
+      "duration_s": 3033,
+      "failure_kind": "none",
+      "job_id": 155317539650,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155317539650"
+    },
+    {
+      "campaign": "functional:BO:community",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T17:38:19Z",
+      "completed_at": "2026-12-18T17:44:48Z",
+      "duration_s": 389,
+      "failure_kind": "none",
+      "job_id": 155317539851,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155317539851"
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T17:36:31Z",
+      "completed_at": "2026-12-18T17:49:01Z",
+      "duration_s": 750,
+      "failure_kind": "none",
+      "job_id": 155317539937,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155317539937"
+    },
+    {
+      "campaign": "functional:BO:customer:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T17:19:30Z",
+      "completed_at": "2026-12-18T17:30:00Z",
+      "duration_s": 630,
+      "failure_kind": "none",
+      "job_id": 155317539582,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155317539582"
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T17:19:30Z",
+      "completed_at": "2026-12-18T17:34:27Z",
+      "duration_s": 897,
+      "failure_kind": "none",
+      "job_id": 155317539528,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155317539528"
+    },
+    {
+      "campaign": "functional:BO:dashboard",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T17:19:31Z",
+      "completed_at": "2026-12-18T17:27:40Z",
+      "duration_s": 489,
+      "failure_kind": "none",
+      "job_id": 155317539437,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155317539437"
+    },
+    {
+      "campaign": "functional:BO:design",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T17:29:27Z",
+      "completed_at": "2026-12-18T17:47:23Z",
+      "duration_s": 1076,
+      "failure_kind": "none",
+      "job_id": 155317539784,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155317539784"
+    },
+    {
+      "campaign": "functional:BO:header",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T17:30:44Z",
+      "completed_at": "2026-12-18T17:54:01Z",
+      "duration_s": 1397,
+      "failure_kind": "none",
+      "job_id": 155317539822,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155317539822"
+    },
+    {
+      "campaign": "functional:BO:international:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T17:38:58Z",
+      "completed_at": "2026-12-18T17:51:43Z",
+      "duration_s": 765,
+      "failure_kind": "none",
+      "job_id": 155317539902,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155317539902"
+    },
+    {
+      "campaign": "functional:BO:international:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T17:19:30Z",
+      "completed_at": "2026-12-18T17:31:53Z",
+      "duration_s": 743,
+      "failure_kind": "none",
+      "job_id": 155317539630,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155317539630"
+    },
+    {
+      "campaign": "functional:BO:international:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T17:35:36Z",
+      "completed_at": "2026-12-18T17:48:28Z",
+      "duration_s": 772,
+      "failure_kind": "none",
+      "job_id": 155317539740,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155317539740"
+    },
+    {
+      "campaign": "functional:BO:login",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T17:32:00Z",
+      "completed_at": "2026-12-18T17:38:47Z",
+      "duration_s": 407,
+      "failure_kind": "none",
+      "job_id": 155317539597,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155317539597"
+    },
+    {
+      "campaign": "functional:BO:modules",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T17:19:25Z",
+      "completed_at": "2026-12-18T17:27:39Z",
+      "duration_s": 494,
+      "failure_kind": "none",
+      "job_id": 155317539841,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155317539841"
+    },
+    {
+      "campaign": "functional:BO:orders:01-create-orders",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T17:19:31Z",
+      "completed_at": "2026-12-18T17:38:26Z",
+      "duration_s": 1135,
+      "failure_kind": "none",
+      "job_id": 155317539538,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155317539538"
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T17:28:20Z",
+      "completed_at": "2026-12-18T17:51:30Z",
+      "duration_s": 1390,
+      "failure_kind": "none",
+      "job_id": 155317539573,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155317539573"
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-18T17:19:31Z",
+      "completed_at": "2026-12-18T17:28:13Z",
+      "duration_s": 522,
+      "failure_kind": "test",
+      "job_id": 155317539540,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155317539540",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders : Bulk open on new tab > Open on new tab by bulk actions",
+          "title": "should check the second order page",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/02_orders/01_orders/06_bulkOpenInNewTab.ts",
+          "line": 142
+        }
+      ],
+      "test_counts": {
+        "passing": 128,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T17:19:30Z",
+      "completed_at": "2026-12-18T17:30:36Z",
+      "duration_s": 666,
+      "failure_kind": "none",
+      "job_id": 155317539505,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155317539505"
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T17:40:59Z",
+      "completed_at": "2026-12-18T17:58:21Z",
+      "duration_s": 1042,
+      "failure_kind": "none",
+      "job_id": 155317539592,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155317539592"
+    },
+    {
+      "campaign": "functional:BO:payment",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T17:32:51Z",
+      "completed_at": "2026-12-18T17:43:24Z",
+      "duration_s": 633,
+      "failure_kind": "none",
+      "job_id": 155317539831,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155317539831"
+    },
+    {
+      "campaign": "functional:BO:shipping",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T17:37:54Z",
+      "completed_at": "2026-12-18T17:55:57Z",
+      "duration_s": 1083,
+      "failure_kind": "none",
+      "job_id": 155317539722,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155317539722"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T17:19:30Z",
+      "completed_at": "2026-12-18T17:36:23Z",
+      "duration_s": 1013,
+      "failure_kind": "none",
+      "job_id": 155317539988,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155317539988"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T17:34:46Z",
+      "completed_at": "2026-12-18T17:52:37Z",
+      "duration_s": 1071,
+      "failure_kind": "none",
+      "job_id": 155317539742,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155317539742"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:05-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T17:36:59Z",
+      "completed_at": "2026-12-18T18:00:37Z",
+      "duration_s": 1418,
+      "failure_kind": "none",
+      "job_id": 155317539932,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155317539932"
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T17:19:31Z",
+      "completed_at": "2026-12-18T17:48:57Z",
+      "duration_s": 1766,
+      "failure_kind": "none",
+      "job_id": 155317539839,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155317539839"
+    },
+    {
+      "campaign": "functional:FO:classic:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T17:19:30Z",
+      "completed_at": "2026-12-18T17:35:28Z",
+      "duration_s": 958,
+      "failure_kind": "none",
+      "job_id": 155317539817,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155317539817"
+    },
+    {
+      "campaign": "functional:FO:classic:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T17:38:36Z",
+      "completed_at": "2026-12-18T18:30:14Z",
+      "duration_s": 3098,
+      "failure_kind": "none",
+      "job_id": 155317539915,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155317539915"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T17:43:30Z",
+      "completed_at": "2026-12-18T18:01:18Z",
+      "duration_s": 1068,
+      "failure_kind": "none",
+      "job_id": 155317539979,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155317539979"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T17:27:56Z",
+      "completed_at": "2026-12-18T17:37:51Z",
+      "duration_s": 595,
+      "failure_kind": "none",
+      "job_id": 155317539774,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155317539774"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T17:30:07Z",
+      "completed_at": "2026-12-18T17:57:32Z",
+      "duration_s": 1645,
+      "failure_kind": "none",
+      "job_id": 155317539875,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155317539875"
+    },
+    {
+      "campaign": "functional:WS",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T17:29:21Z",
+      "completed_at": "2026-12-18T17:38:41Z",
+      "duration_s": 560,
+      "failure_kind": "none",
+      "job_id": 155317539862,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155317539862"
+    },
+    {
+      "campaign": "modules:01-09",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T17:19:43Z",
+      "completed_at": "2026-12-18T17:32:43Z",
+      "duration_s": 780,
+      "failure_kind": "none",
+      "job_id": 155317539893,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155317539893"
+    },
+    {
+      "campaign": "modules:10-19",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T17:44:54Z",
+      "completed_at": "2026-12-18T17:54:29Z",
+      "duration_s": 575,
+      "failure_kind": "none",
+      "job_id": 155317540110,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155317540110"
+    },
+    {
+      "campaign": "modules:20-29",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T17:38:28Z",
+      "completed_at": "2026-12-18T18:04:59Z",
+      "duration_s": 1591,
+      "failure_kind": "none",
+      "job_id": 155317540029,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155317540029"
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T17:44:43Z",
+      "completed_at": "2026-12-18T17:55:52Z",
+      "duration_s": 669,
+      "failure_kind": "none",
+      "job_id": 155317540039,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155317540039"
+    },
+    {
+      "campaign": "regression",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T17:19:30Z",
+      "completed_at": "2026-12-18T17:27:44Z",
+      "duration_s": 494,
+      "failure_kind": "none",
+      "job_id": 155317539795,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155317539795"
+    },
+    {
+      "campaign": "sanity",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T17:38:49Z",
+      "completed_at": "2026-12-18T17:49:24Z",
+      "duration_s": 635,
+      "failure_kind": "none",
+      "job_id": 155317540067,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155317540067"
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-18T18:30:54Z",
+      "completed_at": "2026-12-18T18:41:01Z",
+      "duration_s": 607,
+      "failure_kind": "test",
+      "job_id": 155363507471,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155363507471",
+      "failing_tests": [
+        {
+          "suite": "API : Check endpoints > Check endpoints",
+          "title": "should check endpoints",
+          "error": "AssertionError: expected [ '/addresses/bulk-delete: DELETE', '/addresses/carts/{cartId}: PATCH', '/addresses/customers/{addressId}: GET', '/addresses/customers/{addressId}: PATCH', '/addresses/customers: POST', '/addresses/manufacturers/{addressId}: GET', '/addresses/manufacturers/{addressId}: PATCH', '/addresses/manufacturers: POST', '/addresses/orders/{orderId}: PATCH', '/addresses/{addressId}: …",
+          "file": "campaigns/functional/API/02_checkEndpoints.ts",
+          "line": 673
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check endpoints\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 62,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-18T18:30:53Z",
+      "completed_at": "2026-12-18T18:38:30Z",
+      "duration_s": 457,
+      "failure_kind": "test",
+      "job_id": 155363507407,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155363507407",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders : Bulk open on new tab > Open on new tab by bulk actions",
+          "title": "should check the first opened order page",
+          "error": "AssertionError: expected 'account_box Mrs. Hadley McCullough View details Customer' to include 'Mr.'",
+          "file": "campaigns/functional/BO/02_orders/01_orders/06_bulkOpenInNewTab.ts",
+          "line": 124
+        }
+      ],
+      "test_counts": {
+        "passing": 126,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-18T18:41:43Z",
+      "completed_at": "2026-12-18T18:50:54Z",
+      "duration_s": 551,
+      "failure_kind": "test",
+      "job_id": 155370413678,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155370413678",
+      "failing_tests": [
+        {
+          "suite": "API : Check endpoints > Check endpoints",
+          "title": "should check endpoints",
+          "error": "AssertionError: expected [ '/addresses/bulk-delete: DELETE', '/addresses/carts/{cartId}: PATCH', '/addresses/customers/{addressId}: GET', '/addresses/customers/{addressId}: PATCH', '/addresses/customers: POST', '/addresses/manufacturers/{addressId}: GET', '/addresses/manufacturers/{addressId}: PATCH', '/addresses/manufacturers: POST', '/addresses/orders/{orderId}: PATCH', '/addresses/{addressId}: …",
+          "file": "campaigns/functional/API/02_checkEndpoints.ts",
+          "line": 673
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check endpoints\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 62,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-18T18:41:45Z",
+      "completed_at": "2026-12-18T18:50:29Z",
+      "duration_s": 524,
+      "failure_kind": "test",
+      "job_id": 155370413860,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155370413860",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders : Bulk open on new tab > Open on new tab by bulk actions",
+          "title": "should check the first opened order page",
+          "error": "AssertionError: expected 'account_box Mrs. Reba Kreiger View details Customer' to include 'Ethel'",
+          "file": "campaigns/functional/BO/02_orders/01_orders/06_bulkOpenInNewTab.ts",
+          "line": 125
+        }
+      ],
+      "test_counts": {
+        "passing": 126,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-18T18:51:40Z",
+      "completed_at": "2026-12-18T19:01:31Z",
+      "duration_s": 591,
+      "failure_kind": "test",
+      "job_id": 155376679893,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155376679893",
+      "failing_tests": [
+        {
+          "suite": "API : Check endpoints > Check endpoints",
+          "title": "should check endpoints",
+          "error": "AssertionError: expected [ '/addresses/bulk-delete: DELETE', '/addresses/carts/{cartId}: PATCH', '/addresses/customers/{addressId}: GET', '/addresses/customers/{addressId}: PATCH', '/addresses/customers: POST', '/addresses/manufacturers/{addressId}: GET', '/addresses/manufacturers/{addressId}: PATCH', '/addresses/manufacturers: POST', '/addresses/orders/{orderId}: PATCH', '/addresses/{addressId}: …",
+          "file": "campaigns/functional/API/02_checkEndpoints.ts",
+          "line": 673
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check endpoints\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 62,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T18:51:38Z",
+      "completed_at": "2026-12-18T19:02:06Z",
+      "duration_s": 628,
+      "failure_kind": "none",
+      "job_id": 155376680086,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155376680086"
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-18T19:02:53Z",
+      "completed_at": "2026-12-18T19:12:44Z",
+      "duration_s": 591,
+      "failure_kind": "test",
+      "job_id": 155383689347,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155383689347",
+      "failing_tests": [
+        {
+          "suite": "API : Check endpoints > Check endpoints",
+          "title": "should check endpoints",
+          "error": "AssertionError: expected [ '/addresses/bulk-delete: DELETE', '/addresses/carts/{cartId}: PATCH', '/addresses/customers/{addressId}: GET', '/addresses/customers/{addressId}: PATCH', '/addresses/customers: POST', '/addresses/manufacturers/{addressId}: GET', '/addresses/manufacturers/{addressId}: PATCH', '/addresses/manufacturers: POST', '/addresses/orders/{orderId}: PATCH', '/addresses/{addressId}: …",
+          "file": "campaigns/functional/API/02_checkEndpoints.ts",
+          "line": 673
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check endpoints\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 62,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-18T19:13:24Z",
+      "completed_at": "2026-12-18T19:23:41Z",
+      "duration_s": 617,
+      "failure_kind": "test",
+      "job_id": 155390364853,
+      "job_url": "https://github.com/jolelievre/PrestaShop/actions/runs/50347838982/job/155390364853",
+      "failing_tests": [
+        {
+          "suite": "API : Check endpoints > Check endpoints",
+          "title": "should check endpoints",
+          "error": "AssertionError: expected [ '/addresses/bulk-delete: DELETE', '/addresses/carts/{cartId}: PATCH', '/addresses/customers/{addressId}: GET', '/addresses/customers/{addressId}: PATCH', '/addresses/customers: POST', '/addresses/manufacturers/{addressId}: GET', '/addresses/manufacturers/{addressId}: PATCH', '/addresses/manufacturers: POST', '/addresses/orders/{orderId}: PATCH', '/addresses/{addressId}: …",
+          "file": "campaigns/functional/API/02_checkEndpoints.ts",
+          "line": 673
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check endpoints\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 62,
+        "failing": 2,
+        "pending": 0
+      }
+    }
+  ]
+}

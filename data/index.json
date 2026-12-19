@@ -13684,8 +13684,123 @@
       "run_attempt": 7,
       "status": "completed",
       "updated_at": "2026-10-14T04:42:34Z"
+    },
+    "Codencode/PrestaShop#50385895308": {
+      "run_attempt": 6,
+      "status": "completed",
+      "updated_at": "2026-12-19T00:16:40Z"
+    },
+    "jolelievre/PrestaShop#50347838982": {
+      "run_attempt": 6,
+      "status": "completed",
+      "updated_at": "2026-12-18T19:23:52Z"
+    },
+    "wiktor-fornalczyk-bb/ga.tests.ui.pr#50329563277": {
+      "run_attempt": 3,
+      "status": "completed",
+      "updated_at": "2026-12-18T17:43:52Z"
+    },
+    "alicjacichocka-bitbag/ga.tests.ui.pr#50323396568": {
+      "run_attempt": 2,
+      "status": "completed",
+      "updated_at": "2026-12-18T17:05:32Z"
+    },
+    "jolelievre/PrestaShop#50309799300": {
+      "run_attempt": 2,
+      "status": "completed",
+      "updated_at": "2026-12-18T16:28:25Z"
+    },
+    "jolelievre/PrestaShop#50309503124": {
+      "run_attempt": 2,
+      "status": "completed",
+      "updated_at": "2026-12-18T15:32:07Z"
+    },
+    "30knees/PrestaShop#50307486926": {
+      "run_attempt": 2,
+      "status": "completed",
+      "updated_at": "2026-12-18T16:07:58Z"
+    },
+    "30knees/PrestaShop#50307481497": {
+      "run_attempt": 2,
+      "status": "completed",
+      "updated_at": "2026-12-18T15:27:33Z"
+    },
+    "WaynetPS/PrestaShop#50302840690": {
+      "run_attempt": 3,
+      "status": "completed",
+      "updated_at": "2026-12-18T14:58:55Z"
+    },
+    "WaynetPS/PrestaShop#50300357698": {
+      "run_attempt": 2,
+      "status": "completed",
+      "updated_at": "2026-12-18T14:31:48Z"
+    },
+    "wiktor-fornalczyk-bb/ga.tests.ui.pr#50297332156": {
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-18T13:39:06Z"
+    },
+    "WaynetPS/ga.tests.ui.pr#50286960104": {
+      "run_attempt": 2,
+      "status": "completed",
+      "updated_at": "2026-12-18T13:28:51Z"
+    },
+    "WaynetPS/ga.tests.ui.pr#50286643246": {
+      "run_attempt": 6,
+      "status": "completed",
+      "updated_at": "2026-12-18T13:53:58Z"
+    },
+    "M0rgan01/PrestaShop#50279308720": {
+      "run_attempt": 3,
+      "status": "completed",
+      "updated_at": "2026-12-18T13:31:32Z"
+    },
+    "M0rgan01/PrestaShop#50279305375": {
+      "run_attempt": 2,
+      "status": "completed",
+      "updated_at": "2026-12-18T12:21:29Z"
+    },
+    "M0rgan01/PrestaShop#50275457033": {
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-18T12:09:35Z"
+    },
+    "alicjacichocka-bitbag/ga.tests.ui.pr#50275249800": {
+      "run_attempt": 3,
+      "status": "completed",
+      "updated_at": "2026-12-18T14:42:04Z"
+    },
+    "alicjacichocka-bitbag/ga.tests.ui.pr#50268971395": {
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-18T10:38:40Z"
+    },
+    "wiktor-fornalczyk-bb/ga.tests.ui.pr#50264074050": {
+      "run_attempt": 2,
+      "status": "completed",
+      "updated_at": "2026-12-18T10:38:37Z"
+    },
+    "pbalcerzak/PrestaShop#50259649341": {
+      "run_attempt": 2,
+      "status": "completed",
+      "updated_at": "2026-12-18T10:28:11Z"
+    },
+    "Hlavtox/ga.tests.ui.pr#50258114251": {
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-18T11:16:24Z"
+    },
+    "Hlavtox/ga.tests.ui.pr#50257589349": {
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-18T10:07:37Z"
+    },
+    "alicjacichocka-bitbag/ga.tests.ui.pr#50248327696": {
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-18T08:44:08Z"
     }
   },
   "pr_cache": {},
-  "updated_at": "2026-12-18T05:58:05.016Z"
+  "updated_at": "2026-12-19T05:31:46.448Z"
 }

@@ -1,0 +1,902 @@
+{
+  "repo": "M0rgan01/PrestaShop",
+  "owner": "M0rgan01",
+  "run_id": 50279308720,
+  "run_number": 7,
+  "run_attempt": 3,
+  "workflow": "ui_tests.yml",
+  "status": "completed",
+  "conclusion": "success",
+  "created_at": "2026-12-18T10:47:26Z",
+  "updated_at": "2026-12-18T13:31:32Z",
+  "html_url": "https://github.com/M0rgan01/PrestaShop/actions/runs/50279308720",
+  "is_security": false,
+  "aborted": false,
+  "final": true,
+  "pr_number": 43434,
+  "db": "mariadb",
+  "branch_key": "9.2.x",
+  "branch_key_source": "resolved-log",
+  "base_branch": "9.2.x",
+  "ps_version": "9.2.3",
+  "raw_job_rows": 141,
+  "executions": [
+    {
+      "campaign": "audit",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T11:54:40Z",
+      "completed_at": "2026-12-18T12:12:32Z",
+      "duration_s": 1072,
+      "failure_kind": "none",
+      "job_id": 155083542702,
+      "job_url": "https://github.com/M0rgan01/PrestaShop/actions/runs/50279308720/job/155083542702"
+    },
+    {
+      "campaign": "cldr",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T12:08:40Z",
+      "completed_at": "2026-12-18T12:18:46Z",
+      "duration_s": 606,
+      "failure_kind": "none",
+      "job_id": 155083542732,
+      "job_url": "https://github.com/M0rgan01/PrestaShop/actions/runs/50279308720/job/155083542732"
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T11:43:19Z",
+      "completed_at": "2026-12-18T12:31:40Z",
+      "duration_s": 2901,
+      "failure_kind": "none",
+      "job_id": 155083542646,
+      "job_url": "https://github.com/M0rgan01/PrestaShop/actions/runs/50279308720/job/155083542646"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:01-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T11:43:10Z",
+      "completed_at": "2026-12-18T11:57:21Z",
+      "duration_s": 851,
+      "failure_kind": "none",
+      "job_id": 155083542821,
+      "job_url": "https://github.com/M0rgan01/PrestaShop/actions/runs/50279308720/job/155083542821"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:07-10",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T11:59:32Z",
+      "completed_at": "2026-12-18T12:16:53Z",
+      "duration_s": 1041,
+      "failure_kind": "none",
+      "job_id": 155083542807,
+      "job_url": "https://github.com/M0rgan01/PrestaShop/actions/runs/50279308720/job/155083542807"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:11-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T12:01:37Z",
+      "completed_at": "2026-12-18T12:09:40Z",
+      "duration_s": 483,
+      "failure_kind": "none",
+      "job_id": 155083542880,
+      "job_url": "https://github.com/M0rgan01/PrestaShop/actions/runs/50279308720/job/155083542880"
+    },
+    {
+      "campaign": "functional:BO:catalog:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T11:57:27Z",
+      "completed_at": "2026-12-18T12:20:29Z",
+      "duration_s": 1382,
+      "failure_kind": "none",
+      "job_id": 155083542716,
+      "job_url": "https://github.com/M0rgan01/PrestaShop/actions/runs/50279308720/job/155083542716"
+    },
+    {
+      "campaign": "functional:BO:catalog:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-18T11:41:22Z",
+      "completed_at": "2026-12-18T12:08:34Z",
+      "duration_s": 1632,
+      "failure_kind": "test",
+      "job_id": 155083542738,
+      "job_url": "https://github.com/M0rgan01/PrestaShop/actions/runs/50279308720/job/155083542738",
+      "failing_tests": [
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products with combinations but without available quantities > PRE-TEST: Import file 'products.csv'",
+          "title": "should go to next import file step",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products with combinations but without available quantities > PRE-TEST: Import file 'products.csv'",
+          "title": "should start import file",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/versions/develop/pages/BO/advancedParameters/import.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products with combinations but without available quantities > PRE-TEST: Import file 'products.csv'",
+          "title": "should check that the import is completed",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products with combinations but without available quantities > PRE-TEST: Import file 'products.csv'",
+          "title": "should close import progress modal",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products with combinations but without available quantities > Sort List of products with combinations but without available quantities in monitoring page",
+          "title": "should check that the number of imported products is greater than 10",
+          "error": "AssertionError: expected +0 to be at least 10",
+          "file": "campaigns/functional/BO/03_catalog/03_monitoring/sortPaginationAndBulkDelete/02_withCombinationsWithoutQuantities.ts",
+          "line": 97
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products with combinations but without available quantities > Sort List of products with combinations but without available quantities in monitoring page",
+          "title": "should sort by 'id_product' 'desc' and check result",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products with combinations but without available quantities > Sort List of products with combinations but without available quantities in monitoring page",
+          "title": "should sort by 'reference' 'desc' and check result",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products with combinations but without available quantities > Sort List of products with combinations but without available quantities in monitoring page",
+          "title": "should sort by 'reference' 'asc' and check result",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products with combinations but without available quantities > Sort List of products with combinations but without available quantities in monitoring page",
+          "title": "should sort by 'name' 'desc' and check result",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products with combinations but without available quantities > Sort List of products with combinations but without available quantities in monitoring page",
+          "title": "should sort by 'name' 'asc' and check result",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products with combinations but without available quantities > Sort List of products with combinations but without available quantities in monitoring page",
+          "title": "should sort by 'active' 'asc' and check result",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products with combinations but without available quantities > Sort List of products with combinations but without available quantities in monitoring page",
+          "title": "should sort by 'active' 'desc' and check result",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products with combinations but without available quantities > Sort List of products with combinations but without available quantities in monitoring page",
+          "title": "should sort by 'id_product' 'asc' and check result",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products with combinations but without available quantities > Pagination next and previous",
+          "title": "should change the items number to 10 per page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/03_monitoring/sortPaginationAndBulkDelete/02_withCombinationsWithoutQuantities.ts",
+          "line": 174
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products with combinations but without available quantities > Pagination next and previous",
+          "title": "should click on next",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/03_monitoring/sortPaginationAndBulkDelete/02_withCombinationsWithoutQuantities.ts",
+          "line": 181
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products with combinations but without available quantities > Pagination next and previous",
+          "title": "should click on previous",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/03_monitoring/sortPaginationAndBulkDelete/02_withCombinationsWithoutQuantities.ts",
+          "line": 188
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products with combinations but without available quantities > Pagination next and previous",
+          "title": "should change the items number to 20 per page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/03_monitoring/sortPaginationAndBulkDelete/02_withCombinationsWithoutQuantities.ts",
+          "line": 195
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products with combinations but without available quantities > POST-TEST: Bulk delete products from 'no_qty_product_with_combination' table",
+          "title": "should bulk delete elements on table",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        }
+      ],
+      "test_counts": {
+        "passing": 611,
+        "failing": 18,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:catalog:05-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T11:58:56Z",
+      "completed_at": "2026-12-18T12:07:39Z",
+      "duration_s": 523,
+      "failure_kind": "none",
+      "job_id": 155083542715,
+      "job_url": "https://github.com/M0rgan01/PrestaShop/actions/runs/50279308720/job/155083542715"
+    },
+    {
+      "campaign": "functional:BO:catalog:07-08",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T11:47:17Z",
+      "completed_at": "2026-12-18T12:36:58Z",
+      "duration_s": 2981,
+      "failure_kind": "none",
+      "job_id": 155083542703,
+      "job_url": "https://github.com/M0rgan01/PrestaShop/actions/runs/50279308720/job/155083542703"
+    },
+    {
+      "campaign": "functional:BO:community",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T11:51:25Z",
+      "completed_at": "2026-12-18T11:59:04Z",
+      "duration_s": 459,
+      "failure_kind": "none",
+      "job_id": 155083542753,
+      "job_url": "https://github.com/M0rgan01/PrestaShop/actions/runs/50279308720/job/155083542753"
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T11:32:22Z",
+      "completed_at": "2026-12-18T11:43:05Z",
+      "duration_s": 643,
+      "failure_kind": "none",
+      "job_id": 155083542677,
+      "job_url": "https://github.com/M0rgan01/PrestaShop/actions/runs/50279308720/job/155083542677"
+    },
+    {
+      "campaign": "functional:BO:customer:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T11:51:08Z",
+      "completed_at": "2026-12-18T12:03:20Z",
+      "duration_s": 732,
+      "failure_kind": "none",
+      "job_id": 155083542730,
+      "job_url": "https://github.com/M0rgan01/PrestaShop/actions/runs/50279308720/job/155083542730"
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T12:08:52Z",
+      "completed_at": "2026-12-18T12:22:25Z",
+      "duration_s": 813,
+      "failure_kind": "none",
+      "job_id": 155083542936,
+      "job_url": "https://github.com/M0rgan01/PrestaShop/actions/runs/50279308720/job/155083542936"
+    },
+    {
+      "campaign": "functional:BO:dashboard",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T11:36:10Z",
+      "completed_at": "2026-12-18T11:43:13Z",
+      "duration_s": 423,
+      "failure_kind": "none",
+      "job_id": 155083542758,
+      "job_url": "https://github.com/M0rgan01/PrestaShop/actions/runs/50279308720/job/155083542758"
+    },
+    {
+      "campaign": "functional:BO:design",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T11:37:30Z",
+      "completed_at": "2026-12-18T11:58:51Z",
+      "duration_s": 1281,
+      "failure_kind": "none",
+      "job_id": 155083542689,
+      "job_url": "https://github.com/M0rgan01/PrestaShop/actions/runs/50279308720/job/155083542689"
+    },
+    {
+      "campaign": "functional:BO:header",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T12:01:28Z",
+      "completed_at": "2026-12-18T12:24:39Z",
+      "duration_s": 1391,
+      "failure_kind": "none",
+      "job_id": 155083542810,
+      "job_url": "https://github.com/M0rgan01/PrestaShop/actions/runs/50279308720/job/155083542810"
+    },
+    {
+      "campaign": "functional:BO:international:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T11:47:27Z",
+      "completed_at": "2026-12-18T12:01:21Z",
+      "duration_s": 834,
+      "failure_kind": "none",
+      "job_id": 155083542688,
+      "job_url": "https://github.com/M0rgan01/PrestaShop/actions/runs/50279308720/job/155083542688"
+    },
+    {
+      "campaign": "functional:BO:international:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T11:38:03Z",
+      "completed_at": "2026-12-18T11:48:50Z",
+      "duration_s": 647,
+      "failure_kind": "none",
+      "job_id": 155083542755,
+      "job_url": "https://github.com/M0rgan01/PrestaShop/actions/runs/50279308720/job/155083542755"
+    },
+    {
+      "campaign": "functional:BO:international:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T11:51:08Z",
+      "completed_at": "2026-12-18T12:02:55Z",
+      "duration_s": 707,
+      "failure_kind": "none",
+      "job_id": 155083542826,
+      "job_url": "https://github.com/M0rgan01/PrestaShop/actions/runs/50279308720/job/155083542826"
+    },
+    {
+      "campaign": "functional:BO:login",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T12:04:41Z",
+      "completed_at": "2026-12-18T12:11:31Z",
+      "duration_s": 410,
+      "failure_kind": "none",
+      "job_id": 155083543235,
+      "job_url": "https://github.com/M0rgan01/PrestaShop/actions/runs/50279308720/job/155083543235"
+    },
+    {
+      "campaign": "functional:BO:modules",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T11:36:52Z",
+      "completed_at": "2026-12-18T11:47:11Z",
+      "duration_s": 619,
+      "failure_kind": "none",
+      "job_id": 155083542769,
+      "job_url": "https://github.com/M0rgan01/PrestaShop/actions/runs/50279308720/job/155083542769"
+    },
+    {
+      "campaign": "functional:BO:orders:01-create-orders",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T11:52:26Z",
+      "completed_at": "2026-12-18T12:08:47Z",
+      "duration_s": 981,
+      "failure_kind": "none",
+      "job_id": 155083542662,
+      "job_url": "https://github.com/M0rgan01/PrestaShop/actions/runs/50279308720/job/155083542662"
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T12:03:00Z",
+      "completed_at": "2026-12-18T12:24:06Z",
+      "duration_s": 1266,
+      "failure_kind": "none",
+      "job_id": 155083542696,
+      "job_url": "https://github.com/M0rgan01/PrestaShop/actions/runs/50279308720/job/155083542696"
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T12:07:46Z",
+      "completed_at": "2026-12-18T12:21:09Z",
+      "duration_s": 803,
+      "failure_kind": "none",
+      "job_id": 155083542632,
+      "job_url": "https://github.com/M0rgan01/PrestaShop/actions/runs/50279308720/job/155083542632"
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T11:48:31Z",
+      "completed_at": "2026-12-18T11:59:26Z",
+      "duration_s": 655,
+      "failure_kind": "none",
+      "job_id": 155083542737,
+      "job_url": "https://github.com/M0rgan01/PrestaShop/actions/runs/50279308720/job/155083542737"
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T11:34:50Z",
+      "completed_at": "2026-12-18T11:54:38Z",
+      "duration_s": 1188,
+      "failure_kind": "none",
+      "job_id": 155083542642,
+      "job_url": "https://github.com/M0rgan01/PrestaShop/actions/runs/50279308720/job/155083542642"
+    },
+    {
+      "campaign": "functional:BO:payment",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T11:30:54Z",
+      "completed_at": "2026-12-18T11:41:16Z",
+      "duration_s": 622,
+      "failure_kind": "none",
+      "job_id": 155083542681,
+      "job_url": "https://github.com/M0rgan01/PrestaShop/actions/runs/50279308720/job/155083542681"
+    },
+    {
+      "campaign": "functional:BO:shipping",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T11:35:37Z",
+      "completed_at": "2026-12-18T11:51:46Z",
+      "duration_s": 969,
+      "failure_kind": "none",
+      "job_id": 155083542804,
+      "job_url": "https://github.com/M0rgan01/PrestaShop/actions/runs/50279308720/job/155083542804"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T11:33:35Z",
+      "completed_at": "2026-12-18T11:51:02Z",
+      "duration_s": 1047,
+      "failure_kind": "none",
+      "job_id": 155083542729,
+      "job_url": "https://github.com/M0rgan01/PrestaShop/actions/runs/50279308720/job/155083542729"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T11:38:19Z",
+      "completed_at": "2026-12-18T11:56:01Z",
+      "duration_s": 1062,
+      "failure_kind": "none",
+      "job_id": 155083542725,
+      "job_url": "https://github.com/M0rgan01/PrestaShop/actions/runs/50279308720/job/155083542725"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:05-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T11:49:08Z",
+      "completed_at": "2026-12-18T12:08:08Z",
+      "duration_s": 1140,
+      "failure_kind": "none",
+      "job_id": 155083542775,
+      "job_url": "https://github.com/M0rgan01/PrestaShop/actions/runs/50279308720/job/155083542775"
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T12:05:46Z",
+      "completed_at": "2026-12-18T12:29:46Z",
+      "duration_s": 1440,
+      "failure_kind": "none",
+      "job_id": 155083542861,
+      "job_url": "https://github.com/M0rgan01/PrestaShop/actions/runs/50279308720/job/155083542861"
+    },
+    {
+      "campaign": "functional:FO:classic:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T11:53:19Z",
+      "completed_at": "2026-12-18T12:10:12Z",
+      "duration_s": 1013,
+      "failure_kind": "none",
+      "job_id": 155083542838,
+      "job_url": "https://github.com/M0rgan01/PrestaShop/actions/runs/50279308720/job/155083542838"
+    },
+    {
+      "campaign": "functional:FO:classic:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T12:00:36Z",
+      "completed_at": "2026-12-18T12:43:58Z",
+      "duration_s": 2602,
+      "failure_kind": "none",
+      "job_id": 155083542842,
+      "job_url": "https://github.com/M0rgan01/PrestaShop/actions/runs/50279308720/job/155083542842"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T11:37:14Z",
+      "completed_at": "2026-12-18T11:53:13Z",
+      "duration_s": 959,
+      "failure_kind": "none",
+      "job_id": 155083542828,
+      "job_url": "https://github.com/M0rgan01/PrestaShop/actions/runs/50279308720/job/155083542828"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T11:51:28Z",
+      "completed_at": "2026-12-18T12:00:14Z",
+      "duration_s": 526,
+      "failure_kind": "none",
+      "job_id": 155083542792,
+      "job_url": "https://github.com/M0rgan01/PrestaShop/actions/runs/50279308720/job/155083542792"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T11:42:23Z",
+      "completed_at": "2026-12-18T12:09:24Z",
+      "duration_s": 1621,
+      "failure_kind": "none",
+      "job_id": 155083542762,
+      "job_url": "https://github.com/M0rgan01/PrestaShop/actions/runs/50279308720/job/155083542762"
+    },
+    {
+      "campaign": "functional:WS",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T12:08:14Z",
+      "completed_at": "2026-12-18T12:19:20Z",
+      "duration_s": 666,
+      "failure_kind": "none",
+      "job_id": 155083542916,
+      "job_url": "https://github.com/M0rgan01/PrestaShop/actions/runs/50279308720/job/155083542916"
+    },
+    {
+      "campaign": "modules:01-09",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T11:59:11Z",
+      "completed_at": "2026-12-18T12:15:58Z",
+      "duration_s": 1007,
+      "failure_kind": "none",
+      "job_id": 155083542768,
+      "job_url": "https://github.com/M0rgan01/PrestaShop/actions/runs/50279308720/job/155083542768"
+    },
+    {
+      "campaign": "modules:10-19",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T11:51:48Z",
+      "completed_at": "2026-12-18T12:01:30Z",
+      "duration_s": 582,
+      "failure_kind": "none",
+      "job_id": 155083542839,
+      "job_url": "https://github.com/M0rgan01/PrestaShop/actions/runs/50279308720/job/155083542839"
+    },
+    {
+      "campaign": "modules:20-29",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T11:50:41Z",
+      "completed_at": "2026-12-18T12:13:53Z",
+      "duration_s": 1392,
+      "failure_kind": "none",
+      "job_id": 155083542812,
+      "job_url": "https://github.com/M0rgan01/PrestaShop/actions/runs/50279308720/job/155083542812"
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T11:31:03Z",
+      "completed_at": "2026-12-18T11:42:18Z",
+      "duration_s": 675,
+      "failure_kind": "none",
+      "job_id": 155083542866,
+      "job_url": "https://github.com/M0rgan01/PrestaShop/actions/runs/50279308720/job/155083542866"
+    },
+    {
+      "campaign": "regression",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T11:56:08Z",
+      "completed_at": "2026-12-18T12:04:35Z",
+      "duration_s": 507,
+      "failure_kind": "none",
+      "job_id": 155083542740,
+      "job_url": "https://github.com/M0rgan01/PrestaShop/actions/runs/50279308720/job/155083542740"
+    },
+    {
+      "campaign": "sanity",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T12:03:26Z",
+      "completed_at": "2026-12-18T12:13:08Z",
+      "duration_s": 582,
+      "failure_kind": "none",
+      "job_id": 155083542950,
+      "job_url": "https://github.com/M0rgan01/PrestaShop/actions/runs/50279308720/job/155083542950"
+    },
+    {
+      "campaign": "functional:BO:catalog:03-04",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-18T12:44:34Z",
+      "completed_at": "2026-12-18T13:10:58Z",
+      "duration_s": 1584,
+      "failure_kind": "test",
+      "job_id": 155144163388,
+      "job_url": "https://github.com/M0rgan01/PrestaShop/actions/runs/50279308720/job/155144163388",
+      "failing_tests": [
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products with combinations but without available quantities > PRE-TEST: Import file 'products.csv'",
+          "title": "should go to next import file step",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products with combinations but without available quantities > PRE-TEST: Import file 'products.csv'",
+          "title": "should start import file",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/versions/develop/pages/BO/advancedParameters/import.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products with combinations but without available quantities > PRE-TEST: Import file 'products.csv'",
+          "title": "should check that the import is completed",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products with combinations but without available quantities > PRE-TEST: Import file 'products.csv'",
+          "title": "should close import progress modal",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products with combinations but without available quantities > Sort List of products with combinations but without available quantities in monitoring page",
+          "title": "should check that the number of imported products is greater than 10",
+          "error": "AssertionError: expected +0 to be at least 10",
+          "file": "campaigns/functional/BO/03_catalog/03_monitoring/sortPaginationAndBulkDelete/02_withCombinationsWithoutQuantities.ts",
+          "line": 97
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products with combinations but without available quantities > Sort List of products with combinations but without available quantities in monitoring page",
+          "title": "should sort by 'id_product' 'desc' and check result",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products with combinations but without available quantities > Sort List of products with combinations but without available quantities in monitoring page",
+          "title": "should sort by 'reference' 'desc' and check result",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products with combinations but without available quantities > Sort List of products with combinations but without available quantities in monitoring page",
+          "title": "should sort by 'reference' 'asc' and check result",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products with combinations but without available quantities > Sort List of products with combinations but without available quantities in monitoring page",
+          "title": "should sort by 'name' 'desc' and check result",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products with combinations but without available quantities > Sort List of products with combinations but without available quantities in monitoring page",
+          "title": "should sort by 'name' 'asc' and check result",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products with combinations but without available quantities > Sort List of products with combinations but without available quantities in monitoring page",
+          "title": "should sort by 'active' 'asc' and check result",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products with combinations but without available quantities > Sort List of products with combinations but without available quantities in monitoring page",
+          "title": "should sort by 'active' 'desc' and check result",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products with combinations but without available quantities > Sort List of products with combinations but without available quantities in monitoring page",
+          "title": "should sort by 'id_product' 'asc' and check result",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products with combinations but without available quantities > Pagination next and previous",
+          "title": "should change the items number to 10 per page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/03_monitoring/sortPaginationAndBulkDelete/02_withCombinationsWithoutQuantities.ts",
+          "line": 174
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products with combinations but without available quantities > Pagination next and previous",
+          "title": "should click on next",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/03_monitoring/sortPaginationAndBulkDelete/02_withCombinationsWithoutQuantities.ts",
+          "line": 181
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products with combinations but without available quantities > Pagination next and previous",
+          "title": "should click on previous",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/03_monitoring/sortPaginationAndBulkDelete/02_withCombinationsWithoutQuantities.ts",
+          "line": 188
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products with combinations but without available quantities > Pagination next and previous",
+          "title": "should change the items number to 20 per page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/03_monitoring/sortPaginationAndBulkDelete/02_withCombinationsWithoutQuantities.ts",
+          "line": 195
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products with combinations but without available quantities > POST-TEST: Bulk delete products from 'no_qty_product_with_combination' table",
+          "title": "should bulk delete elements on table",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        }
+      ],
+      "test_counts": {
+        "passing": 611,
+        "failing": 18,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:catalog:03-04",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T13:11:42Z",
+      "completed_at": "2026-12-18T13:31:26Z",
+      "duration_s": 1184,
+      "failure_kind": "none",
+      "job_id": 155159145967,
+      "job_url": "https://github.com/M0rgan01/PrestaShop/actions/runs/50279308720/job/155159145967"
+    }
+  ]
+}

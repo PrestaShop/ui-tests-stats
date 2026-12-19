@@ -1,0 +1,934 @@
+{
+  "repo": "Codencode/PrestaShop",
+  "owner": "Codencode",
+  "run_id": 50385895308,
+  "run_number": 2,
+  "run_attempt": 6,
+  "workflow": "ui_tests.yml",
+  "status": "completed",
+  "conclusion": "cancelled",
+  "created_at": "2026-12-18T20:51:38Z",
+  "updated_at": "2026-12-19T00:16:40Z",
+  "html_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308",
+  "is_security": false,
+  "aborted": false,
+  "final": true,
+  "pr_number": 43995,
+  "db": "mysql",
+  "branch_key": "9.2.x",
+  "branch_key_source": "resolved-log",
+  "base_branch": "9.2.x",
+  "ps_version": "9.2.3",
+  "raw_job_rows": 281,
+  "executions": [
+    {
+      "campaign": "audit",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T20:52:38Z",
+      "completed_at": "2026-12-18T21:11:55Z",
+      "duration_s": 1157,
+      "failure_kind": "none",
+      "job_id": 155451274410,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155451274410"
+    },
+    {
+      "campaign": "cldr",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T20:52:49Z",
+      "completed_at": "2026-12-18T21:00:57Z",
+      "duration_s": 488,
+      "failure_kind": "none",
+      "job_id": 155451274321,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155451274321"
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T20:52:37Z",
+      "completed_at": "2026-12-18T21:38:06Z",
+      "duration_s": 2729,
+      "failure_kind": "none",
+      "job_id": 155451274474,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155451274474"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:01-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T21:14:58Z",
+      "completed_at": "2026-12-18T21:30:27Z",
+      "duration_s": 929,
+      "failure_kind": "none",
+      "job_id": 155451274984,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155451274984"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:07-10",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T21:06:26Z",
+      "completed_at": "2026-12-18T21:25:14Z",
+      "duration_s": 1128,
+      "failure_kind": "none",
+      "job_id": 155451274910,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155451274910"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:11-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T21:04:02Z",
+      "completed_at": "2026-12-18T21:12:07Z",
+      "duration_s": 485,
+      "failure_kind": "none",
+      "job_id": 155451274876,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155451274876"
+    },
+    {
+      "campaign": "functional:BO:catalog:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T21:01:46Z",
+      "completed_at": "2026-12-18T21:27:48Z",
+      "duration_s": 1562,
+      "failure_kind": "none",
+      "job_id": 155451274489,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155451274489"
+    },
+    {
+      "campaign": "functional:BO:catalog:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T20:58:51Z",
+      "completed_at": "2026-12-18T21:17:24Z",
+      "duration_s": 1113,
+      "failure_kind": "none",
+      "job_id": 155451274389,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155451274389"
+    },
+    {
+      "campaign": "functional:BO:catalog:05-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T20:52:39Z",
+      "completed_at": "2026-12-18T21:04:48Z",
+      "duration_s": 729,
+      "failure_kind": "none",
+      "job_id": 155451274339,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155451274339"
+    },
+    {
+      "campaign": "functional:BO:catalog:07-08",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-18T20:52:45Z",
+      "completed_at": "2026-12-18T21:04:15Z",
+      "duration_s": 690,
+      "failure_kind": "test",
+      "job_id": 155451274404,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155451274404",
+      "failing_tests": [
+        {
+          "suite": "BO - Catalog - Cart rules : Country selection > FO : Check the created cart rule",
+          "title": "should remove the discount",
+          "error": "The discount is not removed",
+          "file": "campaigns/functional/BO/03_catalog/07_discounts/01_cartRules/01_CRUDCartRule/02_conditions/07_countrySelection.ts",
+          "line": 260
+        }
+      ],
+      "test_counts": {
+        "passing": 237,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:community",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T21:10:22Z",
+      "completed_at": "2026-12-18T21:15:57Z",
+      "duration_s": 335,
+      "failure_kind": "none",
+      "job_id": 155451274974,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155451274974"
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T20:52:39Z",
+      "completed_at": "2026-12-18T21:06:18Z",
+      "duration_s": 819,
+      "failure_kind": "none",
+      "job_id": 155451274322,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155451274322"
+    },
+    {
+      "campaign": "functional:BO:customer:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T20:52:53Z",
+      "completed_at": "2026-12-18T21:03:59Z",
+      "duration_s": 666,
+      "failure_kind": "none",
+      "job_id": 155451274400,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155451274400"
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T20:52:38Z",
+      "completed_at": "2026-12-18T21:08:30Z",
+      "duration_s": 952,
+      "failure_kind": "none",
+      "job_id": 155451274398,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155451274398"
+    },
+    {
+      "campaign": "functional:BO:dashboard",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T21:04:22Z",
+      "completed_at": "2026-12-18T21:13:21Z",
+      "duration_s": 539,
+      "failure_kind": "none",
+      "job_id": 155451274625,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155451274625"
+    },
+    {
+      "campaign": "functional:BO:design",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T21:16:37Z",
+      "completed_at": "2026-12-18T21:34:46Z",
+      "duration_s": 1089,
+      "failure_kind": "none",
+      "job_id": 155451274874,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155451274874"
+    },
+    {
+      "campaign": "functional:BO:header",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T21:12:02Z",
+      "completed_at": "2026-12-18T21:35:53Z",
+      "duration_s": 1431,
+      "failure_kind": "none",
+      "job_id": 155451274978,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155451274978"
+    },
+    {
+      "campaign": "functional:BO:international:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T20:52:37Z",
+      "completed_at": "2026-12-18T21:05:40Z",
+      "duration_s": 783,
+      "failure_kind": "none",
+      "job_id": 155451274505,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155451274505"
+    },
+    {
+      "campaign": "functional:BO:international:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T20:52:39Z",
+      "completed_at": "2026-12-18T21:05:15Z",
+      "duration_s": 756,
+      "failure_kind": "none",
+      "job_id": 155451274560,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155451274560"
+    },
+    {
+      "campaign": "functional:BO:international:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T20:52:39Z",
+      "completed_at": "2026-12-18T21:05:05Z",
+      "duration_s": 746,
+      "failure_kind": "none",
+      "job_id": 155451274381,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155451274381"
+    },
+    {
+      "campaign": "functional:BO:login",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T20:52:46Z",
+      "completed_at": "2026-12-18T20:58:28Z",
+      "duration_s": 342,
+      "failure_kind": "none",
+      "job_id": 155451274369,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155451274369"
+    },
+    {
+      "campaign": "functional:BO:modules",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T20:52:37Z",
+      "completed_at": "2026-12-18T21:01:39Z",
+      "duration_s": 542,
+      "failure_kind": "none",
+      "job_id": 155451274378,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155451274378"
+    },
+    {
+      "campaign": "functional:BO:orders:01-create-orders",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T20:52:38Z",
+      "completed_at": "2026-12-18T21:10:38Z",
+      "duration_s": 1080,
+      "failure_kind": "none",
+      "job_id": 155451274632,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155451274632"
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T20:52:39Z",
+      "completed_at": "2026-12-18T21:18:56Z",
+      "duration_s": 1577,
+      "failure_kind": "none",
+      "job_id": 155451274409,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155451274409"
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-18T21:01:05Z",
+      "completed_at": "2026-12-18T21:10:15Z",
+      "duration_s": 550,
+      "failure_kind": "test",
+      "job_id": 155451274529,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155451274529",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders : Bulk open on new tab > Open on new tab by bulk actions",
+          "title": "should check the first opened order page",
+          "error": "AssertionError: expected 'account_box Mrs. Vena Funk View details Customer' to include 'Marilou'",
+          "file": "campaigns/functional/BO/02_orders/01_orders/06_bulkOpenInNewTab.ts",
+          "line": 125
+        }
+      ],
+      "test_counts": {
+        "passing": 126,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T20:52:34Z",
+      "completed_at": "2026-12-18T21:04:14Z",
+      "duration_s": 700,
+      "failure_kind": "none",
+      "job_id": 155451274301,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155451274301"
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T20:52:39Z",
+      "completed_at": "2026-12-18T21:18:44Z",
+      "duration_s": 1565,
+      "failure_kind": "none",
+      "job_id": 155451274357,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155451274357"
+    },
+    {
+      "campaign": "functional:BO:payment",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T20:52:38Z",
+      "completed_at": "2026-12-18T21:03:51Z",
+      "duration_s": 673,
+      "failure_kind": "none",
+      "job_id": 155451274424,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155451274424"
+    },
+    {
+      "campaign": "functional:BO:shipping",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T20:52:39Z",
+      "completed_at": "2026-12-18T21:13:16Z",
+      "duration_s": 1237,
+      "failure_kind": "none",
+      "job_id": 155451274458,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155451274458"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T21:03:58Z",
+      "completed_at": "2026-12-18T21:25:52Z",
+      "duration_s": 1314,
+      "failure_kind": "none",
+      "job_id": 155451274914,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155451274914"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T21:05:11Z",
+      "completed_at": "2026-12-18T21:23:37Z",
+      "duration_s": 1106,
+      "failure_kind": "none",
+      "job_id": 155451274897,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155451274897"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:05-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T20:52:37Z",
+      "completed_at": "2026-12-18T21:11:37Z",
+      "duration_s": 1140,
+      "failure_kind": "none",
+      "job_id": 155451274754,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155451274754"
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T21:05:48Z",
+      "completed_at": "2026-12-18T21:43:32Z",
+      "duration_s": 2264,
+      "failure_kind": "none",
+      "job_id": 155451274922,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155451274922"
+    },
+    {
+      "campaign": "functional:FO:classic:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T21:10:45Z",
+      "completed_at": "2026-12-18T21:26:54Z",
+      "duration_s": 969,
+      "failure_kind": "none",
+      "job_id": 155451275054,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155451275054"
+    },
+    {
+      "campaign": "functional:FO:classic:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-18T21:17:32Z",
+      "completed_at": "2026-12-18T21:50:47Z",
+      "duration_s": 1995,
+      "failure_kind": "test",
+      "job_id": 155451275125,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155451275125",
+      "failing_tests": [
+        {
+          "suite": "FO - Cart : Change quantity > Change quantity",
+          "title": "should increase the product quantity by the touchspin up to 5",
+          "error": "AssertionError: expected 4 to equal 5",
+          "file": "campaigns/functional/FO/classic/10_cart/02_cart/01_changeQuantity.ts",
+          "line": 59
+        }
+      ],
+      "test_counts": {
+        "passing": 757,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T21:13:22Z",
+      "completed_at": "2026-12-18T21:34:50Z",
+      "duration_s": 1288,
+      "failure_kind": "none",
+      "job_id": 155451274946,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155451274946"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T21:12:13Z",
+      "completed_at": "2026-12-18T21:21:24Z",
+      "duration_s": 551,
+      "failure_kind": "none",
+      "job_id": 155451274998,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155451274998"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-18T21:04:22Z",
+      "completed_at": "2026-12-18T21:23:49Z",
+      "duration_s": 1167,
+      "failure_kind": "test",
+      "job_id": 155451274892,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155451274892",
+      "failing_tests": [
+        {
+          "suite": "FO - Cart : Change quantity > Change quantity",
+          "title": "should increase the product quantity by the touchSpin up to 5",
+          "error": "AssertionError: expected 4 to equal 5",
+          "file": "campaigns/functional/FO/hummingbird/10_cart/02_cart/01_changeQuantity.ts",
+          "line": 60
+        }
+      ],
+      "test_counts": {
+        "passing": 517,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:WS",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T21:04:55Z",
+      "completed_at": "2026-12-18T21:16:31Z",
+      "duration_s": 696,
+      "failure_kind": "none",
+      "job_id": 155451274859,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155451274859"
+    },
+    {
+      "campaign": "modules:01-09",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T21:08:37Z",
+      "completed_at": "2026-12-18T21:23:37Z",
+      "duration_s": 900,
+      "failure_kind": "none",
+      "job_id": 155451274907,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155451274907"
+    },
+    {
+      "campaign": "modules:10-19",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T21:18:51Z",
+      "completed_at": "2026-12-18T21:30:18Z",
+      "duration_s": 687,
+      "failure_kind": "none",
+      "job_id": 155451275907,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155451275907"
+    },
+    {
+      "campaign": "modules:20-29",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T21:16:04Z",
+      "completed_at": "2026-12-18T21:43:52Z",
+      "duration_s": 1668,
+      "failure_kind": "none",
+      "job_id": 155451274999,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155451274999"
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T21:13:29Z",
+      "completed_at": "2026-12-18T21:26:36Z",
+      "duration_s": 787,
+      "failure_kind": "none",
+      "job_id": 155451275007,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155451275007"
+    },
+    {
+      "campaign": "regression",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T21:12:00Z",
+      "completed_at": "2026-12-18T21:19:24Z",
+      "duration_s": 444,
+      "failure_kind": "none",
+      "job_id": 155451274945,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155451274945"
+    },
+    {
+      "campaign": "sanity",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T21:05:22Z",
+      "completed_at": "2026-12-18T21:14:52Z",
+      "duration_s": 570,
+      "failure_kind": "none",
+      "job_id": 155451274890,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155451274890"
+    },
+    {
+      "campaign": "functional:BO:catalog:07-08",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-18T21:51:20Z",
+      "completed_at": "2026-12-18T22:04:16Z",
+      "duration_s": 776,
+      "failure_kind": "test",
+      "job_id": 155485319008,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155485319008",
+      "failing_tests": [
+        {
+          "suite": "BO - Catalog - Cart rules : Country selection > FO : Check the created cart rule",
+          "title": "should remove the discount",
+          "error": "The discount is not removed",
+          "file": "campaigns/functional/BO/03_catalog/07_discounts/01_cartRules/01_CRUDCartRule/02_conditions/07_countrySelection.ts",
+          "line": 260
+        }
+      ],
+      "test_counts": {
+        "passing": 237,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T21:51:21Z",
+      "completed_at": "2026-12-18T22:07:26Z",
+      "duration_s": 965,
+      "failure_kind": "none",
+      "job_id": 155485319276,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155485319276"
+    },
+    {
+      "campaign": "functional:FO:classic:08-12",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-18T21:51:20Z",
+      "completed_at": "2026-12-18T22:20:52Z",
+      "duration_s": 1772,
+      "failure_kind": "test",
+      "job_id": 155485319114,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155485319114",
+      "failing_tests": [
+        {
+          "suite": "FO - Cart : Change quantity > Change quantity",
+          "title": "should increase the product quantity by the touchspin up to 5",
+          "error": "AssertionError: expected 4 to equal 5",
+          "file": "campaigns/functional/FO/classic/10_cart/02_cart/01_changeQuantity.ts",
+          "line": 59
+        }
+      ],
+      "test_counts": {
+        "passing": 757,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:hummingbird:08-12",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-18T21:51:20Z",
+      "completed_at": "2026-12-18T22:20:17Z",
+      "duration_s": 1737,
+      "failure_kind": "none",
+      "job_id": 155485319100,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155485319100"
+    },
+    {
+      "campaign": "functional:BO:catalog:07-08",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-18T22:22:02Z",
+      "completed_at": "2026-12-18T22:52:31Z",
+      "duration_s": 1829,
+      "failure_kind": "test",
+      "job_id": 155502322893,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155502322893",
+      "failing_tests": [
+        {
+          "suite": "BO - Catalog - Discounts : CRUD catalog price rules > CRUD catalog price rules > Percentage : Check updated catalog price rule in FO",
+          "title": "should change the quantity to 5",
+          "error": "AssertionError: expected 4 to equal 5",
+          "file": "campaigns/functional/BO/03_catalog/07_discounts/02_catalogPriceRules/01_CRUDCatalogPriceRule.ts",
+          "line": 289
+        }
+      ],
+      "test_counts": {
+        "passing": 745,
+        "failing": 1,
+        "pending": 27
+      }
+    },
+    {
+      "campaign": "functional:FO:classic:08-12",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-18T22:22:02Z",
+      "completed_at": "2026-12-18T22:54:12Z",
+      "duration_s": 1930,
+      "failure_kind": "test",
+      "job_id": 155502322666,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155502322666",
+      "failing_tests": [
+        {
+          "suite": "FO - Cart : Change quantity > Change quantity",
+          "title": "should increase the product quantity by the touchspin up to 5",
+          "error": "AssertionError: expected 4 to equal 5",
+          "file": "campaigns/functional/FO/classic/10_cart/02_cart/01_changeQuantity.ts",
+          "line": 59
+        }
+      ],
+      "test_counts": {
+        "passing": 757,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:catalog:07-08",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-18T22:55:12Z",
+      "completed_at": "2026-12-18T23:06:39Z",
+      "duration_s": 687,
+      "failure_kind": "test",
+      "job_id": 155519278009,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155519278009",
+      "failing_tests": [
+        {
+          "suite": "BO - Catalog - Cart rules : Country selection > FO : Check the created cart rule",
+          "title": "should remove the discount",
+          "error": "The discount is not removed",
+          "file": "campaigns/functional/BO/03_catalog/07_discounts/01_cartRules/01_CRUDCartRule/02_conditions/07_countrySelection.ts",
+          "line": 260
+        }
+      ],
+      "test_counts": {
+        "passing": 237,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:classic:08-12",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-18T22:55:01Z",
+      "completed_at": "2026-12-18T23:25:24Z",
+      "duration_s": 1823,
+      "failure_kind": "test",
+      "job_id": 155519277981,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155519277981",
+      "failing_tests": [
+        {
+          "suite": "FO - Cart : Change quantity > Change quantity",
+          "title": "should increase the product quantity by the touchspin up to 5",
+          "error": "AssertionError: expected 4 to equal 5",
+          "file": "campaigns/functional/FO/classic/10_cart/02_cart/01_changeQuantity.ts",
+          "line": 59
+        }
+      ],
+      "test_counts": {
+        "passing": 757,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:catalog:07-08",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-18T23:26:19Z",
+      "completed_at": "2026-12-18T23:40:29Z",
+      "duration_s": 850,
+      "failure_kind": "test",
+      "job_id": 155534436542,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155534436542",
+      "failing_tests": [
+        {
+          "suite": "BO - Catalog - Cart rules : Country selection > FO : Check the created cart rule",
+          "title": "should remove the discount",
+          "error": "The discount is not removed",
+          "file": "campaigns/functional/BO/03_catalog/07_discounts/01_cartRules/01_CRUDCartRule/02_conditions/07_countrySelection.ts",
+          "line": 260
+        }
+      ],
+      "test_counts": {
+        "passing": 237,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:classic:08-12",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-18T23:26:25Z",
+      "completed_at": "2026-12-18T23:53:07Z",
+      "duration_s": 1602,
+      "failure_kind": "test",
+      "job_id": 155534436435,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155534436435",
+      "failing_tests": [
+        {
+          "suite": "FO - Cart : Change quantity > Change quantity",
+          "title": "should increase the product quantity by the touchspin up to 5",
+          "error": "AssertionError: expected 4 to equal 5",
+          "file": "campaigns/functional/FO/classic/10_cart/02_cart/01_changeQuantity.ts",
+          "line": 59
+        }
+      ],
+      "test_counts": {
+        "passing": 757,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:catalog:07-08",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-18T23:54:03Z",
+      "completed_at": "2026-12-19T00:16:39Z",
+      "duration_s": 1356,
+      "failure_kind": "none",
+      "job_id": 155546767849,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155546767849"
+    },
+    {
+      "campaign": "functional:FO:classic:08-12",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "cancelled",
+      "started_at": "2026-12-18T23:53:48Z",
+      "completed_at": "2026-12-19T00:16:39Z",
+      "duration_s": 1371,
+      "failure_kind": "none",
+      "job_id": 155546767880,
+      "job_url": "https://github.com/Codencode/PrestaShop/actions/runs/50385895308/job/155546767880"
+    }
+  ]
+}
