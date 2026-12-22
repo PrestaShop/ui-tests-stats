@@ -18,6 +18,7 @@ import { aggregate } from './aggregate.js';
 import { cachingTransport } from './cache.js';
 import { collect, SOURCES, TEST_WORKFLOWS, type Source } from './collect.js';
 import { GitHub } from './github.js';
+import { readSourceFile } from './source-file.js';
 import { Store } from './store.js';
 
 const USAGE = `
@@ -26,9 +27,11 @@ Usage: node tools/stats/dist/run.js [options]
   --repo <owner/name>   Only this repository. Repeatable. Default: every root repo and its forks.
   --root <owner/name>   Only this root repo and its forks. Default: PrestaShop/ga.tests.ui.pr
                         and PrestaShop/PrestaShop
+  --source-file <path>  Collect the sources this JSON file describes, in place of the built-in ones
   --max-runs <n>        Cap on runs processed in this invocation. Default: 150
   --max-minutes <n>     Start no run after this many minutes. Default: no limit
   --data-dir <path>     Where run files live. Default: ./data
+  --extra-data-dir <p>  Run files of another collection, shown on the same site. Repeatable
   --out <path>          Where the site is generated. Default: ./site
   --csv <path>          Also write the flat one-row-per-execution CSV export there
   --no-logs             Skip log reads (faster, but the version of recent runs is less precise)
@@ -44,6 +47,8 @@ Usage: node tools/stats/dist/run.js [options]
 export interface Options {
   repos: string[];
   root: string | null;
+  sourceFile: string | null;
+  extraDataDirs: string[];
   maxRuns: number;
   maxMinutes: number | null;
   dataDir: string;
@@ -82,6 +87,8 @@ export function parseArgs(argv: string[]): Options {
   const options: Options = {
     repos: [],
     root: null,
+    sourceFile: null,
+    extraDataDirs: [],
     maxRuns: 150,
     maxMinutes: null,
     dataDir: './data',
@@ -108,6 +115,8 @@ export function parseArgs(argv: string[]): Options {
     switch (arg) {
       case '--repo': options.repos.push(next()); break;
       case '--root': options.root = next(); break;
+      case '--source-file': options.sourceFile = next(); break;
+      case '--extra-data-dir': options.extraDataDirs.push(next()); break;
       case '--max-runs': options.maxRuns = wholeNumber(next(), arg, 1); break;
       case '--max-minutes': options.maxMinutes = wholeNumber(next(), arg, 1); break;
       case '--data-dir': options.dataDir = next(); break;
@@ -124,6 +133,9 @@ export function parseArgs(argv: string[]): Options {
       case '--help': options.help = true; break;
       default: throw new Error(`Unknown option: ${arg}`);
     }
+  }
+  if (options.sourceFile !== null && options.root !== null) {
+    throw new Error('--root picks one of the built-in sources, it cannot be used with --source-file');
   }
   return options;
 }
@@ -162,7 +174,7 @@ async function main(): Promise<void> {
     const stats = await collect({
       github,
       store,
-      sources: sourcesFor(options.root),
+      sources: options.sourceFile === null ? sourcesFor(options.root) : await readSourceFile(options.sourceFile),
       repos: options.repos.length > 0 ? options.repos : undefined,
       maxRuns: options.maxRuns,
       timeBudgetMs: options.maxMinutes === null ? undefined : options.maxMinutes * 60_000,
@@ -232,6 +244,10 @@ async function main(): Promise<void> {
     // because failing the job there would throw away the runs that did succeed.
     if (stats.error) {
       fail(`the collection stopped on an error, progress was saved: ${stats.error}`);
+    } else if (stats.repos === 0 && stats.reposUnreadable + stats.reposErrored > 0) {
+      // A fork that cannot be read is expected. Nothing readable at all is a token that does
+      // not reach the repositories, and a green job would say it collected them.
+      fail('none of the repositories could be read: check what the token has access to');
     } else if (stats.runsQueued > 0 && stats.runsProcessed === 0 && !stats.rateLimited && !stats.outOfTime) {
       fail(`${stats.runsQueued} runs were queued and none could be processed`);
     }
@@ -240,6 +256,7 @@ async function main(): Promise<void> {
   if (options.aggregate) {
     await aggregate({
       dataDir: options.dataDir,
+      extraDataDirs: options.extraDataDirs,
       outDir: options.outDir,
       csvPath: options.csvPath,
       log,

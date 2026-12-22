@@ -600,3 +600,16 @@ test('an environment failure is not counted as a missing scenario', () => {
   assert.equal(stats.infraFailures, 1);
   assert.equal(stats.unattributed, 0, 'no log was missing, the campaign simply never started');
 });
+
+test('filters tell the open source core from an edition, and what started the run', () => {
+  const runs = [
+    run({ id: 1, branch: '9.2.x' }),
+    { ...run({ id: 2, branch: '9.2.x' }), edition: 'classic', event: 'schedule' },
+    { ...run({ id: 3, branch: '9.2.x' }), edition: 'classic', event: 'pull_request' },
+  ].map((r) => ({ ...r, executions: [exec('a', 1, 'success')] }));
+
+  assert.equal(filterRuns(runs, {}).length, 3, 'no filter keeps every run');
+  assert.deepEqual(filterRuns(runs, { edition: 'core' }).map((r) => r.run_id), [1]);
+  assert.deepEqual(filterRuns(runs, { edition: 'classic' }).map((r) => r.run_id), [2, 3]);
+  assert.deepEqual(filterRuns(runs, { edition: 'classic', event: 'schedule' }).map((r) => r.run_id), [2]);
+});

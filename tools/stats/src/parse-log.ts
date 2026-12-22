@@ -37,6 +37,8 @@ export interface ResolvedBlock {
   branchKeyIsVersion?: boolean;
   psVersion?: string;
   phpVersion?: string;
+  /** Printed by a workflow that has no database input to read it from. */
+  database?: string;
   nodeVersion?: string;
   rebaseOrMerge?: string;
   campaigns?: string[];
@@ -135,6 +137,7 @@ export function parseResolved(lines: string[]): ResolvedBlock | undefined {
   }
   if (fields.ps_version) out.psVersion = fields.ps_version;
   if (fields.php_version) out.phpVersion = fields.php_version;
+  if (fields.database) out.database = fields.database;
   if (fields.node_version) out.nodeVersion = fields.node_version;
   if (fields.rebase_or_merge) out.rebaseOrMerge = fields.rebase_or_merge;
   if (fields.campaigns) out.campaigns = fields.campaigns.split(',').map((c) => c.trim()).filter(Boolean);

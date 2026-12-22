@@ -1,7 +1,7 @@
 <script setup lang="ts">
-import { computed } from 'vue';
+import { computed, watch } from 'vue';
 
-import type { DecodedRun } from '../../../src/types.js';
+import { CORE_EDITION, type DecodedRun } from '../../../src/types.js';
 import { facet } from '../useDataset.js';
 
 /** What the filter bar holds. The parent owns it so the whole page reacts to one object. */
@@ -11,6 +11,9 @@ export interface FilterState {
   db: string;
   owner: string;
   workflow: string;
+  /** `core` for the open source core, an edition, or empty for every run. */
+  edition: string;
+  event: string;
   campaign: string;
   includeSecurity: boolean;
   from: string;
@@ -20,10 +23,25 @@ export interface FilterState {
 const props = defineProps<{ runs: DecodedRun[] }>();
 const model = defineModel<FilterState>({ required: true });
 
-const branches = computed(() => facet(props.runs, 'branch_key'));
-const databases = computed(() => facet(props.runs, 'db'));
-const owners = computed(() => facet(props.runs, 'owner'));
-const workflows = computed(() => facet(props.runs, 'workflow'));
+// The other choices are those of the edition in view: a contributor's fork has no Classic run.
+const inEdition = computed(() => {
+  const edition = model.value.edition;
+  return edition ? props.runs.filter((run) => (run.edition ?? CORE_EDITION) === edition) : props.runs;
+});
+const branches = computed(() => facet(inEdition.value, 'branch_key'));
+const databases = computed(() => facet(inEdition.value, 'db'));
+const owners = computed(() => facet(inEdition.value, 'owner'));
+const workflows = computed(() => facet(inEdition.value, 'workflow'));
+const editions = computed(() => facet(props.runs, 'edition'));
+const events = computed(() => facet(inEdition.value, 'event'));
+
+// A choice made in one edition may not exist in the other, and would then filter everything out unseen.
+watch(() => model.value.edition, () => {
+  Object.assign(model.value, { owner: '', workflow: '', event: '' });
+});
+
+const EVENTS: Record<string, string> = { schedule: 'Nightly', pull_request: 'Pull request', workflow_dispatch: 'Manual' };
+const capitalised = (value: string) => value.charAt(0).toUpperCase() + value.slice(1);
 
 const custom = computed(() => model.value.window === 'custom');
 </script>
@@ -38,6 +56,22 @@ const custom = computed(() => model.value.window === 'custom');
         </option>
         <option v-for="b in branches" :key="b" :value="b">
           {{ b }}
+        </option>
+      </select>
+    </div>
+
+    <!-- Only once another edition has runs: until then every run is one of the core. -->
+    <div v-if="editions.length" class="field">
+      <label for="f-edition">Edition</label>
+      <select id="f-edition" v-model="model.edition">
+        <option :value="CORE_EDITION">
+          Open source
+        </option>
+        <option v-for="e in editions" :key="e" :value="e">
+          {{ capitalised(e) }}
+        </option>
+        <option value="">
+          All
         </option>
       </select>
     </div>
@@ -98,6 +132,18 @@ const custom = computed(() => model.value.window === 'custom');
         </option>
         <option v-for="w in workflows" :key="w" :value="w">
           {{ w }}
+        </option>
+      </select>
+    </div>
+
+    <div v-if="events.length > 1" class="field">
+      <label for="f-event">Started by</label>
+      <select id="f-event" v-model="model.event">
+        <option value="">
+          All
+        </option>
+        <option v-for="e in events" :key="e" :value="e">
+          {{ EVENTS[e] ?? e }}
         </option>
       </select>
     </div>

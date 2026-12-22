@@ -71,3 +71,13 @@ test('an option with no value, and an unknown option, both stop', () => {
   assert.throws(() => parseArgs(['--max-runs']), /--max-runs needs a value/);
   assert.throws(() => parseArgs(['--nope']), /Unknown option: --nope/);
 });
+
+test('a described source and other stores are read from the command line', () => {
+  const options = parseArgs(['--source-file', './classic.json', '--extra-data-dir', './a', '--extra-data-dir', './b']);
+  assert.equal(options.sourceFile, './classic.json');
+  assert.deepEqual(options.extraDataDirs, ['./a', './b']);
+  assert.equal(parseArgs([]).sourceFile, null);
+  assert.deepEqual(parseArgs([]).extraDataDirs, []);
+  // --root picks among the built-in sources, which a source file replaces.
+  assert.throws(() => parseArgs(['--source-file', './classic.json', '--root', 'o/r']), /cannot be used with --source-file/);
+});

@@ -14,7 +14,7 @@ import { withVersionLine } from './branch-key.js';
 import { encodeDataset, toCsv } from './dataset.js';
 import { campaignStats, filterRuns, runLevelStats, weeklyTrend } from './metrics.js';
 import { Store, writeJson } from './store.js';
-import type { RunFile } from './types.js';
+import { CORE_EDITION, type RunFile } from './types.js';
 
 /** dist/ at runtime, because this file is executed compiled. */
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -25,6 +25,8 @@ const BUILT_SITE = join(HERE, '..', 'dist-site');
 export interface AggregateOptions {
   /** Where collect.ts wrote its run files. */
   dataDir: string;
+  /** Stores written by other collections, shown on the same dashboard. */
+  extraDataDirs?: string[];
   /** The site directory to (re)generate. */
   outDir: string;
   /** Also write the flat CSV export here. */
@@ -32,13 +34,15 @@ export interface AggregateOptions {
   log?: (msg: string) => void;
 }
 
-export async function aggregate({ dataDir, outDir, csvPath, log = () => {} }: AggregateOptions) {
+export async function aggregate({ dataDir, extraDataDirs = [], outDir, csvPath, log = () => {} }: AggregateOptions) {
   const startedAt = Date.now();
-  const store = new Store(dataDir);
   const runs: RunFile[] = [];
-  // Files stored while `develop` was a key are filed under the version line they tested.
-  for await (const run of store.allRuns()) runs.push(withVersionLine(run));
-  log(`${runs.length} runs loaded from ${dataDir} (${Date.now() - startedAt} ms)`);
+  for (const dir of [dataDir, ...extraDataDirs]) {
+    const before = runs.length;
+    // Files stored while `develop` was a key are filed under the version line they tested.
+    for await (const run of new Store(dir).allRuns()) runs.push(withVersionLine(run));
+    log(`${runs.length - before} runs loaded from ${dir} (${Date.now() - startedAt} ms)`);
+  }
 
   const dataOut = join(outDir, 'data');
   await mkdir(dataOut, { recursive: true });
@@ -66,20 +70,23 @@ export async function aggregate({ dataDir, outDir, csvPath, log = () => {} }: Ag
 
   // A precomputed snapshot for the default view, so the page shows numbers immediately and
   // so the figures are greppable in the repository without opening a browser.
-  const withoutSecurity = filterRuns(runs, {});
+  // The default view is the open source core: an edition has its own rhythm (nightlies) and
+  // would move these figures without anything changing in the core.
+  const view = { edition: CORE_EDITION };
+  const withoutSecurity = filterRuns(runs, view);
   const summary = {
     generated_at: dataset.generated_at,
-    coverage: coverage(runs),
+    coverage: { ...coverage(runs.filter(isCore)), other_editions: otherEditions(runs) },
     last90: {
-      runLevel: runLevelStats(filterRuns(runs, { sinceDays: 90 })),
-      campaigns: campaignStats(filterRuns(runs, { sinceDays: 90 })).slice(0, 20),
+      runLevel: runLevelStats(filterRuns(runs, { ...view, sinceDays: 90 })),
+      campaigns: campaignStats(filterRuns(runs, { ...view, sinceDays: 90 })).slice(0, 20),
     },
     last30: {
-      runLevel: runLevelStats(filterRuns(runs, { sinceDays: 30 })),
-      campaigns: campaignStats(filterRuns(runs, { sinceDays: 30 })).slice(0, 20),
+      runLevel: runLevelStats(filterRuns(runs, { ...view, sinceDays: 30 })),
+      campaigns: campaignStats(filterRuns(runs, { ...view, sinceDays: 30 })).slice(0, 20),
     },
     allTime: { runLevel: runLevelStats(withoutSecurity) },
-    weekly: weeklyTrend(filterRuns(runs, { sinceDays: 180 })),
+    weekly: weeklyTrend(filterRuns(runs, { ...view, sinceDays: 180 })),
   };
   await writeJson(join(dataOut, 'summary.json'), summary);
 
@@ -91,6 +98,17 @@ export async function aggregate({ dataDir, outDir, csvPath, log = () => {} }: Ag
       `(aggregated in ${Date.now() - startedAt} ms)`,
   );
   return summary;
+}
+
+const isCore = (run: RunFile): boolean => (run.edition ?? CORE_EDITION) === CORE_EDITION;
+
+/** The runs the default view leaves out, by edition. */
+function otherEditions(runs: RunFile[]): Record<string, number> {
+  const editions: Record<string, number> = {};
+  for (const run of runs) {
+    if (!isCore(run)) editions[run.edition!] = (editions[run.edition!] ?? 0) + 1;
+  }
+  return editions;
 }
 
 /** What the dataset actually covers, so the dashboard can be honest about its gaps. */

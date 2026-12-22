@@ -1,0 +1,58 @@
+name: Collect UI test campaign results
+description: >-
+  Stores the results of the UI test campaigns of a repository as run files, with the statistics
+  tool at the commit this action is called at. The caller describes its source in a JSON file
+  (tools/stats/README.md, "Collecting from another repository") and publishes the run files itself.
+
+inputs:
+  source-file:
+    description: Path of the JSON file describing what to collect
+    required: true
+  data-dir:
+    description: Directory of the run files and of their index, created when missing
+    required: true
+  token:
+    description: Token that reads the runs, the jobs and the job logs of the described repositories
+    required: true
+  max-runs:
+    description: Runs to process in this invocation (listing is never capped)
+    required: false
+    default: '150'
+  max-minutes:
+    description: No run is started past this many minutes, so the caller has time to publish
+    required: false
+    default: '40'
+  reread-unknown:
+    description: Also read again the runs stored without a version (last 90 days)
+    required: false
+    default: 'false'
+
+runs:
+  using: composite
+  steps:
+    # Replaces the Node version of the calling job from here on.
+    - uses: actions/setup-node@v6
+      with:
+        node-version: '24'
+
+    - name: Build the statistics tool
+      shell: bash
+      run: |
+        cd "$GITHUB_ACTION_PATH/../../../tools/stats"
+        # No install script is needed to compile, and none should run next to the caller's files
+        npm ci --ignore-scripts --no-audit --no-fund
+        npm run build:node
+
+    - name: Collect
+      shell: bash
+      env:
+        GITHUB_TOKEN: ${{ inputs.token }}
+        SOURCE_FILE: ${{ inputs.source-file }}
+        DATA_DIR: ${{ inputs.data-dir }}
+        MAX_RUNS: ${{ inputs.max-runs }}
+        MAX_MINUTES: ${{ inputs.max-minutes }}
+        REREAD_UNKNOWN: ${{ inputs.reread-unknown }}
+      run: |
+        ARGS=(--collect-only --source-file "$SOURCE_FILE" --data-dir "$DATA_DIR" --max-runs "$MAX_RUNS" --max-minutes "$MAX_MINUTES")
+        if [ "$REREAD_UNKNOWN" = "true" ]; then ARGS+=(--reread-unknown); fi
+        node "$GITHUB_ACTION_PATH/../../../tools/stats/dist/run.js" "${ARGS[@]}"

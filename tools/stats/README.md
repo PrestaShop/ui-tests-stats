@@ -74,6 +74,7 @@ Vite builds `ui/` into the static page the aggregator publishes.
 | `src/parse-log.ts` | Job log → dispatch inputs, resolved PrestaShop version, failing test |
 | `src/branch-key.ts` | What a run tested → version line (`9.3.x`, `9.2.x`, …), `develop` included |
 | `src/collect.ts` | One invocation: list every repository, diff against the index, store what is new |
+| `src/source-file.ts` | A source described by another repository, read from a JSON file |
 | `src/metrics.ts` | The statistics. Imported by the aggregator **and** by the dashboard, so the page and the generated summary cannot disagree |
 | `src/dataset.ts` | Packs run files into one small file the browser downloads whole; CSV export (on demand, `--csv`) |
 | `src/aggregate.ts` | Run files → the published site |
@@ -166,7 +167,10 @@ Tried in this order, and the source is recorded on each run as `branch_key_sourc
    has no pull request prints no target branch: its `branch_key (version)` line is used.
 2. **`pr-lookup`** — the pull request's target branch, using the `PR_NUMBER` found in the
    log's inputs block. Works for closed pull requests, and is cached by PR number.
-3. **`job-name`** — an older generation put the branch in the job name
+3. **`declared`** — the branch a described source gives: the one a workflow always tests
+   (`base_branches`, no log is read then) or the one in the run title (`title_branch`). See
+   "Collecting from another repository".
+4. **`job-name`** — an older generation put the branch in the job name
    (`test (audit, develop)`). Last resort, used when the log has expired.
 
 The order is deliberately not cheapest-first. Only `base_branch (PR target)` means the same
@@ -194,6 +198,76 @@ no input holds it then.
 
 A core run ends with a `Check the tested commit` job, red when the tested branch moved
 during the run. It is not a campaign: a run that is red only there counts as green.
+
+## Collecting from another repository
+
+The sources built in here are the public ones. A repository that runs the campaigns on
+something else, an edition built on the core for instance, collects its own runs with this
+tool and pushes them here: its name, its job names and its credentials stay with it, and this
+repository reads none of its API.
+
+**1. It describes its source** in a JSON file of its own, one object or a list:
+
+```json
+{
+  "repository": "owner/name",
+  "workflows": ["ui-tests.yml"],
+  "events": ["schedule", "pull_request", "workflow_dispatch"],
+  "edition": "classic",
+  "database": "mysql",
+  "base_branches": { "nightly_develop.yml": "develop" },
+  "title_branch": "^Nightly of (\\S+)$",
+  "jobs": {
+    "campaign": "^Campaign \\((.+)\\)$",
+    "build": "^Build release$",
+    "prep": "^Resolve what to test$",
+    "ignore": "^Testing CLI runs normally",
+    "test_step": "^Run the campaign$"
+  }
+}
+```
+
+| Key | Meaning |
+|---|---|
+| `repository`, `workflows` | Where the runs are, and the workflow files that are campaigns |
+| `events` | The events whose runs are collected. Default: `workflow_dispatch` alone. A pull request run waiting for an approval is left out until it has run |
+| `edition` | Stored on each run, and a filter of the dashboard. Its pull request numbers are not kept: they are not those of the core |
+| `database` | The database its campaigns run on, for the runs that print none |
+| `base_branches` | The branch a workflow always tests, for one whose runs print none |
+| `title_branch` | The branch a run tested, as the first group of this pattern on the run title, when its log tells none |
+| `jobs` | Regular expressions on its job names: `campaign` (the first group is the campaign), `build` (when it fails no campaign ran), `prep`, `ignore` (not a campaign, not a rename to report), and `test_step`, the step that runs the campaign |
+| `forks`, `forks_pushed_since` | `true` to scan its forks too. Default: the repository alone |
+
+For its version line its campaign jobs print the block of the core workflow (see "Resolving
+the PrestaShop version"), where a `database:` line is also read:
+
+```
+Resolved from the pull request / the tested code:
+  base_branch (PR target): develop
+  ps_version:              9.3.0
+  database:                mysql
+```
+
+**2. It collects with the action of this repository**, which runs the tool at the commit the
+action is called at, into a checkout of a data branch that it alone writes:
+
+```yaml
+- uses: PrestaShop/ui-tests-stats/.github/actions/collect@main
+  with:
+    source-file: .github/ui-tests-stats/source.json
+    data-dir: stats/data
+    token: ${{ secrets.GITHUB_TOKEN }}
+```
+
+The action stores run files and their index, nothing else: committing them and pushing the
+branch is the caller's, with a credential of its own. Nobody gains a way to write here by
+using it.
+
+**3. It pushes to a `stats-<name>` branch of this repository.** The daily job checks out
+every `stats-*` branch and builds the dashboard from all of them (`--extra-data-dir`). One
+writer per branch: its pushes and the ones of the daily job cannot conflict. Its runs show
+on the dashboard at the next daily build, behind the "Edition" filter; the default view and
+`summary.json` stay the open source core.
 
 ## Time lost
 
@@ -370,7 +444,8 @@ that can list runs but not read logs, rather than as an outage.
 Partial failures are annotated too: repositories that could not be listed, runs that failed
 to process, and job names that matched no known shape, which is how a workflow rename shows
 up as a number rather than as a plausible spike in aborted runs. The job only goes red when
-nothing at all could be collected, so a partial collection still commits the progress it made.
+nothing at all could be collected (no repository could be read, or no queued run could be
+processed), so a partial collection still commits the progress it made.
 
 The job is cancelled after 60 minutes, so the collection starts no run after 40
 (`--max-minutes`) and leaves the rest of the queue to the next invocation. The commit step
@@ -381,6 +456,10 @@ collector runs compiled rather than transpiling on import — it makes thousands
 and a type error should surface in the pull request rather than at 05:17 the next morning.
 `.github/workflows/stats-tests.yml` runs on any pull request that touches `tools/stats/**`
 and type-checks, lints, builds and tests.
+
+Before it collects, the job also checks out every `stats-*` branch: the run files another
+repository pushed there (see "Collecting from another repository"). It only reads them, to
+build the same site, and never writes to those branches.
 
 GitHub Pages should be pointed at the `stats` branch, `/docs` folder.
 

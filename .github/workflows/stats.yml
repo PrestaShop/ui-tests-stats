@@ -85,6 +85,18 @@ jobs:
             echo "Data branch checked out at $(git rev-parse --short HEAD)"
           fi
 
+      # A repository that collects its own runs with this tool (README, "Collecting from another
+      # repository") pushes them to a `stats-<name>` branch of its own: one writer per branch,
+      # so its pushes and the ones of this job can never conflict.
+      - name: Checkout the data collected by other repositories
+        run: |
+          REFS=$(git ls-remote --heads "https://github.com/${GITHUB_REPOSITORY}.git" 'stats-*')
+          for ref in $(cut -f2 <<< "$REFS"); do
+            name=${ref#refs/heads/}
+            git clone --quiet --depth 1 --branch "$name" "https://github.com/${GITHUB_REPOSITORY}.git" "extra/$name"
+            echo "$name checked out at $(git -C "extra/$name" rev-parse --short HEAD)"
+          done
+
       - uses: actions/setup-node@v6
         with:
           # 24 rather than 20 for the npm that ships with it: npm 10.8 crashes resolving
@@ -132,6 +144,9 @@ jobs:
           ARGS=(--data-dir ../data/data --out ../data/docs --max-runs "$MAX_RUNS" --max-minutes 40)
           if [ -n "$ONLY_REPO" ]; then ARGS+=(--repo "$ONLY_REPO"); fi
           if [ "$REREAD_UNKNOWN" = "true" ]; then ARGS+=(--reread-unknown); fi
+          for dir in ../extra/*/data; do
+            if [ -d "$dir" ]; then ARGS+=(--extra-data-dir "$dir"); fi
+          done
           node tools/stats/dist/run.js "${ARGS[@]}"
 
       - name: Commit the new data
@@ -174,6 +189,9 @@ jobs:
                 console.log(`| Forks covered | ${c.owners} |`);
                 console.log(`| Aborted runs (no campaign ran) | ${c.aborted} |`);
                 console.log(`| Oldest run | ${c.earliest_run ?? "n/a"} |`);
+                for (const [edition, runs] of Object.entries(c.other_editions ?? {})) {
+                  console.log(`| Runs of the ${edition} edition, not counted here | ${runs} |`);
+                }
                 console.log(`| Green on first attempt (90d) | ${r.greenFirstAttemptPct}% of ${r.runs} runs |`);
                 console.log(`| Green only after a retry (90d) | ${r.greenEventuallyPct}% |`);
                 console.log(`| Never green (90d) | ${r.neverGreenPct}% |`);

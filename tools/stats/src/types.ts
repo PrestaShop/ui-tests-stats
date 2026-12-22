@@ -11,10 +11,20 @@
 export type FailureKind = 'none' | 'test' | 'infra' | 'unknown';
 
 /** What a job name turned out to be. */
-export type JobKind = 'campaign' | 'campaign-unexpanded' | 'build-shop' | 'prep' | 'commit-check' | 'other';
+export type JobKind =
+  | 'campaign'
+  | 'campaign-unexpanded'
+  | 'build-shop'
+  | 'prep'
+  | 'commit-check'
+  | 'ignored'
+  | 'other';
 
 /** How a run's PrestaShop version line was worked out. */
-export type BranchKeySource = 'resolved-log' | 'pr-lookup' | 'job-name' | 'none';
+export type BranchKeySource = 'resolved-log' | 'pr-lookup' | 'job-name' | 'declared' | 'none';
+
+/** The filter value for the runs of the open source core, which carry no `edition`. */
+export const CORE_EDITION = 'core';
 
 /** One failing scenario, read out of the mocha report at the end of a job log. */
 export interface FailingTest {
@@ -72,6 +82,10 @@ export interface RunFile {
   branch_key_source: BranchKeySource;
   base_branch?: string | null;
   ps_version?: string | null;
+  /** What was tested when it is not the open source core, e.g. `classic`. Absent for the core. */
+  edition?: string | null;
+  /** What started the run: `workflow_dispatch`, `schedule` or `pull_request`. */
+  event?: string | null;
   raw_job_rows?: number;
   /** Job names no rule matched. Present only when there were any; a workflow rename lands here. */
   unclassified_job_names?: string[];
@@ -225,6 +239,9 @@ export interface Filters {
   db?: string | undefined;
   owner?: string | undefined;
   workflow?: string | undefined;
+  /** `core` for the open source core alone, or an edition. Absent: every run. */
+  edition?: string | undefined;
+  event?: string | undefined;
   /** Rolling window in days. Ignored when `from` or `to` is given. */
   sinceDays?: number | undefined;
   from?: string | undefined;

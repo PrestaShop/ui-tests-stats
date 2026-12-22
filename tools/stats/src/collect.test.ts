@@ -6,7 +6,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { collect, isTestWorkflow, isFinal, TEST_WORKFLOWS, type CollectOptions } from './collect.js';
+import { collect, isTestWorkflow, isFinal, TEST_WORKFLOWS, type CollectOptions, type Source } from './collect.js';
 import type { JobRow } from './executions.js';
 import { RateLimitReached, type GitHub, type WorkflowRun } from './github.js';
 import { Store } from './store.js';
@@ -88,8 +88,12 @@ class FakeGitHub {
     return this.forksByRoot[root] ?? this.forks;
   }
 
-  async listDispatchRuns(repo: string): Promise<WorkflowRun[] | null> {
+  /** Per repository: the events its runs were asked for. */
+  readonly eventCalls: Record<string, string[] | undefined> = {};
+
+  async listRuns(repo: string, events?: string[]): Promise<WorkflowRun[] | null> {
     this.requestCount += 1;
+    this.eventCalls[repo] = events;
     const failure = this.failRepos[repo];
     if (failure) throw failure;
     return this.runs[repo] ?? null;
@@ -652,5 +656,131 @@ test('a run targeting develop is stored under the version it tested', async () =
     // Not the 9.3.x of its date: the code said which version develop had moved to.
     assert.equal(stored[0]!.branch_key, '10.0.x');
     assert.equal(stored[0]!.branch_key_source, 'resolved-log');
+  });
+});
+
+/** A source as its own repository describes it: one repository, its own job names, an edition. */
+const BUILDER = 'acme/builder';
+const DESCRIBED: Source = {
+  root: BUILDER,
+  workflows: ['ui-tests.yml', 'nightly_develop.yml'],
+  forks: false,
+  events: ['schedule', 'pull_request'],
+  edition: 'classic',
+  baseBranches: { 'nightly_develop.yml': 'develop' },
+  jobs: { campaign: /^Campaign \((.+)\)$/, build: /^Build release$/, ignore: /^Testing CLI/, testStep: /^Run the campaign$/ },
+};
+const builderRun = (id: number, extra: Partial<WorkflowRun> = {}): WorkflowRun =>
+  runRow(id, { path: '.github/workflows/ui-tests.yml', event: 'schedule', created_at: '2026-12-20T01:00:00Z', ...extra });
+
+test('a described source is collected alone, for its events, and its runs carry its edition', async () => {
+  await withStore(async (_dir, store) => {
+    const github = new FakeGitHub({
+      forks: ['someone/builder'],
+      runs: { [BUILDER]: [builderRun(1), builderRun(2, { event: 'pull_request' })] },
+      jobs: {
+        1: [...jobRows(1, 'Campaign (sanity)'), ...jobRows(11, 'Testing CLI runs normally (admin)')],
+        2: jobRows(2, 'Campaign (sanity)'),
+      },
+    });
+    github.logText = [
+      'Resolved from the pull request / the tested code:',
+      '  pr_number:               968',
+      '  base_branch (PR target): develop',
+      '  branch_key (version):    9.3.x',
+      '  ps_version:              9.3.0',
+      '  database:                mysql',
+    ].join('\n');
+
+    const stats = await collect({ github: github as unknown as GitHub, store, sources: [DESCRIBED], withTests: false });
+
+    assert.deepEqual(github.forkCalls, [], 'its forks are not listed');
+    assert.deepEqual(github.eventCalls[BUILDER], ['schedule', 'pull_request']);
+    assert.deepEqual(stats.unclassifiedJobNames, []);
+
+    const stored: RunFile[] = [];
+    for await (const r of store.allRuns()) stored.push(r);
+    stored.sort((a, b) => a.run_id - b.run_id);
+    assert.deepEqual(stored.map((r) => [r.edition, r.event]), [['classic', 'schedule'], ['classic', 'pull_request']]);
+    assert.deepEqual(stored.map((r) => r.executions.map((e) => e.campaign)), [['sanity'], ['sanity']]);
+    // The block of its campaign jobs is read like the one of the core.
+    assert.equal(stored[0]!.branch_key, '9.3.x');
+    assert.equal(stored[0]!.branch_key_source, 'resolved-log');
+    assert.equal(stored[0]!.db, 'mysql');
+    // Its pull requests are not those of the core: no number is kept, and none is looked up.
+    assert.equal(stored[1]!.pr_number, null);
+  });
+});
+
+test('a workflow with a declared branch needs no log to be filed', async () => {
+  await withStore(async (_dir, store) => {
+    const github = new FakeGitHub({
+      runs: { [BUILDER]: [builderRun(3, { path: '.github/workflows/nightly_develop.yml', created_at: '2026-06-10T01:00:00Z' })] },
+      jobs: { 3: jobRows(3, 'Campaign (sanity)') },
+    });
+
+    await collect({ github: github as unknown as GitHub, store, sources: [DESCRIBED], withTests: false });
+
+    const stored: RunFile[] = [];
+    for await (const r of store.allRuns()) stored.push(r);
+    assert.deepEqual(github.seenLogs, [], 'its runs print nothing to read');
+    assert.equal(stored[0]!.base_branch, 'develop');
+    assert.equal(stored[0]!.branch_key_source, 'declared');
+    // The version develop was on in June 2026.
+    assert.equal(stored[0]!.branch_key, '9.2.x');
+  });
+});
+
+test('the built-in sources still collect the runs launched by hand, with no edition', async () => {
+  await withStore(async (_dir, store) => {
+    const github = new FakeGitHub({ runs: { [REPO]: [runRow(1, { event: 'workflow_dispatch' })] }, jobs: { 1: jobRows(1) } });
+
+    await collectFrom(github, store);
+
+    const stored: RunFile[] = [];
+    for await (const r of store.allRuns()) stored.push(r);
+    assert.equal(github.eventCalls[REPO], undefined, 'the default of the listing');
+    assert.equal(stored[0]!.edition, undefined);
+    assert.equal(stored[0]!.event, 'workflow_dispatch');
+  });
+});
+
+test('the title of a run and the database of its source fill in what its log does not tell', async () => {
+  await withStore(async (_dir, store) => {
+    const source: Source = { ...DESCRIBED, titleBranch: /^Nightly of (\S+)$/, database: 'mysql' };
+    const github = new FakeGitHub({
+      runs: { [BUILDER]: [builderRun(4, { display_title: 'Nightly of 9.2.x' }), builderRun(5, { display_title: 'Update the config' })] },
+      jobs: { 4: jobRows(4, 'Campaign (sanity)'), 5: jobRows(5, 'Campaign (sanity)') },
+    });
+    github.logText = 'nothing about the version here';
+
+    await collect({ github: github as unknown as GitHub, store, sources: [source], withTests: false });
+
+    const stored: RunFile[] = [];
+    for await (const r of store.allRuns()) stored.push(r);
+    stored.sort((a, b) => a.run_id - b.run_id);
+    assert.ok(github.seenLogs.includes(40), 'the log is still read first');
+    assert.deepEqual(stored.map((r) => [r.branch_key, r.branch_key_source, r.db]), [
+      ['9.2.x', 'declared', 'mysql'],
+      ['unknown', 'none', 'mysql'],
+    ]);
+  });
+});
+
+test('a run waiting for an approval is left for the collection that follows it', async () => {
+  await withStore(async (_dir, store) => {
+    const waiting = builderRun(6, { event: 'pull_request', conclusion: 'action_required' });
+    const github = new FakeGitHub({ runs: { [BUILDER]: [waiting] }, jobs: {} });
+
+    const first = await collect({ github: github as unknown as GitHub, store, sources: [DESCRIBED], withTests: false });
+    assert.equal(first.runsQueued, 0);
+    assert.equal(store.isUpToDate(BUILDER, waiting), false);
+
+    // Approved: the same run, the same attempt, and now its jobs.
+    const ran = { ...waiting, conclusion: 'success' };
+    const later = new FakeGitHub({ runs: { [BUILDER]: [ran] }, jobs: { 6: jobRows(6, 'Campaign (sanity)') } });
+    const second = await collect({ github: later as unknown as GitHub, store, sources: [DESCRIBED], withTests: false });
+    assert.equal(second.runsProcessed, 1);
+    assert.equal(second.executions, 1);
   });
 });

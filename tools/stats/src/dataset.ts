@@ -38,6 +38,8 @@ export function encodeDataset(runs: RunFile[]): PackedDataset {
     failureKind: new Dictionary(),
     source: new Dictionary(),
     repoName: new Dictionary(),
+    edition: new Dictionary(),
+    event: new Dictionary(),
     // Which scenario failed. Repeated heavily by definition: a flaky scenario is one that
     // fails again and again, so these compress well.
     suite: new Dictionary(),
@@ -71,6 +73,8 @@ export function encodeDataset(runs: RunFile[]): PackedDataset {
       flags,
       dicts.source.index(run.branch_key_source),
       dicts.repoName.index(run.repo.split('/')[1]),
+      dicts.edition.index(run.edition),
+      dicts.event.index(run.event),
     ]);
 
     for (const exec of run.executions ?? []) {
@@ -137,6 +141,9 @@ export function decodeDataset(dataset: PackedDataset): DecodedRun[] {
       aborted: Boolean((r[8] ?? 0) & ABORTED),
       is_security: Boolean((r[8] ?? 0) & SECURITY),
       branch_key_source: text('source', r[9]) as BranchKeySource,
+      edition: maybe('edition', r[11]),
+      // Every run stored before the event was kept had been launched by hand.
+      event: maybe('event', r[12]) ?? 'workflow_dispatch',
       html_url: `https://github.com/${repo}/actions/runs/${r[0]}`,
       executions: [],
     };

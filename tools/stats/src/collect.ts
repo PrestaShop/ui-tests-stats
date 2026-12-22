@@ -10,7 +10,7 @@
  */
 
 import { branchKeyFromRef, UNKNOWN_BRANCH_KEY } from './branch-key.js';
-import { classifyJob, toExecutions, type JobRow } from './executions.js';
+import { classifyJob, toExecutions, type JobRow, type JobShapes } from './executions.js';
 import { GitHub, RateLimitReached, type WorkflowRun } from './github.js';
 import { parseLog } from './parse-log.js';
 import { Store } from './store.js';
@@ -22,6 +22,20 @@ export interface Source {
   workflows: string[];
   /** Scan only the forks pushed since this date. */
   forksPushedSince?: string;
+  /** False for the repository alone. Default: its forks too. */
+  forks?: boolean;
+  /** The events whose runs are collected. Default: `workflow_dispatch` alone. */
+  events?: string[];
+  /** Stored on each run when the source does not test the open source core, e.g. `classic`. */
+  edition?: string;
+  /** The branch a workflow always tests, by workflow file, when its runs print none. */
+  baseBranches?: Record<string, string>;
+  /** The branch a run tested, as the first group of this pattern on its title, when its log tells none. */
+  titleBranch?: RegExp;
+  /** The database its campaigns run on, for the runs that print none. */
+  database?: string;
+  /** Its job and step names, when they are not the ones executions.ts knows. */
+  jobs?: JobShapes;
 }
 
 /** Both tools run side by side until ga.tests.ui.pr is archived, so both are read. */
@@ -156,14 +170,16 @@ export async function collect({
   const unclassified = new Set<string>();
 
   const startedAt = Date.now();
-  const targets: Array<{ repo: string; workflows: string[] }> = [];
+  const targets: Array<{ repo: string; workflows: string[]; source?: Source | undefined }> = [];
   if (repos) {
     const workflows = sources.flatMap((source) => source.workflows);
-    for (const repo of repos) targets.push({ repo, workflows });
+    // A fork is not told from its root here: only a root itself gets what its source says.
+    for (const repo of repos) targets.push({ repo, workflows, source: sources.find((s) => s.root === repo) });
   } else {
-    for (const { root, workflows, forksPushedSince } of sources) {
-      const forks = await github.listForks(root, { pushedSince: forksPushedSince });
-      for (const repo of [root, ...forks]) targets.push({ repo, workflows });
+    for (const source of sources) {
+      const { root, workflows, forksPushedSince } = source;
+      const forks = source.forks === false ? [] : await github.listForks(root, { pushedSince: forksPushedSince });
+      for (const repo of [root, ...forks]) targets.push({ repo, workflows, source });
     }
   }
   log(`${targets.length} repositories to scan`);
@@ -171,20 +187,20 @@ export async function collect({
   const reread = rereadUnknown ? await runsWithoutVersion(store) : new Set<string>();
   if (rereadUnknown) log(`${reread.size} stored runs without a version line will be read again`);
 
-  const queue: Array<{ repo: string; run: WorkflowRun; stored: boolean }> = [];
+  const queue: Array<{ repo: string; run: WorkflowRun; stored: boolean; source?: Source | undefined }> = [];
 
   try {
     // One line per repository, not a periodic summary: listing ~128 forks is its own few
     // minutes, each fork is a separate paginated call, and when it stalls the useful question
     // is which fork it stalled on. 128 lines costs nothing to read and answers that directly.
     let scanned = 0;
-    for (const { repo, workflows } of targets) {
+    for (const { repo, workflows, source } of targets) {
       scanned += 1;
       const at = `[${scanned}/${targets.length}]`;
 
       let runs: WorkflowRun[] | null;
       try {
-        runs = await github.listDispatchRuns(repo);
+        runs = await github.listRuns(repo, source?.events);
       } catch (err) {
         if (err instanceof RateLimitReached) throw err;
         // One fork failing to list must not cost the scan every fork after it.
@@ -209,9 +225,12 @@ export async function collect({
         // A run still queued or in progress will be listed again next time, so it can never
         // be stranded by being skipped now.
         if (run.status !== 'completed') continue;
+        // Waiting for an approval, nothing ran. Once approved it runs under the same attempt,
+        // so a file stored now would never be read again.
+        if (run.conclusion === 'action_required') continue;
         const stored = store.isUpToDate(repo, run);
         if (stored && !reread.has(Store.key(repo, run.id))) continue;
-        queue.push({ repo, run, stored });
+        queue.push({ repo, run, stored, source });
         queued += 1;
       }
       log(
@@ -231,14 +250,14 @@ export async function collect({
     let lastProgressAt = Date.now();
     let done = 0;
 
-    for (const { repo, run, stored } of batch) {
+    for (const { repo, run, stored, source } of batch) {
       if (timeBudgetMs !== undefined && Date.now() - startedAt >= timeBudgetMs) {
         stats.outOfTime = true;
         log(`stopping early: the time budget is spent, ${batch.length - done} runs left for the next invocation`);
         break;
       }
       try {
-        const runFile = await processRun({ github, store, repo, run, withLogs, withTests, log });
+        const runFile = await processRun({ github, store, repo, run, source, withLogs, withTests, log });
         // Read again for its version line only: without one the stored file is kept, as it
         // may hold details of logs that have expired since.
         if (!stored || runFile.branch_key !== UNKNOWN_BRANCH_KEY) await store.saveRun(repo, runFile);
@@ -335,6 +354,7 @@ async function processRun({
   store,
   repo,
   run,
+  source,
   withLogs,
   withTests,
   log,
@@ -343,23 +363,32 @@ async function processRun({
   store: Store;
   repo: string;
   run: WorkflowRun;
+  source?: Source | undefined;
   withLogs: boolean;
   withTests: boolean;
   log: (msg: string) => void;
 }): Promise<RunFile> {
   const jobs = await github.listRunJobs(repo, run.id);
-  const { executions, branchFromJobName, buildShopFailed, rawRows, unclassified } = toExecutions(jobs);
+  const shapes = source?.jobs;
+  const { executions, branchFromJobName, buildShopFailed, rawRows, unclassified } = toExecutions(jobs, shapes);
   const workflow = (run.path ?? '').split('/').pop() ?? '';
   const isSecurity = workflow === SECURITY_WORKFLOW;
+  const workflowBase = source?.baseBranches?.[workflow];
+  const declaredBase = workflowBase ?? source?.titleBranch?.exec(run.display_title ?? '')?.[1];
 
   const version = await resolveVersion({
     github,
     store,
     repo,
-    jobs: BLOCKS_IN_CAMPAIGN_JOBS.has(workflow) ? campaignJobsThatRan(jobs) : jobs,
+    // A source that names its own jobs prints the blocks in its campaign jobs, like ui_tests.yml.
+    jobs: BLOCKS_IN_CAMPAIGN_JOBS.has(workflow) || shapes ? campaignJobsThatRan(jobs, shapes) : jobs,
     branchFromJobName,
     at: run.created_at,
-    withLogs: withLogs && !isSecurity,
+    declaredBase,
+    // A pull request of an edition is not one of the core: its number is not looked up there.
+    upstreamPr: !source?.edition,
+    // The runs of a workflow with a declared branch print nothing to find it from.
+    withLogs: withLogs && !isSecurity && !workflowBase,
     log,
   });
 
@@ -388,12 +417,14 @@ async function processRun({
     final: isFinal(run),
     // Always a number: the logs print it as a string, and PR identity is used as a Set key
     // when measuring how many distinct pull requests a campaign fails on.
-    pr_number: isSecurity ? null : Number(version.prNumber) || null,
-    db: version.db ?? null,
+    pr_number: isSecurity || source?.edition ? null : Number(version.prNumber) || null,
+    db: version.db ?? source?.database ?? null,
     branch_key: version.branchKey,
     branch_key_source: version.source,
     base_branch: version.baseBranch ?? null,
     ps_version: version.psVersion ?? null,
+    ...(source?.edition ? { edition: source.edition } : {}),
+    ...(run.event ? { event: run.event } : {}),
     raw_job_rows: rawRows,
     ...(unclassified.length > 0 ? { unclassified_job_names: unclassified } : {}),
     executions,
@@ -448,6 +479,8 @@ async function resolveVersion({
   jobs,
   branchFromJobName,
   at,
+  declaredBase,
+  upstreamPr = true,
   withLogs,
   log,
 }: {
@@ -458,6 +491,10 @@ async function resolveVersion({
   branchFromJobName: string | null;
   /** Date of the run: which version `develop` was on, when the run recorded none. */
   at: string;
+  /** The branch the source gives for this run, used when its log tells none. */
+  declaredBase?: string | undefined;
+  /** Whether a pull request number is one of the core, whose target can be looked up. */
+  upstreamPr?: boolean;
   withLogs: boolean;
   log: (msg: string) => void;
 }): Promise<ResolvedVersion> {
@@ -472,6 +509,7 @@ async function resolveVersion({
       }
       // ui_tests.yml finds the pull request from the launched branch: no input holds it then.
       if (!out.prNumber && parsed.resolved?.prNumber) out.prNumber = parsed.resolved.prNumber;
+      if (!out.db && parsed.resolved?.database) out.db = parsed.resolved.database;
       if (parsed.resolved?.baseBranch) {
         out.baseBranch = parsed.resolved.baseBranch;
         out.psVersion = parsed.resolved.psVersion ?? null;
@@ -489,7 +527,7 @@ async function resolveVersion({
       }
       // A log without the resolved block still gives the PR number, and a pull request
       // never expires, so its target branch is still reachable.
-      if (out.prNumber) {
+      if (out.prNumber && upstreamPr) {
         const pr = await lookupPr({ github, store, number: Number(out.prNumber), log });
         if (pr?.base_ref) {
           out.baseBranch = pr.base_ref;
@@ -499,6 +537,13 @@ async function resolveVersion({
         }
       }
     }
+  }
+
+  if (declaredBase) {
+    out.baseBranch = declaredBase;
+    out.branchKey = branchKeyFromRef(declaredBase, null, at);
+    out.source = 'declared';
+    return out;
   }
 
   if (branchFromJobName) {
@@ -551,9 +596,11 @@ async function attachFailingTests({
 }
 
 /** A cancelled campaign may have no log, and one that never started has none. */
-function campaignJobsThatRan(jobs: JobRow[]): JobRow[] {
+function campaignJobsThatRan(jobs: JobRow[], shapes?: JobShapes): JobRow[] {
   return jobs.filter(
-    (job) => (job?.conclusion === 'success' || job?.conclusion === 'failure') && classifyJob(job?.name).kind === 'campaign',
+    (job) =>
+      (job?.conclusion === 'success' || job?.conclusion === 'failure')
+      && classifyJob(job?.name, shapes).kind === 'campaign',
   );
 }
 
