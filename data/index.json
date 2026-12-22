@@ -13829,8 +13829,108 @@
       "run_attempt": 2,
       "status": "completed",
       "updated_at": "2026-12-20T03:31:41Z"
+    },
+    "nimus-patchbot/PrestaShop#50943383689": {
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-22T03:32:50Z"
+    },
+    "nimus-patchbot/PrestaShop#50943379135": {
+      "run_attempt": 3,
+      "status": "completed",
+      "updated_at": "2026-12-22T04:53:33Z"
+    },
+    "SachaFARINEL/PrestaShop#50920395135": {
+      "run_attempt": 2,
+      "status": "completed",
+      "updated_at": "2026-12-22T01:15:15Z"
+    },
+    "SachaFARINEL/PrestaShop#50920388932": {
+      "run_attempt": 3,
+      "status": "completed",
+      "updated_at": "2026-12-22T01:06:10Z"
+    },
+    "SachaFARINEL/PrestaShop#50920383534": {
+      "run_attempt": 2,
+      "status": "completed",
+      "updated_at": "2026-12-22T01:28:46Z"
+    },
+    "SachaFARINEL/PrestaShop#50920375540": {
+      "run_attempt": 2,
+      "status": "completed",
+      "updated_at": "2026-12-22T00:50:39Z"
+    },
+    "SachaFARINEL/PrestaShop#50918598869": {
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-21T22:57:11Z"
+    },
+    "SachaFARINEL/PrestaShop#50918593514": {
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-21T22:57:07Z"
+    },
+    "jolelievre/PrestaShop#50857813557": {
+      "run_attempt": 5,
+      "status": "completed",
+      "updated_at": "2026-12-22T00:58:06Z"
+    },
+    "jolelievre/PrestaShop#50851296020": {
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-21T17:26:28Z"
+    },
+    "pbalcerzak/PrestaShop#50846518934": {
+      "run_attempt": 6,
+      "status": "completed",
+      "updated_at": "2026-12-21T21:39:35Z"
+    },
+    "wiktor-fornalczyk-bb/ga.tests.ui.pr#50813217263": {
+      "run_attempt": 2,
+      "status": "completed",
+      "updated_at": "2026-12-21T15:00:20Z"
+    },
+    "jolelievre/PrestaShop#50811428722": {
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-21T14:01:02Z"
+    },
+    "Progi1984/PrestaShop#50805735900": {
+      "run_attempt": 2,
+      "status": "completed",
+      "updated_at": "2026-12-21T14:44:01Z"
+    },
+    "Progi1984/PrestaShop#50805731062": {
+      "run_attempt": 2,
+      "status": "completed",
+      "updated_at": "2026-12-21T15:36:00Z"
+    },
+    "wiktor-fornalczyk-bb/ga.tests.ui.pr#50782594955": {
+      "run_attempt": 4,
+      "status": "completed",
+      "updated_at": "2026-12-21T10:52:32Z"
+    },
+    "MaximeBen/ga.tests.ui.pr#50777547012": {
+      "run_attempt": 6,
+      "status": "completed",
+      "updated_at": "2026-12-21T12:18:54Z"
+    },
+    "MaximeBen/ga.tests.ui.pr#50777523838": {
+      "run_attempt": 6,
+      "status": "completed",
+      "updated_at": "2026-12-21T12:11:07Z"
+    },
+    "jolelievre/PrestaShop#50773902398": {
+      "run_attempt": 4,
+      "status": "completed",
+      "updated_at": "2026-12-21T11:45:59Z"
+    },
+    "wiktor-fornalczyk-bb/ga.tests.ui.pr#50768826225": {
+      "run_attempt": 4,
+      "status": "completed",
+      "updated_at": "2026-12-21T10:45:19Z"
     }
   },
   "pr_cache": {},
-  "updated_at": "2026-12-21T05:33:59.533Z"
+  "updated_at": "2026-12-22T05:32:39.298Z"
 }

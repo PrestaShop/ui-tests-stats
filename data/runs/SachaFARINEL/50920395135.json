@@ -1,0 +1,961 @@
+{
+  "repo": "SachaFARINEL/PrestaShop",
+  "owner": "SachaFARINEL",
+  "run_id": 50920395135,
+  "run_number": 6,
+  "run_attempt": 2,
+  "workflow": "ui_tests.yml",
+  "status": "completed",
+  "conclusion": "success",
+  "created_at": "2026-12-21T23:00:42Z",
+  "updated_at": "2026-12-22T01:15:15Z",
+  "html_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135",
+  "is_security": false,
+  "aborted": false,
+  "final": true,
+  "pr_number": 43779,
+  "db": "mariadb",
+  "branch_key": "9.2.x",
+  "branch_key_source": "resolved-log",
+  "base_branch": "9.2.x",
+  "ps_version": "9.2.3",
+  "raw_job_rows": 94,
+  "executions": [
+    {
+      "campaign": "audit",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-21T23:34:34Z",
+      "completed_at": "2026-12-21T23:51:13Z",
+      "duration_s": 999,
+      "failure_kind": "none",
+      "job_id": 157187968387,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157187968387"
+    },
+    {
+      "campaign": "cldr",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-21T23:30:28Z",
+      "completed_at": "2026-12-21T23:40:08Z",
+      "duration_s": 580,
+      "failure_kind": "none",
+      "job_id": 157187968223,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157187968223"
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-21T23:29:15Z",
+      "completed_at": "2026-12-21T23:54:33Z",
+      "duration_s": 1518,
+      "failure_kind": "test",
+      "job_id": 157187968239,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157187968239",
+      "failing_tests": [
+        {
+          "suite": "API : POST /admin-api/discounts > API : Create the Discount",
+          "title": "should check the JSON Response",
+          "error": "AssertionError: expected '2026-12-22 00:54:30' to include '2026-12-21'",
+          "file": "campaigns/functional/API/02_endpoints/discount/04_postDiscounts.ts",
+          "line": 200
+        }
+      ],
+      "test_counts": {
+        "passing": 1033,
+        "failing": 1,
+        "pending": 3
+      }
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:01-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-21T23:34:05Z",
+      "completed_at": "2026-12-21T23:51:07Z",
+      "duration_s": 1022,
+      "failure_kind": "none",
+      "job_id": 157187968332,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157187968332"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:07-10",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-21T23:34:32Z",
+      "completed_at": "2026-12-21T23:44:19Z",
+      "duration_s": 587,
+      "failure_kind": "test",
+      "job_id": 157187968835,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157187968835",
+      "failing_tests": [
+        {
+          "suite": "BO - Advanced Parameters - Logs : Filter, sort and pagination logs table > Filter Logs table",
+          "title": "should filter logs by date sent 'From' and 'To'",
+          "error": "AssertionError: expected +0 to be at least 11",
+          "file": "campaigns/functional/BO/14_advancedParameters/08_logs/01_filterSortAndPagination.ts",
+          "line": 337
+        }
+      ],
+      "test_counts": {
+        "passing": 164,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:11-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-21T23:30:39Z",
+      "completed_at": "2026-12-21T23:35:46Z",
+      "duration_s": 307,
+      "failure_kind": "none",
+      "job_id": 157187968604,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157187968604"
+    },
+    {
+      "campaign": "functional:BO:catalog:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-21T23:34:11Z",
+      "completed_at": "2026-12-21T23:41:36Z",
+      "duration_s": 445,
+      "failure_kind": "test",
+      "job_id": 157187968284,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157187968284",
+      "failing_tests": [
+        {
+          "suite": "BO - Catalog - Products : CRUD product with combinations > Edit combinations",
+          "title": "should check the recent stock movement in the modal",
+          "error": "AssertionError: expected '2026-12-22 00:41:31' to include '2026-12-21'",
+          "file": "campaigns/functional/BO/03_catalog/01_products/03_CRUDProductWithCombinations.ts",
+          "line": 284
+        }
+      ],
+      "test_counts": {
+        "passing": 63,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:catalog:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-21T23:29:36Z",
+      "completed_at": "2026-12-21T23:48:59Z",
+      "duration_s": 1163,
+      "failure_kind": "none",
+      "job_id": 157187968451,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157187968451"
+    },
+    {
+      "campaign": "functional:BO:catalog:05-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-21T23:24:11Z",
+      "completed_at": "2026-12-21T23:33:57Z",
+      "duration_s": 586,
+      "failure_kind": "none",
+      "job_id": 157187968230,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157187968230"
+    },
+    {
+      "campaign": "functional:BO:catalog:07-08",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-21T23:28:07Z",
+      "completed_at": "2026-12-21T23:52:31Z",
+      "duration_s": 1464,
+      "failure_kind": "test",
+      "job_id": 157187968302,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157187968302",
+      "failing_tests": [
+        {
+          "suite": "BO - Cart Rules : Quantity consumption > BO - Cart Rules : Quantity consumption",
+          "title": "should check that discount is applied to the cart",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        }
+      ],
+      "test_counts": {
+        "passing": 715,
+        "failing": 1,
+        "pending": 27
+      }
+    },
+    {
+      "campaign": "functional:BO:community",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-21T23:37:25Z",
+      "completed_at": "2026-12-21T23:44:05Z",
+      "duration_s": 400,
+      "failure_kind": "none",
+      "job_id": 157187968954,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157187968954"
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-21T23:29:34Z",
+      "completed_at": "2026-12-21T23:40:05Z",
+      "duration_s": 631,
+      "failure_kind": "test",
+      "job_id": 157187968324,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157187968324",
+      "failing_tests": [
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the header of the return PDF",
+          "error": "The header of the PDF is not correct!",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 311
+        }
+      ],
+      "test_counts": {
+        "passing": 296,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-21T23:29:15Z",
+      "completed_at": "2026-12-21T23:37:19Z",
+      "duration_s": 484,
+      "failure_kind": "test",
+      "job_id": 157187968257,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157187968257",
+      "failing_tests": [
+        {
+          "suite": "BO - Customers - Customers : View information about customer > View customer after creating the order",
+          "title": "should check customer personal information",
+          "error": "AssertionError: expected 'ID 13 Name Chasity Buckridge Email Chasity_Buckridge83@prestashop.com Social Title Mr. Age 71 years old (birth date: 02/28/1955) Registration Date 12/22/2026 00:36:55 Last Visit 12/22/2026 00:36:58 Language English (English) Registrations cancel Newsletter check Partner offers Latest Update 12/22/2026 00:36:55 Status check Active Customer type Registered customer' to incl…",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 328
+        }
+      ],
+      "test_counts": {
+        "passing": 158,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-21T23:29:24Z",
+      "completed_at": "2026-12-21T23:40:45Z",
+      "duration_s": 681,
+      "failure_kind": "none",
+      "job_id": 157187968328,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157187968328"
+    },
+    {
+      "campaign": "functional:BO:dashboard",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-21T23:27:23Z",
+      "completed_at": "2026-12-21T23:32:53Z",
+      "duration_s": 330,
+      "failure_kind": "none",
+      "job_id": 157187968248,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157187968248"
+    },
+    {
+      "campaign": "functional:BO:design",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-21T23:27:16Z",
+      "completed_at": "2026-12-21T23:47:33Z",
+      "duration_s": 1217,
+      "failure_kind": "none",
+      "job_id": 157187968224,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157187968224"
+    },
+    {
+      "campaign": "functional:BO:header",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-21T23:38:21Z",
+      "completed_at": "2026-12-22T00:01:03Z",
+      "duration_s": 1362,
+      "failure_kind": "none",
+      "job_id": 157187968966,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157187968966"
+    },
+    {
+      "campaign": "functional:BO:international:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-21T23:24:47Z",
+      "completed_at": "2026-12-21T23:36:22Z",
+      "duration_s": 695,
+      "failure_kind": "none",
+      "job_id": 157187968347,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157187968347"
+    },
+    {
+      "campaign": "functional:BO:international:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-21T23:29:37Z",
+      "completed_at": "2026-12-21T23:38:53Z",
+      "duration_s": 556,
+      "failure_kind": "none",
+      "job_id": 157187968423,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157187968423"
+    },
+    {
+      "campaign": "functional:BO:international:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-21T23:28:37Z",
+      "completed_at": "2026-12-21T23:40:04Z",
+      "duration_s": 687,
+      "failure_kind": "none",
+      "job_id": 157187968346,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157187968346"
+    },
+    {
+      "campaign": "functional:BO:login",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-21T23:25:15Z",
+      "completed_at": "2026-12-21T23:31:37Z",
+      "duration_s": 382,
+      "failure_kind": "none",
+      "job_id": 157187968203,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157187968203"
+    },
+    {
+      "campaign": "functional:BO:modules",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-21T23:28:22Z",
+      "completed_at": "2026-12-21T23:36:01Z",
+      "duration_s": 459,
+      "failure_kind": "none",
+      "job_id": 157187968289,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157187968289"
+    },
+    {
+      "campaign": "functional:BO:orders:01-create-orders",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-21T23:33:14Z",
+      "completed_at": "2026-12-21T23:39:58Z",
+      "duration_s": 404,
+      "failure_kind": "test",
+      "job_id": 157187968390,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157187968390",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Create Order : Select Previous Carts > Check the Carts table",
+          "title": "should check the shopping cart date",
+          "error": "AssertionError: expected '2026-12-22 00:39:32' to include '2026-12-21'",
+          "file": "campaigns/functional/BO/02_orders/01_orders/createOrders/04_selectPreviousCarts.ts",
+          "line": 380
+        }
+      ],
+      "test_counts": {
+        "passing": 101,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-21T23:31:44Z",
+      "completed_at": "2026-12-21T23:42:43Z",
+      "duration_s": 659,
+      "failure_kind": "test",
+      "job_id": 157187968353,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157187968353",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - View and edit order : Check order status tab > Check history table after some edits by default employee",
+          "title": "should check the date from the table",
+          "error": "AssertionError: expected '12/22/2026 00:42:37' to include '12/21/2026'",
+          "file": "campaigns/functional/BO/02_orders/01_orders/viewAndEditOrder/03_statusTab.ts",
+          "line": 246
+        }
+      ],
+      "test_counts": {
+        "passing": 221,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-21T23:27:40Z",
+      "completed_at": "2026-12-21T23:33:57Z",
+      "duration_s": 377,
+      "failure_kind": "test",
+      "job_id": 157187968283,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157187968283",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders : Bulk open on new tab > Open on new tab by bulk actions",
+          "title": "should check the first opened order page",
+          "error": "AssertionError: expected 'account_box Mrs. Arianna Kessler-Torp View details Customer' to include 'Darla'",
+          "file": "campaigns/functional/BO/02_orders/01_orders/06_bulkOpenInNewTab.ts",
+          "line": 125
+        }
+      ],
+      "test_counts": {
+        "passing": 126,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-21T23:26:48Z",
+      "completed_at": "2026-12-21T23:31:33Z",
+      "duration_s": 285,
+      "failure_kind": "test",
+      "job_id": 157187968256,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157187968256",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Invoices : Generate PDF file by date > Generate invoice by date",
+          "title": "should generate PDF file by date and check the file existence",
+          "error": "page.waitForEvent: Timeout 30000ms exceeded while waiting for event \"download\"",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        }
+      ],
+      "test_counts": {
+        "passing": 6,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-21T23:26:20Z",
+      "completed_at": "2026-12-21T23:38:16Z",
+      "duration_s": 716,
+      "failure_kind": "test",
+      "job_id": 157187968286,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157187968286",
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Shopping carts: Filter shopping cart table > Filter the Shopping carts table",
+          "title": "should filter by date 'From' and 'To' in the future",
+          "error": "AssertionError: expected 23 to equal +0",
+          "file": "campaigns/functional/BO/02_orders/05_shoppingCarts/01_filterShoppingCarts.ts",
+          "line": 235
+        }
+      ],
+      "test_counts": {
+        "passing": 332,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:payment",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-21T23:31:38Z",
+      "completed_at": "2026-12-21T23:39:46Z",
+      "duration_s": 488,
+      "failure_kind": "none",
+      "job_id": 157187968398,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157187968398"
+    },
+    {
+      "campaign": "functional:BO:shipping",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-21T23:27:48Z",
+      "completed_at": "2026-12-21T23:45:20Z",
+      "duration_s": 1052,
+      "failure_kind": "none",
+      "job_id": 157187968244,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157187968244"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-21T23:30:17Z",
+      "completed_at": "2026-12-21T23:45:42Z",
+      "duration_s": 925,
+      "failure_kind": "none",
+      "job_id": 157187968430,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157187968430"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-21T23:33:12Z",
+      "completed_at": "2026-12-21T23:49:32Z",
+      "duration_s": 980,
+      "failure_kind": "none",
+      "job_id": 157187968522,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157187968522"
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:05-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-21T23:29:25Z",
+      "completed_at": "2026-12-21T23:46:50Z",
+      "duration_s": 1045,
+      "failure_kind": "none",
+      "job_id": 157187968475,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157187968475"
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-21T23:32:27Z",
+      "completed_at": "2026-12-21T23:45:26Z",
+      "duration_s": 779,
+      "failure_kind": "test",
+      "job_id": 157187968747,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157187968747",
+      "failing_tests": [
+        {
+          "suite": "FO - Account - Order history : Consult order list > Check that one order has been placed in order history",
+          "title": "should check the order information",
+          "error": "AssertionError: expected '12/22/2026' to equal '12/21/2026'",
+          "file": "campaigns/functional/FO/classic/03_userAccount/02_orderHistory/01_consultOrderList.ts",
+          "line": 160
+        }
+      ],
+      "test_counts": {
+        "passing": 387,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:classic:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-21T23:32:53Z",
+      "completed_at": "2026-12-21T23:46:09Z",
+      "duration_s": 796,
+      "failure_kind": "none",
+      "job_id": 157187968904,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157187968904"
+    },
+    {
+      "campaign": "functional:FO:classic:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-21T23:33:33Z",
+      "completed_at": "2026-12-22T00:21:53Z",
+      "duration_s": 2900,
+      "failure_kind": "none",
+      "job_id": 157187968718,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157187968718"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-21T23:34:04Z",
+      "completed_at": "2026-12-21T23:44:39Z",
+      "duration_s": 635,
+      "failure_kind": "test",
+      "job_id": 157187968745,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157187968745",
+      "failing_tests": [
+        {
+          "suite": "FO - User account - Order history : Consult details and Reorder > Check that one order has been placed in order history",
+          "title": "should check the order information",
+          "error": "AssertionError: expected '12/22/2026' to equal '12/21/2026'",
+          "file": "campaigns/functional/FO/hummingbird/03_userAccount/02_orderHistory/01_consultDetailsAndReorder.ts",
+          "line": 156
+        }
+      ],
+      "test_counts": {
+        "passing": 303,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:hummingbird:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-21T23:39:52Z",
+      "completed_at": "2026-12-21T23:49:33Z",
+      "duration_s": 581,
+      "failure_kind": "none",
+      "job_id": 157187968843,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157187968843"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-21T23:37:52Z",
+      "completed_at": "2026-12-22T00:04:49Z",
+      "duration_s": 1617,
+      "failure_kind": "none",
+      "job_id": 157187968993,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157187968993"
+    },
+    {
+      "campaign": "functional:WS",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-21T23:38:23Z",
+      "completed_at": "2026-12-21T23:49:24Z",
+      "duration_s": 661,
+      "failure_kind": "none",
+      "job_id": 157187968832,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157187968832"
+    },
+    {
+      "campaign": "modules:01-09",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-21T23:39:07Z",
+      "completed_at": "2026-12-21T23:51:25Z",
+      "duration_s": 738,
+      "failure_kind": "none",
+      "job_id": 157187968851,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157187968851"
+    },
+    {
+      "campaign": "modules:10-19",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-21T23:36:28Z",
+      "completed_at": "2026-12-21T23:46:00Z",
+      "duration_s": 572,
+      "failure_kind": "none",
+      "job_id": 157187968936,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157187968936"
+    },
+    {
+      "campaign": "modules:20-29",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-21T23:31:53Z",
+      "completed_at": "2026-12-21T23:56:04Z",
+      "duration_s": 1451,
+      "failure_kind": "none",
+      "job_id": 157187968711,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157187968711"
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-21T23:36:06Z",
+      "completed_at": "2026-12-21T23:46:22Z",
+      "duration_s": 616,
+      "failure_kind": "none",
+      "job_id": 157187968860,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157187968860"
+    },
+    {
+      "campaign": "regression",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-21T23:34:05Z",
+      "completed_at": "2026-12-21T23:40:00Z",
+      "duration_s": 355,
+      "failure_kind": "none",
+      "job_id": 157187968810,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157187968810"
+    },
+    {
+      "campaign": "sanity",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-21T23:35:51Z",
+      "completed_at": "2026-12-21T23:42:53Z",
+      "duration_s": 422,
+      "failure_kind": "none",
+      "job_id": 157187968857,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157187968857"
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T00:22:46Z",
+      "completed_at": "2026-12-22T01:11:05Z",
+      "duration_s": 2899,
+      "failure_kind": "none",
+      "job_id": 157234400819,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157234400819"
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:07-10",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T00:22:46Z",
+      "completed_at": "2026-12-22T00:39:11Z",
+      "duration_s": 985,
+      "failure_kind": "none",
+      "job_id": 157234400827,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157234400827"
+    },
+    {
+      "campaign": "functional:BO:catalog:01-02",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T00:22:45Z",
+      "completed_at": "2026-12-22T00:43:37Z",
+      "duration_s": 1252,
+      "failure_kind": "none",
+      "job_id": 157234400899,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157234400899"
+    },
+    {
+      "campaign": "functional:BO:catalog:07-08",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T00:22:47Z",
+      "completed_at": "2026-12-22T01:15:06Z",
+      "duration_s": 3139,
+      "failure_kind": "none",
+      "job_id": 157234400946,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157234400946"
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T00:22:47Z",
+      "completed_at": "2026-12-22T00:33:58Z",
+      "duration_s": 671,
+      "failure_kind": "none",
+      "job_id": 157234400814,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157234400814"
+    },
+    {
+      "campaign": "functional:BO:customer:01",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T00:22:47Z",
+      "completed_at": "2026-12-22T00:34:16Z",
+      "duration_s": 689,
+      "failure_kind": "none",
+      "job_id": 157234400852,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157234400852"
+    },
+    {
+      "campaign": "functional:BO:orders:01-create-orders",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T00:22:45Z",
+      "completed_at": "2026-12-22T00:37:18Z",
+      "duration_s": 873,
+      "failure_kind": "none",
+      "job_id": 157234400929,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157234400929"
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T00:22:59Z",
+      "completed_at": "2026-12-22T00:42:18Z",
+      "duration_s": 1159,
+      "failure_kind": "none",
+      "job_id": 157234400767,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157234400767"
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T00:22:47Z",
+      "completed_at": "2026-12-22T00:36:15Z",
+      "duration_s": 808,
+      "failure_kind": "none",
+      "job_id": 157234400786,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157234400786"
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T00:22:47Z",
+      "completed_at": "2026-12-22T00:34:11Z",
+      "duration_s": 684,
+      "failure_kind": "none",
+      "job_id": 157234400895,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157234400895"
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T00:22:47Z",
+      "completed_at": "2026-12-22T00:42:15Z",
+      "duration_s": 1168,
+      "failure_kind": "none",
+      "job_id": 157234400894,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157234400894"
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T00:22:46Z",
+      "completed_at": "2026-12-22T00:48:53Z",
+      "duration_s": 1567,
+      "failure_kind": "none",
+      "job_id": 157234400835,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157234400835"
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T00:22:47Z",
+      "completed_at": "2026-12-22T00:41:37Z",
+      "duration_s": 1130,
+      "failure_kind": "none",
+      "job_id": 157234400882,
+      "job_url": "https://github.com/SachaFARINEL/PrestaShop/actions/runs/50920395135/job/157234400882"
+    }
+  ]
+}
