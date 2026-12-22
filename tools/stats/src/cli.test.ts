@@ -30,7 +30,7 @@ test('every option is read', () => {
   const options = parseArgs([
     '--repo', 'a/r', '--repo', 'b/r', '--root', 'o/r', '--max-runs', '40', '--max-minutes', '25',
     '--data-dir', './d', '--out', './s', '--csv', './e.csv', '--no-logs',
-    '--rate-floor', '10', '--record', './rec',
+    '--rate-floor', '10', '--record', './rec', '--reread-unknown',
   ]);
   assert.deepEqual(options.repos, ['a/r', 'b/r']);
   assert.equal(options.root, 'o/r');
@@ -40,6 +40,7 @@ test('every option is read', () => {
   assert.equal(options.outDir, './s');
   assert.equal(options.csvPath, './e.csv');
   assert.equal(options.withLogs, false);
+  assert.equal(options.rereadUnknown, true);
   assert.equal(options.rateFloor, 10);
   assert.equal(options.record, './rec');
 });

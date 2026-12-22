@@ -56,6 +56,9 @@ const LOG_HEAD_BYTES = 64 * 1024;
 /** Retries stop at attempt 6 (auto_retry_failed_jobs.yml), so a failure there is final. */
 const MAX_ATTEMPTS = 6;
 
+/** Job logs are kept 90 days at most: past that, reading a run again cannot find more. */
+const LOG_RETENTION_MS = 90 * 24 * 3600 * 1000;
+
 /** How often the index is written out mid-run, so a hard kill costs at most this many runs. */
 const FLUSH_EVERY_RUNS = 25;
 
@@ -114,6 +117,8 @@ export interface CollectOptions {
   withLogs?: boolean;
   /** Also read failing jobs' logs for the scenario that failed. */
   withTests?: boolean;
+  /** Also read again the stored runs that have no version line, while their logs can still exist. */
+  rereadUnknown?: boolean;
   log?: (msg: string) => void;
 }
 
@@ -126,6 +131,7 @@ export async function collect({
   timeBudgetMs,
   withLogs = true,
   withTests = true,
+  rereadUnknown = false,
   log = () => {},
 }: CollectOptions): Promise<CollectStats> {
   const stats: CollectStats = {
@@ -162,7 +168,10 @@ export async function collect({
   }
   log(`${targets.length} repositories to scan`);
 
-  const queue: Array<{ repo: string; run: WorkflowRun }> = [];
+  const reread = rereadUnknown ? await runsWithoutVersion(store) : new Set<string>();
+  if (rereadUnknown) log(`${reread.size} stored runs without a version line will be read again`);
+
+  const queue: Array<{ repo: string; run: WorkflowRun; stored: boolean }> = [];
 
   try {
     // One line per repository, not a periodic summary: listing ~128 forks is its own few
@@ -200,8 +209,9 @@ export async function collect({
         // A run still queued or in progress will be listed again next time, so it can never
         // be stranded by being skipped now.
         if (run.status !== 'completed') continue;
-        if (store.isUpToDate(repo, run)) continue;
-        queue.push({ repo, run });
+        const stored = store.isUpToDate(repo, run);
+        if (stored && !reread.has(Store.key(repo, run.id))) continue;
+        queue.push({ repo, run, stored });
         queued += 1;
       }
       log(
@@ -221,7 +231,7 @@ export async function collect({
     let lastProgressAt = Date.now();
     let done = 0;
 
-    for (const { repo, run } of batch) {
+    for (const { repo, run, stored } of batch) {
       if (timeBudgetMs !== undefined && Date.now() - startedAt >= timeBudgetMs) {
         stats.outOfTime = true;
         log(`stopping early: the time budget is spent, ${batch.length - done} runs left for the next invocation`);
@@ -229,7 +239,9 @@ export async function collect({
       }
       try {
         const runFile = await processRun({ github, store, repo, run, withLogs, withTests, log });
-        await store.saveRun(repo, runFile);
+        // Read again for its version line only: without one the stored file is kept, as it
+        // may hold details of logs that have expired since.
+        if (!stored || runFile.branch_key !== UNKNOWN_BRANCH_KEY) await store.saveRun(repo, runFile);
         stats.runsProcessed += 1;
         stats.executions += runFile.executions.length;
         for (const name of runFile.unclassified_job_names ?? []) unclassified.add(name);
@@ -306,6 +318,17 @@ export function isTestWorkflow(
   return file !== undefined && workflows.includes(file);
 }
 
+/** The stored runs worth reading again: no version line, and logs that can still exist. */
+async function runsWithoutVersion(store: Store, now = Date.now()): Promise<Set<string>> {
+  const keys = new Set<string>();
+  for await (const run of store.allRuns()) {
+    if (run.branch_key !== UNKNOWN_BRANCH_KEY || run.is_security) continue;
+    if (now - Date.parse(run.created_at) > LOG_RETENTION_MS) continue;
+    keys.add(Store.key(run.repo, run.run_id));
+  }
+  return keys;
+}
+
 /** Everything worth keeping about one run. */
 async function processRun({
   github,
@@ -335,6 +358,7 @@ async function processRun({
     repo,
     jobs: BLOCKS_IN_CAMPAIGN_JOBS.has(workflow) ? campaignJobsThatRan(jobs) : jobs,
     branchFromJobName,
+    at: run.created_at,
     withLogs: withLogs && !isSecurity,
     log,
   });
@@ -423,6 +447,7 @@ async function resolveVersion({
   repo,
   jobs,
   branchFromJobName,
+  at,
   withLogs,
   log,
 }: {
@@ -431,6 +456,8 @@ async function resolveVersion({
   repo: string;
   jobs: JobRow[];
   branchFromJobName: string | null;
+  /** Date of the run: which version `develop` was on, when the run recorded none. */
+  at: string;
   withLogs: boolean;
   log: (msg: string) => void;
 }): Promise<ResolvedVersion> {
@@ -448,7 +475,15 @@ async function resolveVersion({
       if (parsed.resolved?.baseBranch) {
         out.baseBranch = parsed.resolved.baseBranch;
         out.psVersion = parsed.resolved.psVersion ?? null;
-        out.branchKey = branchKeyFromRef(parsed.resolved.baseBranch, parsed.resolved.psVersion);
+        out.branchKey = branchKeyFromRef(parsed.resolved.baseBranch, parsed.resolved.psVersion, at);
+        out.source = 'resolved-log';
+        return out;
+      }
+      // A run launched from a branch that has no pull request prints no target branch, only
+      // its version line. The `(version)` label tells it from the older matrix key.
+      if (parsed.resolved?.branchKeyIsVersion && parsed.resolved.branchKey) {
+        out.psVersion = parsed.resolved.psVersion ?? null;
+        out.branchKey = branchKeyFromRef(parsed.resolved.branchKey, parsed.resolved.psVersion, at);
         out.source = 'resolved-log';
         return out;
       }
@@ -458,7 +493,7 @@ async function resolveVersion({
         const pr = await lookupPr({ github, store, number: Number(out.prNumber), log });
         if (pr?.base_ref) {
           out.baseBranch = pr.base_ref;
-          out.branchKey = branchKeyFromRef(pr.base_ref);
+          out.branchKey = branchKeyFromRef(pr.base_ref, parsed.resolved?.psVersion, at);
           out.source = 'pr-lookup';
           return out;
         }
@@ -468,7 +503,7 @@ async function resolveVersion({
 
   if (branchFromJobName) {
     out.baseBranch = branchFromJobName;
-    out.branchKey = branchKeyFromRef(branchFromJobName);
+    out.branchKey = branchKeyFromRef(branchFromJobName, null, at);
     out.source = 'job-name';
     return out;
   }

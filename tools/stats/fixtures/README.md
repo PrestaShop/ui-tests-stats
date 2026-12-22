@@ -21,6 +21,7 @@ written to *not* have:
 | `jobs-49276071138.json` | `ui_tests.yml`, 45 green campaigns in a run that is red only because of `Check the tested commit`: the tested branch moved during the run |
 | `log-core-failure.txt` | A failed campaign of `ui_tests.yml` launched from the pull request's branch: no `PR_NUMBER` input, the pull request is in the `pr_number` line of the resolved block, under the header of the core |
 | `log-core-pass.txt` | A green campaign of `ui_tests.yml` launched with a pull request number, on MariaDB |
+| `log-core-no-pr.txt` | A green campaign of `ui_tests.yml` launched from a branch that has no pull request: `pr_number` and `base_branch (PR target)` are printed empty, and `branch_key (version)` is the only line giving the version |
 
 They are trimmed to what the parsers read. The logs keep the inputs block and the mocha
 report with a marker where the docker output was cut; successful jobs keep no `steps`, since

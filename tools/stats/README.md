@@ -72,7 +72,7 @@ Vite builds `ui/` into the static page the aggregator publishes.
 | `src/github.ts` | REST client: runs, jobs, logs (byte ranges), pull requests. Retries transient failures, stops at a rate-limit floor |
 | `src/executions.ts` | Job rows → real campaign executions. The dedupe rule above, campaign names, test vs infra failures |
 | `src/parse-log.ts` | Job log → dispatch inputs, resolved PrestaShop version, failing test |
-| `src/branch-key.ts` | A pull request's target branch → version line (`develop`, `9.2.x`, …) |
+| `src/branch-key.ts` | What a run tested → version line (`9.3.x`, `9.2.x`, …), `develop` included |
 | `src/collect.ts` | One invocation: list every repository, diff against the index, store what is new |
 | `src/metrics.ts` | The statistics. Imported by the aggregator **and** by the dashboard, so the page and the generated summary cannot disagree |
 | `src/dataset.ts` | Packs run files into one small file the browser downloads whole; CSV export (on demand, `--csv`) |
@@ -150,6 +150,11 @@ A run enters the work queue when its id is unknown, its attempt count has grown,
 finished since it was last seen. `--max-runs` caps how many are *processed*, never how many
 are listed, so a long backlog drains over several invocations with no cursor to maintain.
 
+A stored run is otherwise never read again. `--reread-unknown` (the "read again" box of a
+manual run of the workflow) also queues the runs stored without a version line in the last
+90 days, the retention of their logs: that is how runs stored before a fix of the version
+resolution get it. A run that still has no version line keeps its stored file.
+
 ## Resolving the PrestaShop version
 
 Tried in this order, and the source is recorded on each run as `branch_key_source`:
@@ -157,7 +162,8 @@ Tried in this order, and the source is recorded on each run as `branch_key_sourc
 1. **`resolved-log`** — the `Resolved from PR / detected PrestaShop version:` block in a job
    log (`Resolved from the pull request / the tested code:` in the core), read from a 64 KB
    head range rather than the whole ~274 KB log. In the core only the campaign jobs print it,
-   so the log of a campaign that ran is the one read.
+   so the log of a campaign that ran is the one read. A core run launched from a branch that
+   has no pull request prints no target branch: its `branch_key (version)` line is used.
 2. **`pr-lookup`** — the pull request's target branch, using the `PR_NUMBER` found in the
    log's inputs block. Works for closed pull requests, and is cached by PR number.
 3. **`job-name`** — an older generation put the branch in the job name
@@ -166,10 +172,21 @@ Tried in this order, and the source is recorded on each run as `branch_key_sourc
 The order is deliberately not cheapest-first. Only `base_branch (PR target)` means the same
 thing in every generation: one older workflow printed `branch_key (matrix key): develop` on
 a run whose pull request targeted 9.2.x, and named its jobs to match, so trusting either
-would file those runs under the wrong version.
+would file those runs under the wrong version. `branch_key` is only read under its
+`(version)` label, and only when the block has no target branch.
 
 Runs whose version cannot be resolved are kept with `branch_key: "unknown"` and shown as
 their own bucket, never quietly merged into another version.
+
+`develop` is not a version line: it builds a different version every year, and its runs
+would end up mixed with those of the next one. A run targeting `develop` is filed under the
+version it tested (`ps_version`, which the workflows read from `src/Core/Version.php`):
+`9.3.x` today, and whatever `develop` is bumped to next, with nothing to change here. Its
+target stays in `base_branch`. A run that recorded no version (older workflows, expired
+logs) takes the line `develop` was on that day, from the dates of the merges that changed
+that file on `develop` (`DEVELOP_LINES` in `src/branch-key.ts`); it can be off for a run of
+the days around a bump. Run files stored while `develop` was still a key keep it, and are
+filed the same way when the site is built.
 
 The pull request number comes from the `PR_NUMBER` input, or from the `pr_number` line of
 the resolved block: the core workflow finds the pull request from the launched branch, and

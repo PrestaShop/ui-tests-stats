@@ -14,6 +14,7 @@ const PASS = fixture('log-current-pass.txt'); //      functional:BO:login, all g
 const LEGACY = fixture('log-legacy.txt'); //          older generation, branch also in the job name
 const CORE_FAILURE = fixture('log-core-failure.txt'); // ui_tests.yml of the core, launched from the PR branch
 const CORE_PASS = fixture('log-core-pass.txt'); //       ui_tests.yml, launched with a PR number, MariaDB
+const CORE_NO_PR = fixture('log-core-no-pr.txt'); //     ui_tests.yml, launched from a branch without pull request
 
 test('timestamps, ANSI codes and the BOM are stripped', () => {
   const lines = cleanLines('﻿2026-09-10T11:55:26.7718598Z \x1b[36;1mhello\x1b[0m\r\n2026-09-10T11:55:27.0Z bye');
@@ -322,6 +323,19 @@ test('the blocks of the core workflow are read, pull request included', () => {
   assert.equal(launchedWithNumber.inputs!.DB_SERVER, 'mariadb');
   assert.equal(launchedWithNumber.resolved!.prNumber, '43895');
   assert.equal(launchedWithNumber.resolved!.phpVersion, '8.5');
+});
+
+test('a core run without pull request only has its version line', () => {
+  const { inputs, resolved, summary } = parseLog(CORE_NO_PR);
+  assert.equal(inputs!.PR_NUMBER, undefined);
+  assert.equal(inputs!.DB_SERVER, 'mariadb');
+  // Both lines are printed, with nothing after the colon.
+  assert.equal(resolved!.prNumber, undefined);
+  assert.equal(resolved!.baseBranch, undefined);
+  assert.equal(resolved!.branchKey, '9.2.x');
+  assert.equal(resolved!.branchKeyIsVersion, true);
+  assert.equal(resolved!.psVersion, '9.2.3');
+  assert.deepEqual(summary, { passing: 141, failing: 0, pending: 0 });
 });
 
 test('the failing scenario of a core campaign is read', () => {

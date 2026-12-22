@@ -10,6 +10,7 @@ import { cp, mkdir, rm, stat, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+import { withVersionLine } from './branch-key.js';
 import { encodeDataset, toCsv } from './dataset.js';
 import { campaignStats, filterRuns, runLevelStats, weeklyTrend } from './metrics.js';
 import { Store, writeJson } from './store.js';
@@ -35,7 +36,8 @@ export async function aggregate({ dataDir, outDir, csvPath, log = () => {} }: Ag
   const startedAt = Date.now();
   const store = new Store(dataDir);
   const runs: RunFile[] = [];
-  for await (const run of store.allRuns()) runs.push(run);
+  // Files stored while `develop` was a key are filed under the version line they tested.
+  for await (const run of store.allRuns()) runs.push(withVersionLine(run));
   log(`${runs.length} runs loaded from ${dataDir} (${Date.now() - startedAt} ms)`);
 
   const dataOut = join(outDir, 'data');

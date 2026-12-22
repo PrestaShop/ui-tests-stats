@@ -29,6 +29,10 @@ on:
         description: Limit to a single repository, e.g. jolelievre/PrestaShop (optional)
         required: false
         default: ''
+      reread_unknown:
+        description: Also read again the runs stored without a version (last 90 days)
+        type: boolean
+        default: false
 
 # Never let a manual backfill and the daily run write the data branch at the same time.
 concurrency:
@@ -112,6 +116,7 @@ jobs:
           HAS_TOKEN: ${{ (secrets.STATS_GH_TOKEN != '' || secrets.JARVIS_TOKEN != '') }}
           MAX_RUNS: ${{ inputs.max_runs || '150' }}
           ONLY_REPO: ${{ inputs.repo }}
+          REREAD_UNKNOWN: ${{ inputs.reread_unknown }}
         run: |
           # `github.token` is scoped to this repository, so it cannot read a fork's job logs
           # at all. Falling back to it keeps the job green while collecting only upstream
@@ -126,6 +131,7 @@ jobs:
           # The job is cancelled after 60 minutes: stop before, so what was stored is published.
           ARGS=(--data-dir ../data/data --out ../data/docs --max-runs "$MAX_RUNS" --max-minutes 40)
           if [ -n "$ONLY_REPO" ]; then ARGS+=(--repo "$ONLY_REPO"); fi
+          if [ "$REREAD_UNKNOWN" = "true" ]; then ARGS+=(--reread-unknown); fi
           node tools/stats/dist/run.js "${ARGS[@]}"
 
       - name: Commit the new data

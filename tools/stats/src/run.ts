@@ -32,6 +32,7 @@ Usage: node tools/stats/dist/run.js [options]
   --out <path>          Where the site is generated. Default: ./site
   --csv <path>          Also write the flat one-row-per-execution CSV export there
   --no-logs             Skip log reads (faster, but the version of recent runs is less precise)
+  --reread-unknown      Also read again the runs stored without a version line (last 90 days)
   --aggregate-only      Rebuild the site from stored run files without calling GitHub
   --collect-only        Pull without rebuilding the site
   --record <dir>        Save every API response for later replay
@@ -49,6 +50,7 @@ export interface Options {
   outDir: string;
   csvPath: string | null;
   withLogs: boolean;
+  rereadUnknown: boolean;
   collect: boolean;
   aggregate: boolean;
   record: string | null;
@@ -86,6 +88,7 @@ export function parseArgs(argv: string[]): Options {
     outDir: './site',
     csvPath: null,
     withLogs: true,
+    rereadUnknown: false,
     collect: true,
     aggregate: true,
     record: null,
@@ -111,6 +114,7 @@ export function parseArgs(argv: string[]): Options {
       case '--out': options.outDir = next(); break;
       case '--csv': options.csvPath = next(); break;
       case '--no-logs': options.withLogs = false; break;
+      case '--reread-unknown': options.rereadUnknown = true; break;
       case '--aggregate-only': options.collect = false; break;
       case '--collect-only': options.aggregate = false; break;
       case '--record': options.record = next(); break;
@@ -163,6 +167,7 @@ async function main(): Promise<void> {
       maxRuns: options.maxRuns,
       timeBudgetMs: options.maxMinutes === null ? undefined : options.maxMinutes * 60_000,
       withLogs: options.withLogs,
+      rereadUnknown: options.rereadUnknown,
       log,
     });
 
