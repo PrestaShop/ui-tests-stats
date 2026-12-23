@@ -9,7 +9,7 @@ import { fileURLToPath } from 'node:url';
 import { collect, isTestWorkflow, isFinal, TEST_WORKFLOWS, type CollectOptions, type Source } from './collect.js';
 import type { JobRow } from './executions.js';
 import { RateLimitReached, type GitHub, type WorkflowRun } from './github.js';
-import { Store } from './store.js';
+import { readJson, Store } from './store.js';
 import type { RunFile } from './types.js';
 
 test('only the UI test workflows are collected', () => {
@@ -763,15 +763,27 @@ test('a source with an alias is stored under it, without its name or a link to i
 test('a source that also tests code that is not public only keeps the runs said to be on public code', async () => {
   await withStore(async (_dir, store) => {
     const block = (line: string) => ['Resolved from the pull request / the tested code:', '  base_branch (PR target): 9.2.x', line].join('\n');
-    const logs: Record<number, string> = { 7: block('  core_public: true'), 8: block('  core_public: false'), 9: block('  ps_version: 9.2.3') };
+    const logs: Record<number, string> = {
+      7: block('  core_public: true'),
+      8: block('  core_public: false'),
+      9: block('  ps_version: 9.2.3'),
+      11: block('  core_public: false'),
+    };
+    const [campaign] = jobRows(11, 'Campaign (sanity)');
     const github = new FakeGitHub({
-      runs: { [BUILDER]: [7, 8, 9, 10].map((id) => builderRun(id, { event: 'pull_request' })) },
+      runs: { [BUILDER]: [7, 8, 9, 10, 11].map((id) => builderRun(id, { event: 'pull_request' })) },
       jobs: {
         7: jobRows(7, 'Campaign (sanity)'),
         8: jobRows(8, 'Campaign (sanity)').map((job) => ({ ...job, conclusion: 'failure', steps: [{ name: 'Run the campaign', conclusion: 'failure' }] })),
         9: jobRows(9, 'Campaign (sanity)'),
         // Stopped before its campaigns: it has no result to give away.
         10: [],
+        // Marked aborted for its first build, and its campaigns ran on the retry.
+        11: [
+          { ...campaign!, id: 111, name: 'Build release', conclusion: 'failure' },
+          { ...campaign!, id: 112, name: 'Build release', run_attempt: 2 },
+          { ...campaign!, run_attempt: 2 },
+        ],
       },
     });
     github.onListJobs = async (runId) => {
@@ -785,16 +797,18 @@ test('a source that also tests code that is not public only keeps the runs said 
     for await (const r of store.allRuns()) stored.push(r);
     stored.sort((a, b) => a.run_id - b.run_id);
     assert.deepEqual(stored.map((r) => [r.run_id, r.aborted]), [[7, false], [10, true]]);
-    assert.deepEqual([stats.runsProcessed, stats.runsLeftOut], [4, 2]);
+    assert.deepEqual([stats.runsProcessed, stats.runsLeftOut], [5, 3]);
     // Nothing of a run left out is written, its place in the index included.
     assert.deepEqual(Object.keys(store.index.runs).sort(), [`${BUILDER}#10`, `${BUILDER}#7`]);
     // Read once, for its block: its failing tests are not looked for.
     assert.equal(github.seenLogs.filter((job) => job === 80).length, 1);
 
     // A source that does not ask for it keeps them all.
-    await withStore(async (_other, all) => {
+    await withStore(async (other, all) => {
       await collect({ github: github as unknown as GitHub, store: all, sources: [DESCRIBED], withTests: false });
-      assert.equal(Object.keys(all.index.runs).length, 4);
+      assert.equal(Object.keys(all.index.runs).length, 5);
+      const retried = (await readJson<RunFile>(join(other, 'runs', 'acme', '11.json')))!;
+      assert.deepEqual([retried.aborted, retried.executions.length], [true, 1]);
     });
   });
 });

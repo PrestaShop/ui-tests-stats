@@ -399,7 +399,8 @@ async function processRun({
     store,
     repo,
     // A source that names its own jobs prints the blocks in its campaign jobs, like ui_tests.yml.
-    jobs: BLOCKS_IN_CAMPAIGN_JOBS.has(workflow) || shapes ? campaignJobsThatRan(jobs, shapes) : jobs,
+    // With publicCoreOnly no other job is read: a run kept without a campaign then holds nothing of a log.
+    jobs: BLOCKS_IN_CAMPAIGN_JOBS.has(workflow) || shapes || source?.publicCoreOnly ? campaignJobsThatRan(jobs, shapes) : jobs,
     branchFromJobName,
     at: run.created_at,
     declaredBase,
@@ -413,8 +414,9 @@ async function processRun({
   // A failed shop prebuild means the campaigns never ran. Recording them as failures would
   // invent ~45 phantom failures per run, so the run is marked and left out of the rates.
   const aborted = buildShopFailed || executions.length === 0;
-  // The data is public. A run where no campaign ran has no result to give away.
-  if (source?.publicCoreOnly && !aborted && !version.corePublic) return null;
+  // The data is public. Only a run without a campaign job has no result to give away: `aborted`
+  // does not tell, it is also true when the build failed once and a retry ran the campaigns.
+  if (source?.publicCoreOnly && executions.length > 0 && !version.corePublic) return null;
 
   if (withTests && !isSecurity) {
     await attachFailingTests({ github, repo, executions, log });

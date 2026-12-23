@@ -256,9 +256,10 @@ Resolved from the pull request / the tested code:
 What is pushed here is public, the version and the failing tests of a run included. With
 `public_core_only`, a run whose block does not say `core_public: true` is therefore not
 stored, nor indexed: one on a private repository, and also one whose log could not be read,
-which is read again by the next collection. A run where no campaign ran has no block and no
-result, and is kept as aborted. It is for the workflow to say what is public, by asking
-GitHub for the visibility of the repository it tests rather than by its name.
+which is read again by the next collection. Only a run without any campaign job, stopped
+before them, is kept without that line, as aborted: it has no result, and nothing of a log,
+since the block is then only read in the campaign jobs. It is for the workflow to say what is
+public, by asking GitHub for the visibility of the repository it tests rather than by its name.
 
 **2. It collects with the action of this repository**, which runs the tool at the commit the
 action is called at, into a checkout of a data branch that it alone writes:
