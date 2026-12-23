@@ -325,6 +325,14 @@ test('the blocks of the core workflow are read, pull request included', () => {
   assert.equal(launchedWithNumber.resolved!.phpVersion, '8.5');
 });
 
+test('a block says whether the tested code is public', () => {
+  const block = (line: string) => parseResolved(['Resolved from the pull request / the tested code:', '  base_branch (PR target): 9.2.x', line]);
+
+  assert.equal(block('  core_public:             true')!.corePublic, true);
+  assert.equal(block('  core_public:             false')!.corePublic, false);
+  assert.equal(block('  ps_version:              9.2.3')!.corePublic, undefined);
+});
+
 test('a core run without pull request only has its version line', () => {
   const { inputs, resolved, summary } = parseLog(CORE_NO_PR);
   assert.equal(inputs!.PR_NUMBER, undefined);

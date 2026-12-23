@@ -1,7 +1,7 @@
 import { test } from 'vitest';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { mkdtemp, rm } from 'node:fs/promises';
+import { mkdtemp, readdir, readFile, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -728,6 +728,74 @@ test('a workflow with a declared branch needs no log to be filed', async () => {
     assert.equal(stored[0]!.branch_key_source, 'declared');
     // The version develop was on in June 2026.
     assert.equal(stored[0]!.branch_key, '9.2.x');
+  });
+});
+
+test('a source with an alias is stored under it, without its name or a link to its runs', async () => {
+  await withStore(async (dir, store) => {
+    const github = new FakeGitHub({
+      runs: { [BUILDER]: [{ ...builderRun(4), html_url: `https://github.com/${BUILDER}/actions/runs/4` }] },
+      jobs: { 4: jobRows(4, 'Campaign (sanity)').map((job) => ({ ...job, html_url: `https://github.com/${BUILDER}/actions/runs/4/job/40` })) },
+    });
+    const sources = [{ ...DESCRIBED, alias: 'classic/ui-tests' }];
+
+    await collect({ github: github as unknown as GitHub, store, sources, withTests: false });
+
+    const stored: RunFile[] = [];
+    for await (const r of store.allRuns()) stored.push(r);
+    assert.deepEqual([stored[0]!.repo, stored[0]!.owner, stored[0]!.html_url], ['classic/ui-tests', 'classic', '']);
+    // The ids stay, for who can open the repository.
+    assert.deepEqual(stored[0]!.executions.map((e) => [e.job_id, e.job_url]), [[40, null]]);
+
+    const files = (await readdir(dir, { recursive: true, withFileTypes: true })).filter((entry) => entry.isFile());
+    assert.deepEqual(files.map((file) => file.name).sort(), ['4.json', 'index.json']);
+    for (const file of files) {
+      const content = await readFile(join(file.parentPath, file.name), 'utf8');
+      assert.ok(!content.includes('acme') && !content.includes('github.com'), `${file.name} names the repository`);
+    }
+
+    // It is found again under its alias, and not read twice.
+    const again = await collect({ github: github as unknown as GitHub, store, sources, withTests: false });
+    assert.equal(again.runsQueued, 0);
+  });
+});
+
+test('a source that also tests code that is not public only keeps the runs said to be on public code', async () => {
+  await withStore(async (_dir, store) => {
+    const block = (line: string) => ['Resolved from the pull request / the tested code:', '  base_branch (PR target): 9.2.x', line].join('\n');
+    const logs: Record<number, string> = { 7: block('  core_public: true'), 8: block('  core_public: false'), 9: block('  ps_version: 9.2.3') };
+    const github = new FakeGitHub({
+      runs: { [BUILDER]: [7, 8, 9, 10].map((id) => builderRun(id, { event: 'pull_request' })) },
+      jobs: {
+        7: jobRows(7, 'Campaign (sanity)'),
+        8: jobRows(8, 'Campaign (sanity)').map((job) => ({ ...job, conclusion: 'failure', steps: [{ name: 'Run the campaign', conclusion: 'failure' }] })),
+        9: jobRows(9, 'Campaign (sanity)'),
+        // Stopped before its campaigns: it has no result to give away.
+        10: [],
+      },
+    });
+    github.onListJobs = async (runId) => {
+      github.logText = logs[runId] ?? '';
+    };
+    const sources = [{ ...DESCRIBED, publicCoreOnly: true }];
+
+    const stats = await collect({ github: github as unknown as GitHub, store, sources });
+
+    const stored: RunFile[] = [];
+    for await (const r of store.allRuns()) stored.push(r);
+    stored.sort((a, b) => a.run_id - b.run_id);
+    assert.deepEqual(stored.map((r) => [r.run_id, r.aborted]), [[7, false], [10, true]]);
+    assert.deepEqual([stats.runsProcessed, stats.runsLeftOut], [4, 2]);
+    // Nothing of a run left out is written, its place in the index included.
+    assert.deepEqual(Object.keys(store.index.runs).sort(), [`${BUILDER}#10`, `${BUILDER}#7`]);
+    // Read once, for its block: its failing tests are not looked for.
+    assert.equal(github.seenLogs.filter((job) => job === 80).length, 1);
+
+    // A source that does not ask for it keeps them all.
+    await withStore(async (_other, all) => {
+      await collect({ github: github as unknown as GitHub, store: all, sources: [DESCRIBED], withTests: false });
+      assert.equal(Object.keys(all.index.runs).length, 4);
+    });
   });
 });
 

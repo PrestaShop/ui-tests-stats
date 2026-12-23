@@ -32,6 +32,19 @@ test('a described source is read with its job names as patterns', () => {
   assert.ok(source.jobs!.testStep!.test('Run the campaign'));
 });
 
+test('an alias is read, and refused when it could not stand for one repository', () => {
+  assert.equal(toSource(described).alias, undefined);
+  assert.equal(toSource({ ...described, alias: 'classic/ui-tests' }).alias, 'classic/ui-tests');
+  assert.throws(() => toSource({ ...described, alias: 'classic' }), /"alias" must be owner\/name/);
+  assert.throws(() => toSource({ ...described, alias: 'classic/ui-tests', forks: true }), /"alias" cannot be used with "forks"/);
+});
+
+test('a source says when only its runs on public code are kept', () => {
+  assert.equal(toSource(described).publicCoreOnly, undefined);
+  assert.equal(toSource({ ...described, public_core_only: true }).publicCoreOnly, true);
+  assert.throws(() => toSource({ ...described, public_core_only: 'yes' }), /"public_core_only" must be true or false/);
+});
+
 test('a described source is the repository alone unless its forks are asked for', () => {
   assert.equal(toSource(described).forks, false);
   assert.equal(toSource({ ...described, forks: true, forks_pushed_since: '2026-12-01' }).forks, true);

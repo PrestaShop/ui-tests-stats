@@ -203,14 +203,16 @@ during the run. It is not a campaign: a run that is red only there counts as gre
 
 The sources built in here are the public ones. A repository that runs the campaigns on
 something else, an edition built on the core for instance, collects its own runs with this
-tool and pushes them here: its name, its job names and its credentials stay with it, and this
-repository reads none of its API.
+tool and pushes them here: its job names and its credentials stay with it, its name too when
+it gives an alias, and this repository reads none of its API.
 
 **1. It describes its source** in a JSON file of its own, one object or a list:
 
 ```json
 {
   "repository": "owner/name",
+  "alias": "classic/ui-tests",
+  "public_core_only": true,
   "workflows": ["ui-tests.yml"],
   "events": ["schedule", "pull_request", "workflow_dispatch"],
   "edition": "classic",
@@ -230,6 +232,8 @@ repository reads none of its API.
 | Key | Meaning |
 |---|---|
 | `repository`, `workflows` | Where the runs are, and the workflow files that are campaigns |
+| `alias` | The `owner/name` its runs are stored under, for a repository whose name is not to be published. The links to its runs and jobs are then left out, their ids are kept: the dashboard lists such a run as text |
+| `public_core_only` | `true` when it also tests code that is not public: a run is then kept only when its block says `core_public: true` (see below) |
 | `events` | The events whose runs are collected. Default: `workflow_dispatch` alone. A pull request run waiting for an approval is left out until it has run |
 | `edition` | Stored on each run, and a filter of the dashboard. Its pull request numbers are not kept: they are not those of the core |
 | `database` | The database its campaigns run on, for the runs that print none |
@@ -239,14 +243,22 @@ repository reads none of its API.
 | `forks`, `forks_pushed_since` | `true` to scan its forks too. Default: the repository alone |
 
 For its version line its campaign jobs print the block of the core workflow (see "Resolving
-the PrestaShop version"), where a `database:` line is also read:
+the PrestaShop version"), where a `database:` and a `core_public:` line are also read:
 
 ```
 Resolved from the pull request / the tested code:
   base_branch (PR target): develop
   ps_version:              9.3.0
   database:                mysql
+  core_public:             true
 ```
+
+What is pushed here is public, the version and the failing tests of a run included. With
+`public_core_only`, a run whose block does not say `core_public: true` is therefore not
+stored, nor indexed: one on a private repository, and also one whose log could not be read,
+which is read again by the next collection. A run where no campaign ran has no block and no
+result, and is kept as aborted. It is for the workflow to say what is public, by asking
+GitHub for the visibility of the repository it tests rather than by its name.
 
 **2. It collects with the action of this repository**, which runs the tool at the commit the
 action is called at, into a checkout of a data branch that it alone writes:

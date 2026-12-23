@@ -35,9 +35,13 @@ const workflows = computed(() => facet(inEdition.value, 'workflow'));
 const editions = computed(() => facet(props.runs, 'edition'));
 const events = computed(() => facet(inEdition.value, 'event'));
 
-// A choice made in one edition may not exist in the other, and would then filter everything out unseen.
+// A choice the new edition does not offer would filter everything out behind an empty select.
+// One it offers is kept, to compare the editions on it.
 watch(() => model.value.edition, () => {
-  Object.assign(model.value, { owner: '', workflow: '', event: '' });
+  const offered = { branchKey: branches, db: databases, owner: owners, workflow: workflows, event: events };
+  for (const [key, values] of Object.entries(offered) as Array<[keyof typeof offered, typeof branches]>) {
+    if (!values.value.includes(model.value[key])) model.value[key] = '';
+  }
 });
 
 const EVENTS: Record<string, string> = { schedule: 'Nightly', pull_request: 'Pull request', workflow_dispatch: 'Manual' };

@@ -163,6 +163,15 @@ test('a dataset packed before the repository name was stored still links to ga.t
   assert.equal(run!.html_url, sample[0]!.html_url);
 });
 
+test('a run stored without a link gets none back', () => {
+  const aliased: RunFile = { ...sample[0]!, repo: 'classic/ui-tests', owner: 'classic', run_id: 78, html_url: '' };
+  const decoded = decodeDataset(encodeDataset([sample[0]!, aliased]));
+  const byId = Object.fromEntries(decoded.map((r) => [r.run_id, r]));
+
+  assert.deepEqual([byId[78]!.repo, byId[78]!.html_url], ['classic/ui-tests', '']);
+  assert.equal(byId[34473576823]!.html_url, sample[0]!.html_url);
+});
+
 test('the edition and what started the run survive the packing', () => {
   const classic: RunFile = { ...sample[0]!, run_id: 77, edition: 'classic', event: 'schedule' };
   const [core, nightly] = decodeDataset(encodeDataset([sample[0]!, classic]));

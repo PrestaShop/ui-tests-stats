@@ -199,6 +199,7 @@ async function main(): Promise<void> {
           + `${(github.requestCount / stats.runsProcessed).toFixed(1)} requests per run`,
       );
     }
+    if (stats.runsLeftOut > 0) log(`${stats.runsLeftOut} runs left out: their jobs do not say their core is public`);
     if (stats.rateLimited) log('stopped on the rate-limit floor; re-run to continue');
     if (stats.outOfTime) log('stopped on the time budget; re-run to continue');
     if (stats.runsQueued > stats.runsProcessed) {

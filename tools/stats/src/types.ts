@@ -71,6 +71,7 @@ export interface RunFile {
   conclusion?: string | null;
   created_at: string;
   updated_at?: string | null;
+  /** Empty for a source stored under an alias. */
   html_url: string;
   is_security: boolean;
   /** The shop prebuild failed or no campaign ran, so this run says nothing about any campaign. */

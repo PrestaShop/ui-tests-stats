@@ -25,6 +25,8 @@ export const DATASET_VERSION = 1;
 
 const ABORTED = 1;
 const SECURITY = 2;
+/** The run file gives no link: its `repo` is an alias, not an address. */
+const UNLINKED = 4;
 
 /** @param runs run files as written by collect.ts */
 export function encodeDataset(runs: RunFile[]): PackedDataset {
@@ -60,6 +62,7 @@ export function encodeDataset(runs: RunFile[]): PackedDataset {
     let flags = 0;
     if (run.aborted) flags |= ABORTED;
     if (run.is_security) flags |= SECURITY;
+    if (!run.html_url) flags |= UNLINKED;
 
     packedRuns.push([
       run.run_id,
@@ -144,7 +147,7 @@ export function decodeDataset(dataset: PackedDataset): DecodedRun[] {
       edition: maybe('edition', r[11]),
       // Every run stored before the event was kept had been launched by hand.
       event: maybe('event', r[12]) ?? 'workflow_dispatch',
-      html_url: `https://github.com/${repo}/actions/runs/${r[0]}`,
+      html_url: (r[8] ?? 0) & UNLINKED ? '' : `https://github.com/${repo}/actions/runs/${r[0]}`,
       executions: [],
     };
   });

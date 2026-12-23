@@ -36,6 +36,14 @@ export interface Source {
   database?: string;
   /** Its job and step names, when they are not the ones executions.ts knows. */
   jobs?: JobShapes;
+  /** Keep a run only when its jobs print `core_public: true`: this source also tests code that is not public. */
+  publicCoreOnly?: boolean;
+  /** The `owner/name` its runs are stored under, to keep its own name and the links to its runs out of the data. */
+  alias?: string;
+}
+
+function storedName(repo: string, source?: Source): string {
+  return source?.alias ?? repo;
 }
 
 /** Both tools run side by side until ga.tests.ui.pr is archived, so both are read. */
@@ -104,6 +112,8 @@ export interface CollectStats {
   runsListed: number;
   runsQueued: number;
   runsProcessed: number;
+  /** Read, and not stored: nothing says their core is public. */
+  runsLeftOut: number;
   runsFailed: number;
   executions: number;
   rateLimited: boolean;
@@ -157,6 +167,7 @@ export async function collect({
     runsListed: 0,
     runsQueued: 0,
     runsProcessed: 0,
+    runsLeftOut: 0,
     runsFailed: 0,
     executions: 0,
     rateLimited: false,
@@ -228,8 +239,9 @@ export async function collect({
         // Waiting for an approval, nothing ran. Once approved it runs under the same attempt,
         // so a file stored now would never be read again.
         if (run.conclusion === 'action_required') continue;
-        const stored = store.isUpToDate(repo, run);
-        if (stored && !reread.has(Store.key(repo, run.id))) continue;
+        const name = storedName(repo, source);
+        const stored = store.isUpToDate(name, run);
+        if (stored && !reread.has(Store.key(name, run.id))) continue;
         queue.push({ repo, run, stored, source });
         queued += 1;
       }
@@ -258,12 +270,18 @@ export async function collect({
       }
       try {
         const runFile = await processRun({ github, store, repo, run, source, withLogs, withTests, log });
-        // Read again for its version line only: without one the stored file is kept, as it
-        // may hold details of logs that have expired since.
-        if (!stored || runFile.branch_key !== UNKNOWN_BRANCH_KEY) await store.saveRun(repo, runFile);
         stats.runsProcessed += 1;
-        stats.executions += runFile.executions.length;
-        for (const name of runFile.unclassified_job_names ?? []) unclassified.add(name);
+        if (runFile === null) {
+          // Not indexed either: it is read again next time, in case its log was only unreadable.
+          stats.runsLeftOut += 1;
+          log(`run ${repo}#${run.id} left out: its jobs do not say its core is public`);
+        } else {
+          // Read again for its version line only: without one the stored file is kept, as it
+          // may hold details of logs that have expired since.
+          if (!stored || runFile.branch_key !== UNKNOWN_BRANCH_KEY) await store.saveRun(storedName(repo, source), runFile);
+          stats.executions += runFile.executions.length;
+          for (const name of runFile.unclassified_job_names ?? []) unclassified.add(name);
+        }
       } catch (err) {
         // A rate-limit stop is global: nothing further in the queue could succeed either.
         if (err instanceof RateLimitReached) throw err;
@@ -367,7 +385,7 @@ async function processRun({
   withLogs: boolean;
   withTests: boolean;
   log: (msg: string) => void;
-}): Promise<RunFile> {
+}): Promise<RunFile | null> {
   const jobs = await github.listRunJobs(repo, run.id);
   const shapes = source?.jobs;
   const { executions, branchFromJobName, buildShopFailed, rawRows, unclassified } = toExecutions(jobs, shapes);
@@ -392,17 +410,21 @@ async function processRun({
     log,
   });
 
+  // A failed shop prebuild means the campaigns never ran. Recording them as failures would
+  // invent ~45 phantom failures per run, so the run is marked and left out of the rates.
+  const aborted = buildShopFailed || executions.length === 0;
+  // The data is public. A run where no campaign ran has no result to give away.
+  if (source?.publicCoreOnly && !aborted && !version.corePublic) return null;
+
   if (withTests && !isSecurity) {
     await attachFailingTests({ github, repo, executions, log });
   }
 
-  // A failed shop prebuild means the campaigns never ran. Recording them as failures would
-  // invent ~45 phantom failures per run, so the run is marked and left out of the rates.
-  const aborted = buildShopFailed || executions.length === 0;
+  const name = storedName(repo, source);
 
   return {
-    repo,
-    owner: repo.split('/')[0]!,
+    repo: name,
+    owner: name.split('/')[0]!,
     run_id: run.id,
     run_number: run.run_number,
     run_attempt: Number(run.run_attempt) || 1,
@@ -411,7 +433,8 @@ async function processRun({
     conclusion: run.conclusion ?? null,
     created_at: run.created_at,
     updated_at: run.updated_at ?? null,
-    html_url: run.html_url ?? '',
+    // A link would give away the name the alias stands for.
+    html_url: source?.alias ? '' : run.html_url ?? '',
     is_security: isSecurity,
     aborted,
     final: isFinal(run),
@@ -427,7 +450,7 @@ async function processRun({
     ...(run.event ? { event: run.event } : {}),
     raw_job_rows: rawRows,
     ...(unclassified.length > 0 ? { unclassified_job_names: unclassified } : {}),
-    executions,
+    executions: source?.alias ? executions.map((execution) => ({ ...execution, job_url: null })) : executions,
   };
 }
 
@@ -460,6 +483,7 @@ interface ResolvedVersion {
   db?: string | null;
   baseBranch?: string;
   psVersion?: string | null;
+  corePublic?: boolean;
 }
 
 /**
@@ -503,6 +527,7 @@ async function resolveVersion({
   if (withLogs) {
     const parsed = await readRunLog({ github, repo, jobs });
     if (parsed) {
+      out.corePublic = parsed.resolved?.corePublic === true;
       if (parsed.inputs) {
         out.prNumber = parsed.inputs.PR_NUMBER ?? parsed.inputs.pr_number ?? null;
         out.db = (parsed.inputs.DB_SERVER ?? parsed.inputs.database ?? null) as string | null;
