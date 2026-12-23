@@ -14084,8 +14084,43 @@
       "run_attempt": 1,
       "status": "completed",
       "updated_at": "2026-12-22T10:02:49Z"
+    },
+    "riccardonovelli/PrestaShop#51334555603": {
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-23T14:02:54Z"
+    },
+    "riccardonovelli/ga.tests.ui.pr#51332176068": {
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-23T12:40:38Z"
+    },
+    "riccardonovelli/ga.tests.ui.pr#51332148451": {
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-23T12:40:54Z"
+    },
+    "wiktor-fornalczyk-bb/ga.tests.ui.pr#51328568850": {
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-23T13:05:28Z"
+    },
+    "wiktor-fornalczyk-bb/ga.tests.ui.pr#51300926980": {
+      "run_attempt": 2,
+      "status": "completed",
+      "updated_at": "2026-12-23T11:30:29Z"
+    },
+    "wiktor-fornalczyk-bb/ga.tests.ui.pr#51299067112": {
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-23T10:44:25Z"
+    },
+    "pbalcerzak/PrestaShop#51293764312": {
+      "run_attempt": 3,
+      "status": "completed",
+      "updated_at": "2026-12-23T10:41:58Z"
     }
   },
   "pr_cache": {},
-  "updated_at": "2026-12-23T05:30:39.848Z"
+  "updated_at": "2026-12-23T14:25:23.957Z"
 }

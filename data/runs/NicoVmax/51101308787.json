@@ -15,10 +15,11 @@
   "final": false,
   "pr_number": null,
   "db": "mariadb",
-  "branch_key": "unknown",
-  "branch_key_source": "none",
+  "branch_key": "9.2.x",
+  "branch_key_source": "resolved-log",
   "base_branch": null,
-  "ps_version": null,
+  "ps_version": "9.2.3",
+  "event": "workflow_dispatch",
   "raw_job_rows": 94,
   "executions": [
     {
