@@ -1,0 +1,53 @@
+{
+  "repo": "Angel52781/PrestaShop",
+  "owner": "Angel52781",
+  "run_id": 51371232563,
+  "run_number": 2,
+  "run_attempt": 1,
+  "workflow": "ui_tests.yml",
+  "status": "completed",
+  "conclusion": "failure",
+  "created_at": "2026-12-23T15:38:39Z",
+  "updated_at": "2026-12-23T16:00:06Z",
+  "html_url": "https://github.com/Angel52781/PrestaShop/actions/runs/51371232563",
+  "is_security": false,
+  "aborted": false,
+  "final": false,
+  "pr_number": 44054,
+  "db": "mariadb",
+  "branch_key": "9.2.x",
+  "branch_key_source": "resolved-log",
+  "base_branch": "9.2.x",
+  "ps_version": "9.2.3",
+  "event": "workflow_dispatch",
+  "raw_job_rows": 3,
+  "executions": [
+    {
+      "campaign": "functional:BO:catalog:07-08",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-23T15:39:31Z",
+      "completed_at": "2026-12-23T15:59:55Z",
+      "duration_s": 1224,
+      "failure_kind": "test",
+      "job_id": 158716905321,
+      "job_url": "https://github.com/Angel52781/PrestaShop/actions/runs/51371232563/job/158716905321",
+      "failing_tests": [
+        {
+          "suite": "BO - Cart rules - Actions : Apply a discount to Cheapest product > Delete the cheapest product",
+          "title": "should check that discount is automatically applied to the cart",
+          "error": "AssertionError: expected 51.48 to equal 34.8",
+          "file": "campaigns/functional/BO/03_catalog/07_discounts/01_cartRules/01_CRUDCartRule/03_actions/08_applyDiscountToCheapestProduct.ts",
+          "line": 249
+        }
+      ],
+      "test_counts": {
+        "passing": 539,
+        "failing": 1,
+        "pending": 27
+      }
+    }
+  ]
+}

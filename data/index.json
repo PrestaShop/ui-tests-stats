@@ -14119,8 +14119,83 @@
       "run_attempt": 3,
       "status": "completed",
       "updated_at": "2026-12-23T10:41:58Z"
+    },
+    "Angel52781/PrestaShop#51371232563": {
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-23T16:00:06Z"
+    },
+    "Angel52781/PrestaShop#51371225717": {
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-23T16:26:38Z"
+    },
+    "pbalcerzak/PrestaShop#51371121392": {
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-23T16:51:41Z"
+    },
+    "Progi1984/PrestaShop#51368619477": {
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-23T15:27:08Z"
+    },
+    "Progi1984/PrestaShop#51368613780": {
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-23T15:27:07Z"
+    },
+    "pbalcerzak/PrestaShop#51368566711": {
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-23T15:38:22Z"
+    },
+    "jf-viguier/PrestaShop#51366298331": {
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-23T15:47:14Z"
+    },
+    "jf-viguier/PrestaShop#51366292420": {
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-23T15:47:01Z"
+    },
+    "wiktor-fornalczyk-bb/ga.tests.ui.pr#51364964351": {
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-23T16:11:52Z"
+    },
+    "pbalcerzak/PrestaShop#51360779819": {
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-23T15:26:40Z"
+    },
+    "mattgoud/PrestaShop#51353133501": {
+      "run_attempt": 2,
+      "status": "completed",
+      "updated_at": "2026-12-23T16:21:57Z"
+    },
+    "mattgoud/PrestaShop#51353126258": {
+      "run_attempt": 2,
+      "status": "completed",
+      "updated_at": "2026-12-23T15:50:29Z"
+    },
+    "NicoVmax/PrestaShop#51345956537": {
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-23T15:16:49Z"
+    },
+    "NicoVmax/PrestaShop#51345920523": {
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-23T14:44:57Z"
+    },
+    "riccardonovelli/PrestaShop#51334562917": {
+      "run_attempt": 2,
+      "status": "completed",
+      "updated_at": "2026-12-23T15:42:28Z"
     }
   },
   "pr_cache": {},
-  "updated_at": "2026-12-23T14:25:23.957Z"
+  "updated_at": "2026-12-23T17:26:18.493Z"
 }
