@@ -106,7 +106,7 @@ test('repeated strings are stored once', () => {
   assert.equal(encoded.dict.owner!.filter(Boolean).length, 1);
   assert.equal(encoded.runs.length, 50);
   // Each run row is a short array of numbers, not an object with repeated keys.
-  assert.ok(encoded.runs.every((r) => Array.isArray(r) && r.length === 11));
+  assert.ok(encoded.runs.every((r) => Array.isArray(r) && r.length === 13));
 });
 
 test('an unknown dataset version is refused rather than misread', () => {
@@ -161,4 +161,24 @@ test('a dataset packed before the repository name was stored still links to ga.t
   const [run] = decodeDataset(older);
   assert.equal(run!.repo, 'jolelievre/ga.tests.ui.pr');
   assert.equal(run!.html_url, sample[0]!.html_url);
+});
+
+test('a run stored without a link gets none back', () => {
+  const aliased: RunFile = { ...sample[0]!, repo: 'classic/ui-tests', owner: 'classic', run_id: 78, html_url: '' };
+  const decoded = decodeDataset(encodeDataset([sample[0]!, aliased]));
+  const byId = Object.fromEntries(decoded.map((r) => [r.run_id, r]));
+
+  assert.deepEqual([byId[78]!.repo, byId[78]!.html_url], ['classic/ui-tests', '']);
+  assert.equal(byId[34473576823]!.html_url, sample[0]!.html_url);
+});
+
+test('the edition and what started the run survive the packing', () => {
+  const classic: RunFile = { ...sample[0]!, run_id: 77, edition: 'classic', event: 'schedule' };
+  const [core, nightly] = decodeDataset(encodeDataset([sample[0]!, classic]));
+
+  assert.equal(nightly!.edition, 'classic');
+  assert.equal(nightly!.event, 'schedule');
+  assert.equal(core!.edition, null, 'a run of the core has no edition');
+  // Stored before the event was kept, when only runs launched by hand were collected.
+  assert.equal(core!.event, 'workflow_dispatch');
 });

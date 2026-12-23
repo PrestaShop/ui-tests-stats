@@ -38,6 +38,22 @@ export interface Classified {
   branch?: string;
 }
 
+/**
+ * Job and step names of a source whose workflows are not the ones known here: they come
+ * with its description, so nothing about that source has to be written in this tool.
+ */
+export interface JobShapes {
+  /** A campaign job; the first group is the campaign. */
+  campaign?: RegExp;
+  /** The job that builds the shop: when it fails, no campaign ran. */
+  build?: RegExp;
+  prep?: RegExp;
+  /** Jobs that are not campaigns, so they are not reported as a rename. */
+  ignore?: RegExp;
+  /** The step that runs the campaign: a failure there is a failing test. */
+  testStep?: RegExp;
+}
+
 /** Job name shapes, by workflow generation. */
 // pr_test_one.yml names its matrix jobs `test (audit)` / `test (audit, develop)`, but a
 // workflow is free to give the job a display name, and pr_security_test_one.yml does:
@@ -59,10 +75,18 @@ const TEST_STEP = [
   /^Run sanity campaign$/i, //                   test-sanity.yml
 ];
 
-/** Classifies a job by its name. */
-export function classifyJob(name: string | null | undefined): Classified {
+/** Classifies a job by its name. The shapes of its source, when it has some, are tried first. */
+export function classifyJob(name: string | null | undefined, shapes?: JobShapes): Classified {
   const full = typeof name === 'string' ? name.trim() : '';
   if (!full) return { kind: 'other' };
+
+  if (shapes) {
+    const campaign = shapes.campaign?.exec(full);
+    if (campaign) return { kind: 'campaign', campaign: (campaign[1] ?? full).trim() };
+    if (shapes.build?.test(full)) return { kind: 'build-shop' };
+    if (shapes.prep?.test(full)) return { kind: 'prep' };
+    if (shapes.ignore?.test(full)) return { kind: 'ignored' };
+  }
 
   // Flat matrix form. The legacy generation carries the branch as a second matrix axis,
   // which is the cheapest source of the version for most of the historical backfill.
@@ -107,20 +131,24 @@ export function classifyJob(name: string | null | undefined): Classified {
 }
 
 /** Finds the step that ran the campaign, whatever the workflow shape. */
-export function findTestStep(steps: JobRow['steps']): { name?: string | null; conclusion?: string | null } | undefined {
+export function findTestStep(
+  steps: JobRow['steps'],
+  shapes?: JobShapes,
+): { name?: string | null; conclusion?: string | null } | undefined {
   if (!Array.isArray(steps)) return undefined;
-  return steps.find((s) => s && typeof s.name === 'string' && TEST_STEP.some((re) => re.test(s.name!.trim())));
+  const known = shapes?.testStep ? [shapes.testStep, ...TEST_STEP] : TEST_STEP;
+  return steps.find((s) => s && typeof s.name === 'string' && known.some((re) => re.test(s.name!.trim())));
 }
 
 /**
  * Tells a failing test apart from a broken environment, which need different fixes and
  * must not be mixed in the flaky ranking.
  */
-export function failureKind(job: JobRow | null | undefined): FailureKind {
+export function failureKind(job: JobRow | null | undefined, shapes?: JobShapes): FailureKind {
   if (!job || job.conclusion !== 'failure') return 'none';
   // Steps are dropped from successful jobs in the fixtures, and absent while a job runs.
   if (!Array.isArray(job.steps) || job.steps.length === 0) return 'unknown';
-  const testStep = findTestStep(job.steps);
+  const testStep = findTestStep(job.steps, shapes);
   if (testStep && testStep.conclusion === 'failure') return 'test';
   const failedBefore = job.steps.some((s) => s && s.conclusion === 'failure');
   return failedBefore ? 'infra' : 'unknown';
@@ -141,7 +169,7 @@ export interface ToExecutionsResult {
 }
 
 /** Collapses raw job rows into real campaign executions. */
-export function toExecutions(jobs: JobRow[] | null | undefined): ToExecutionsResult {
+export function toExecutions(jobs: JobRow[] | null | undefined, shapes?: JobShapes): ToExecutionsResult {
   const rows = Array.isArray(jobs) ? jobs : [];
   const byExecution = new Map<string, Execution>();
   // Job names that matched no known shape. A workflow rename silently turns every campaign
@@ -156,7 +184,7 @@ export function toExecutions(jobs: JobRow[] | null | undefined): ToExecutionsRes
     const attempt = Number(job?.run_attempt) || 1;
     if (attempt > maxAttempt) maxAttempt = attempt;
 
-    const classified = classifyJob(job?.name);
+    const classified = classifyJob(job?.name, shapes);
     if (classified.branch && !branchFromJobName) branchFromJobName = classified.branch;
     if (classified.kind === 'build-shop' && job?.conclusion === 'failure') buildShopFailed = true;
     if (classified.kind !== 'campaign') {
@@ -182,7 +210,7 @@ export function toExecutions(jobs: JobRow[] | null | undefined): ToExecutionsRes
       started_at: job?.started_at ?? null,
       completed_at: job?.completed_at ?? null,
       duration_s: durationSeconds(job),
-      failure_kind: failureKind(job),
+      failure_kind: failureKind(job, shapes),
       job_id: job?.id ?? null,
       job_url: job?.html_url ?? null,
     });

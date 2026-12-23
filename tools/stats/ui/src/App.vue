@@ -2,7 +2,7 @@
 import { computed, onMounted, ref, watch } from 'vue';
 
 import { campaignStats, filterRuns, runLevelStats, weeklyTrend } from '../../src/metrics.js';
-import type { Filters } from '../../src/types.js';
+import { CORE_EDITION, type Filters } from '../../src/types.js';
 import CampaignTable from './components/CampaignTable.vue';
 import FilterBar, { type FilterState } from './components/FilterBar.vue';
 import StatCards, { type Card } from './components/StatCards.vue';
@@ -18,6 +18,9 @@ const filters = ref<FilterState>({
   db: '',
   owner: '',
   workflow: '',
+  // The runs of an edition have their own rhythm: they are one click away, not in the default view.
+  edition: CORE_EDITION,
+  event: '',
   campaign: '',
   includeSecurity: false,
   from: '',
@@ -59,6 +62,8 @@ function asFilters(ignoreRange = false): Filters {
     db: f.db || undefined,
     owner: f.owner || undefined,
     workflow: f.workflow || undefined,
+    edition: f.edition || undefined,
+    event: f.event || undefined,
     // `f.window === 'custom'` has to be tested on its own: with `ignoreRange`, `custom` is
     // false while the window is still the string 'custom', and `Number('custom')` is NaN.
     // `!explicitRange && NaN` is falsy, so that NaN would reach filterRuns as "no cutoff" and

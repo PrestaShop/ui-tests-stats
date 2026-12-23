@@ -1,15 +1,15 @@
 import { test } from 'vitest';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { mkdtemp, rm } from 'node:fs/promises';
+import { mkdtemp, readdir, readFile, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { collect, isTestWorkflow, isFinal, TEST_WORKFLOWS, type CollectOptions } from './collect.js';
+import { collect, isTestWorkflow, isFinal, TEST_WORKFLOWS, type CollectOptions, type Source } from './collect.js';
 import type { JobRow } from './executions.js';
 import { RateLimitReached, type GitHub, type WorkflowRun } from './github.js';
-import { Store } from './store.js';
+import { readJson, Store } from './store.js';
 import type { RunFile } from './types.js';
 
 test('only the UI test workflows are collected', () => {
@@ -88,8 +88,12 @@ class FakeGitHub {
     return this.forksByRoot[root] ?? this.forks;
   }
 
-  async listDispatchRuns(repo: string): Promise<WorkflowRun[] | null> {
+  /** Per repository: the events its runs were asked for. */
+  readonly eventCalls: Record<string, string[] | undefined> = {};
+
+  async listRuns(repo: string, events?: string[]): Promise<WorkflowRun[] | null> {
     this.requestCount += 1;
+    this.eventCalls[repo] = events;
     const failure = this.failRepos[repo];
     if (failure) throw failure;
     return this.runs[repo] ?? null;
@@ -410,7 +414,9 @@ test('an expired log is not re-asked for on every job of the run', async () => {
     const stored: RunFile[] = [];
     for await (const r of store.allRuns()) stored.push(r);
     assert.equal(stored[0]!.branch_key_source, 'job-name', 'and the job name is the fallback');
-    assert.equal(stored[0]!.branch_key, 'develop');
+    assert.equal(stored[0]!.base_branch, 'develop');
+    // No version was recorded: the one develop was on when the run was created.
+    assert.equal(stored[0]!.branch_key, '9.3.x');
   });
 });
 
@@ -524,5 +530,339 @@ test('a core run takes its version and its pull request from a campaign job that
     assert.equal(stored[0]!.branch_key_source, 'resolved-log');
     assert.equal(stored[0]!.aborted, false);
     assert.deepEqual(stored[0]!.executions.map((e) => `${e.campaign}:${e.conclusion}`), ['cldr:cancelled', 'sanity:success']);
+  });
+});
+
+test('a core run launched without a pull request takes its version line from the log', async () => {
+  await withStore(async (_dir, store) => {
+    const CORE = 'someone/PrestaShop';
+    const github = new FakeGitHub({
+      runs: { [CORE]: [{ ...runRow(1), path: '.github/workflows/ui_tests.yml' }] },
+      jobs: {
+        1: [
+          { id: 11, run_attempt: 1, name: 'Resolve what to test', conclusion: 'success' },
+          { id: 12, run_attempt: 1, name: 'test (cldr)', conclusion: 'success', started_at: '2026-12-19T09:12:00Z' },
+          { id: 13, run_attempt: 1, name: 'Check the tested commit', conclusion: 'success' },
+        ],
+      },
+    });
+    // A real log of ui_tests.yml: no pull request was opened from the launched branch.
+    github.logText = readFileSync(fileURLToPath(new URL('../fixtures/log-core-no-pr.txt', import.meta.url)), 'utf8');
+
+    await collect({ github: github as unknown as GitHub, store, repos: [CORE], withTests: false });
+
+    const stored: RunFile[] = [];
+    for await (const r of store.allRuns()) stored.push(r);
+    assert.equal(stored[0]!.pr_number, null);
+    assert.equal(stored[0]!.base_branch, null, 'no pull request, so no target branch');
+    assert.equal(stored[0]!.branch_key, '9.2.x');
+    assert.equal(stored[0]!.branch_key_source, 'resolved-log');
+    assert.equal(stored[0]!.ps_version, '9.2.3');
+    assert.equal(stored[0]!.db, 'mariadb');
+  });
+});
+
+test('an older matrix key is not taken for a version line', async () => {
+  await withStore(async (_dir, store) => {
+    const github = new FakeGitHub({
+      runs: { [REPO]: [runRow(1)] },
+      jobs: { 1: jobRows(1, 'test (sanity)') },
+    });
+    // No target branch either, so nothing in this block says which version was tested.
+    github.logText = ['Resolved from PR / detected PrestaShop version:', '  branch_key (matrix key): develop'].join('\n');
+
+    await collect({ github: github as unknown as GitHub, store, repos: [REPO], withTests: false });
+
+    const stored: RunFile[] = [];
+    for await (const r of store.allRuns()) stored.push(r);
+    assert.equal(stored[0]!.branch_key, 'unknown');
+    assert.equal(stored[0]!.branch_key_source, 'none');
+  });
+});
+
+/** A stored run that has no version line, created `daysAgo` days ago. */
+const storedUnknown = (id: number, daysAgo: number, extra: Partial<RunFile> = {}): RunFile => ({
+  ...storedRun(id, 1),
+  branch_key: 'unknown',
+  branch_key_source: 'none',
+  created_at: new Date(Date.now() - daysAgo * 24 * 3600 * 1000).toISOString(),
+  ...extra,
+});
+
+test('runs stored without a version line are read again on request, while their logs can exist', async () => {
+  await withStore(async (_dir, store) => {
+    const github = new FakeGitHub({
+      runs: { [REPO]: [runRow(1), runRow(2), runRow(3), runRow(4)] },
+      jobs: { 1: jobRows(1), 2: jobRows(2), 3: jobRows(3), 4: jobRows(4) },
+    });
+    await store.saveRun(REPO, storedUnknown(1, 5));
+    await store.saveRun(REPO, storedUnknown(2, 120)); // its logs have expired
+    await store.saveRun(REPO, storedRun(3, 1)); //       has a version line
+    await store.saveRun(REPO, storedUnknown(4, 5, { is_security: true })); // logs are never read
+
+    const asUsual = await collectFrom(github, store, { withLogs: true });
+    assert.equal(asUsual.runsQueued, 0, 'a stored run is not read again by default');
+
+    const stats = await collectFrom(github, store, { withLogs: true, rereadUnknown: true });
+
+    assert.deepEqual(github.seenRuns, [1]);
+    assert.equal(stats.runsProcessed, 1);
+    const stored: RunFile[] = [];
+    for await (const r of store.allRuns()) stored.push(r);
+    const reread = stored.find((r) => r.run_id === 1)!;
+    assert.equal(reread.branch_key, '9.2.x');
+    assert.equal(reread.branch_key_source, 'resolved-log');
+  });
+});
+
+test('a run read again that still has no version line keeps its stored file', async () => {
+  await withStore(async (_dir, store) => {
+    const github = new FakeGitHub({
+      runs: { [REPO]: [runRow(1)] },
+      jobs: { 1: jobRows(1, 'test (sanity)') },
+    });
+    // The log has expired since: a new file would have less to say than the stored one.
+    github.logStatus = { 10: 410 };
+    await store.saveRun(REPO, storedUnknown(1, 5, { html_url: 'the stored file' }));
+
+    const stats = await collectFrom(github, store, { withLogs: true, rereadUnknown: true });
+
+    assert.deepEqual(github.seenRuns, [1]);
+    assert.equal(stats.runsFailed, 0);
+    const stored: RunFile[] = [];
+    for await (const r of store.allRuns()) stored.push(r);
+    assert.equal(stored.length, 1);
+    assert.equal(stored[0]!.html_url, 'the stored file');
+  });
+});
+
+test('a run targeting develop is stored under the version it tested', async () => {
+  await withStore(async (_dir, store) => {
+    const github = new FakeGitHub({
+      runs: { [REPO]: [runRow(1)] },
+      jobs: { 1: jobRows(1, 'test (sanity)') },
+    });
+    github.logText = [
+      'Resolved from PR / detected PrestaShop version:',
+      '  base_branch (PR target): develop',
+      '  ps_version (detected): 10.0.0',
+    ].join('\n');
+
+    await collect({ github: github as unknown as GitHub, store, repos: [REPO], withTests: false });
+
+    const stored: RunFile[] = [];
+    for await (const r of store.allRuns()) stored.push(r);
+    assert.equal(stored[0]!.base_branch, 'develop', 'the target is kept');
+    // Not the 9.3.x of its date: the code said which version develop had moved to.
+    assert.equal(stored[0]!.branch_key, '10.0.x');
+    assert.equal(stored[0]!.branch_key_source, 'resolved-log');
+  });
+});
+
+/** A source as its own repository describes it: one repository, its own job names, an edition. */
+const BUILDER = 'acme/builder';
+const DESCRIBED: Source = {
+  root: BUILDER,
+  workflows: ['ui-tests.yml', 'nightly_develop.yml'],
+  forks: false,
+  events: ['schedule', 'pull_request'],
+  edition: 'classic',
+  baseBranches: { 'nightly_develop.yml': 'develop' },
+  jobs: { campaign: /^Campaign \((.+)\)$/, build: /^Build release$/, ignore: /^Testing CLI/, testStep: /^Run the campaign$/ },
+};
+const builderRun = (id: number, extra: Partial<WorkflowRun> = {}): WorkflowRun =>
+  runRow(id, { path: '.github/workflows/ui-tests.yml', event: 'schedule', created_at: '2026-12-20T01:00:00Z', ...extra });
+
+test('a described source is collected alone, for its events, and its runs carry its edition', async () => {
+  await withStore(async (_dir, store) => {
+    const github = new FakeGitHub({
+      forks: ['someone/builder'],
+      runs: { [BUILDER]: [builderRun(1), builderRun(2, { event: 'pull_request' })] },
+      jobs: {
+        1: [...jobRows(1, 'Campaign (sanity)'), ...jobRows(11, 'Testing CLI runs normally (admin)')],
+        2: jobRows(2, 'Campaign (sanity)'),
+      },
+    });
+    github.logText = [
+      'Resolved from the pull request / the tested code:',
+      '  pr_number:               968',
+      '  base_branch (PR target): develop',
+      '  branch_key (version):    9.3.x',
+      '  ps_version:              9.3.0',
+      '  database:                mysql',
+    ].join('\n');
+
+    const stats = await collect({ github: github as unknown as GitHub, store, sources: [DESCRIBED], withTests: false });
+
+    assert.deepEqual(github.forkCalls, [], 'its forks are not listed');
+    assert.deepEqual(github.eventCalls[BUILDER], ['schedule', 'pull_request']);
+    assert.deepEqual(stats.unclassifiedJobNames, []);
+
+    const stored: RunFile[] = [];
+    for await (const r of store.allRuns()) stored.push(r);
+    stored.sort((a, b) => a.run_id - b.run_id);
+    assert.deepEqual(stored.map((r) => [r.edition, r.event]), [['classic', 'schedule'], ['classic', 'pull_request']]);
+    assert.deepEqual(stored.map((r) => r.executions.map((e) => e.campaign)), [['sanity'], ['sanity']]);
+    // The block of its campaign jobs is read like the one of the core.
+    assert.equal(stored[0]!.branch_key, '9.3.x');
+    assert.equal(stored[0]!.branch_key_source, 'resolved-log');
+    assert.equal(stored[0]!.db, 'mysql');
+    // Its pull requests are not those of the core: no number is kept, and none is looked up.
+    assert.equal(stored[1]!.pr_number, null);
+  });
+});
+
+test('a workflow with a declared branch needs no log to be filed', async () => {
+  await withStore(async (_dir, store) => {
+    const github = new FakeGitHub({
+      runs: { [BUILDER]: [builderRun(3, { path: '.github/workflows/nightly_develop.yml', created_at: '2026-06-10T01:00:00Z' })] },
+      jobs: { 3: jobRows(3, 'Campaign (sanity)') },
+    });
+
+    await collect({ github: github as unknown as GitHub, store, sources: [DESCRIBED], withTests: false });
+
+    const stored: RunFile[] = [];
+    for await (const r of store.allRuns()) stored.push(r);
+    assert.deepEqual(github.seenLogs, [], 'its runs print nothing to read');
+    assert.equal(stored[0]!.base_branch, 'develop');
+    assert.equal(stored[0]!.branch_key_source, 'declared');
+    // The version develop was on in June 2026.
+    assert.equal(stored[0]!.branch_key, '9.2.x');
+  });
+});
+
+test('a source with an alias is stored under it, without its name or a link to its runs', async () => {
+  await withStore(async (dir, store) => {
+    const github = new FakeGitHub({
+      runs: { [BUILDER]: [{ ...builderRun(4), html_url: `https://github.com/${BUILDER}/actions/runs/4` }] },
+      jobs: { 4: jobRows(4, 'Campaign (sanity)').map((job) => ({ ...job, html_url: `https://github.com/${BUILDER}/actions/runs/4/job/40` })) },
+    });
+    const sources = [{ ...DESCRIBED, alias: 'classic/ui-tests' }];
+
+    await collect({ github: github as unknown as GitHub, store, sources, withTests: false });
+
+    const stored: RunFile[] = [];
+    for await (const r of store.allRuns()) stored.push(r);
+    assert.deepEqual([stored[0]!.repo, stored[0]!.owner, stored[0]!.html_url], ['classic/ui-tests', 'classic', '']);
+    // The ids stay, for who can open the repository.
+    assert.deepEqual(stored[0]!.executions.map((e) => [e.job_id, e.job_url]), [[40, null]]);
+
+    const files = (await readdir(dir, { recursive: true, withFileTypes: true })).filter((entry) => entry.isFile());
+    assert.deepEqual(files.map((file) => file.name).sort(), ['4.json', 'index.json']);
+    for (const file of files) {
+      const content = await readFile(join(file.parentPath, file.name), 'utf8');
+      assert.ok(!content.includes('acme') && !content.includes('github.com'), `${file.name} names the repository`);
+    }
+
+    // It is found again under its alias, and not read twice.
+    const again = await collect({ github: github as unknown as GitHub, store, sources, withTests: false });
+    assert.equal(again.runsQueued, 0);
+  });
+});
+
+test('a source that also tests code that is not public only keeps the runs said to be on public code', async () => {
+  await withStore(async (_dir, store) => {
+    const block = (line: string) => ['Resolved from the pull request / the tested code:', '  base_branch (PR target): 9.2.x', line].join('\n');
+    const logs: Record<number, string> = {
+      7: block('  core_public: true'),
+      8: block('  core_public: false'),
+      9: block('  ps_version: 9.2.3'),
+      11: block('  core_public: false'),
+    };
+    const [campaign] = jobRows(11, 'Campaign (sanity)');
+    const github = new FakeGitHub({
+      runs: { [BUILDER]: [7, 8, 9, 10, 11].map((id) => builderRun(id, { event: 'pull_request' })) },
+      jobs: {
+        7: jobRows(7, 'Campaign (sanity)'),
+        8: jobRows(8, 'Campaign (sanity)').map((job) => ({ ...job, conclusion: 'failure', steps: [{ name: 'Run the campaign', conclusion: 'failure' }] })),
+        9: jobRows(9, 'Campaign (sanity)'),
+        // Stopped before its campaigns: it has no result to give away.
+        10: [],
+        // Marked aborted for its first build, and its campaigns ran on the retry.
+        11: [
+          { ...campaign!, id: 111, name: 'Build release', conclusion: 'failure' },
+          { ...campaign!, id: 112, name: 'Build release', run_attempt: 2 },
+          { ...campaign!, run_attempt: 2 },
+        ],
+      },
+    });
+    github.onListJobs = async (runId) => {
+      github.logText = logs[runId] ?? '';
+    };
+    const sources = [{ ...DESCRIBED, publicCoreOnly: true }];
+
+    const stats = await collect({ github: github as unknown as GitHub, store, sources });
+
+    const stored: RunFile[] = [];
+    for await (const r of store.allRuns()) stored.push(r);
+    stored.sort((a, b) => a.run_id - b.run_id);
+    assert.deepEqual(stored.map((r) => [r.run_id, r.aborted]), [[7, false], [10, true]]);
+    assert.deepEqual([stats.runsProcessed, stats.runsLeftOut], [5, 3]);
+    // Nothing of a run left out is written, its place in the index included.
+    assert.deepEqual(Object.keys(store.index.runs).sort(), [`${BUILDER}#10`, `${BUILDER}#7`]);
+    // Read once, for its block: its failing tests are not looked for.
+    assert.equal(github.seenLogs.filter((job) => job === 80).length, 1);
+
+    // A source that does not ask for it keeps them all.
+    await withStore(async (other, all) => {
+      await collect({ github: github as unknown as GitHub, store: all, sources: [DESCRIBED], withTests: false });
+      assert.equal(Object.keys(all.index.runs).length, 5);
+      const retried = (await readJson<RunFile>(join(other, 'runs', 'acme', '11.json')))!;
+      assert.deepEqual([retried.aborted, retried.executions.length], [true, 1]);
+    });
+  });
+});
+
+test('the built-in sources still collect the runs launched by hand, with no edition', async () => {
+  await withStore(async (_dir, store) => {
+    const github = new FakeGitHub({ runs: { [REPO]: [runRow(1, { event: 'workflow_dispatch' })] }, jobs: { 1: jobRows(1) } });
+
+    await collectFrom(github, store);
+
+    const stored: RunFile[] = [];
+    for await (const r of store.allRuns()) stored.push(r);
+    assert.equal(github.eventCalls[REPO], undefined, 'the default of the listing');
+    assert.equal(stored[0]!.edition, undefined);
+    assert.equal(stored[0]!.event, 'workflow_dispatch');
+  });
+});
+
+test('the title of a run and the database of its source fill in what its log does not tell', async () => {
+  await withStore(async (_dir, store) => {
+    const source: Source = { ...DESCRIBED, titleBranch: /^Nightly of (\S+)$/, database: 'mysql' };
+    const github = new FakeGitHub({
+      runs: { [BUILDER]: [builderRun(4, { display_title: 'Nightly of 9.2.x' }), builderRun(5, { display_title: 'Update the config' })] },
+      jobs: { 4: jobRows(4, 'Campaign (sanity)'), 5: jobRows(5, 'Campaign (sanity)') },
+    });
+    github.logText = 'nothing about the version here';
+
+    await collect({ github: github as unknown as GitHub, store, sources: [source], withTests: false });
+
+    const stored: RunFile[] = [];
+    for await (const r of store.allRuns()) stored.push(r);
+    stored.sort((a, b) => a.run_id - b.run_id);
+    assert.ok(github.seenLogs.includes(40), 'the log is still read first');
+    assert.deepEqual(stored.map((r) => [r.branch_key, r.branch_key_source, r.db]), [
+      ['9.2.x', 'declared', 'mysql'],
+      ['unknown', 'none', 'mysql'],
+    ]);
+  });
+});
+
+test('a run waiting for an approval is left for the collection that follows it', async () => {
+  await withStore(async (_dir, store) => {
+    const waiting = builderRun(6, { event: 'pull_request', conclusion: 'action_required' });
+    const github = new FakeGitHub({ runs: { [BUILDER]: [waiting] }, jobs: {} });
+
+    const first = await collect({ github: github as unknown as GitHub, store, sources: [DESCRIBED], withTests: false });
+    assert.equal(first.runsQueued, 0);
+    assert.equal(store.isUpToDate(BUILDER, waiting), false);
+
+    // Approved: the same run, the same attempt, and now its jobs.
+    const ran = { ...waiting, conclusion: 'success' };
+    const later = new FakeGitHub({ runs: { [BUILDER]: [ran] }, jobs: { 6: jobRows(6, 'Campaign (sanity)') } });
+    const second = await collect({ github: later as unknown as GitHub, store, sources: [DESCRIBED], withTests: false });
+    assert.equal(second.runsProcessed, 1);
+    assert.equal(second.executions, 1);
   });
 });

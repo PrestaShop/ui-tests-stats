@@ -43,6 +43,11 @@ const shownRuns = computed(() =>
   allRunsShown.value ? failing.value : failing.value.slice(0, RUNS_SHOWN),
 );
 
+function origin(run: DecodedRun): string {
+  if (run.pr_number) return `PR #${run.pr_number}`;
+  return run.is_security ? 'security run' : 'no pull request';
+}
+
 function verdict(outcome: CampaignOutcome): string {
   if (outcome.hardFailure) return 'never green, no time lost';
   return `green on attempt ${outcome.attempts}, ${Math.round(outcome.lostSeconds / 60)} min lost`;
@@ -107,8 +112,9 @@ function verdict(outcome: CampaignOutcome): string {
         </p>
         <ul>
           <li v-for="{ run, outcome } in shownRuns" :key="run.run_id">
-            <a :href="run.html_url" target="_blank" rel="noopener">{{ run.owner }} #{{ run.run_id }}</a>
-            — {{ run.pr_number ? `PR #${run.pr_number}` : 'security run' }},
+            <a v-if="run.html_url" :href="run.html_url" target="_blank" rel="noopener">{{ run.owner }} #{{ run.run_id }}</a>
+            <span v-else>{{ run.owner }} #{{ run.run_id }}</span>
+            — {{ origin(run) }},
             {{ run.branch_key }}, {{ (run.created_at ?? '').slice(0, 10) }}
             — {{ verdict(outcome) }}{{ outcome.infra ? ' (environment failure)' : '' }}
           </li>

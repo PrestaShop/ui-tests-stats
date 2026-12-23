@@ -323,3 +323,54 @@ test('a core run that is red only because the tested branch moved has no failed 
   assert.equal(executions.length, 45);
   assert.ok(executions.every((e) => e.conclusion === 'success'));
 });
+
+/** The names a source can describe: here a workflow whose campaign jobs are `Campaign (<name>)`. */
+const SHAPES = {
+  campaign: /^(?:test \/ )?Campaign \((.+)\)$/,
+  build: /^(?:test \/ )?Build release$/,
+  prep: /^(?:test \/ )?Resolve PrestaShop version/,
+  ignore: /^(?:test \/ )?(?:Testing CLI runs normally|Campaign$)/,
+  testStep: /^Run the campaign$/,
+};
+
+test('a source can give its own job names', () => {
+  assert.deepEqual(classifyJob('Campaign (functional:API)', SHAPES), { kind: 'campaign', campaign: 'functional:API' });
+  assert.deepEqual(classifyJob('test / Campaign (sanity)', SHAPES), { kind: 'campaign', campaign: 'sanity' });
+  assert.equal(classifyJob('Build release', SHAPES).kind, 'build-shop');
+  assert.equal(classifyJob('test / Resolve PrestaShop version and Auto inputs', SHAPES).kind, 'prep');
+  assert.equal(classifyJob('Testing CLI runs normally (admin-api)', SHAPES).kind, 'ignored');
+  // The matrix never expanded: no campaign ran, and it is not a rename either.
+  assert.equal(classifyJob('test / Campaign', SHAPES).kind, 'ignored');
+
+  // Without them the same names are unknown, and the built-in ones still apply with them.
+  assert.equal(classifyJob('Campaign (functional:API)').kind, 'other');
+  assert.equal(classifyJob('Resolve what to test', SHAPES).kind, 'prep');
+  assert.deepEqual(classifyJob('test (audit)', SHAPES), { kind: 'campaign', campaign: 'audit' });
+});
+
+test('the jobs of a described source become executions, and its other jobs are not reported', () => {
+  const job = (id: number, name: string, conclusion: string, steps: JobRow['steps'] = []): JobRow => ({
+    id, run_attempt: 1, name, status: 'completed', conclusion, steps,
+    started_at: `2026-12-18T01:${String(id).padStart(2, '0')}:00Z`, completed_at: '2026-12-18T02:00:00Z',
+  });
+  const result = toExecutions([
+    job(1, 'Resolve what to test', 'success'),
+    job(2, 'Build release', 'success'),
+    job(3, 'Campaign (sanity)', 'success'),
+    job(4, 'Campaign (functional:API)', 'failure', [{ name: 'Setup Environment', conclusion: 'success' }, { name: 'Run the campaign', conclusion: 'failure' }]),
+    job(5, 'Campaign (audit)', 'failure', [{ name: 'Setup Environment', conclusion: 'failure' }, { name: 'Run the campaign', conclusion: 'skipped' }]),
+    job(6, 'Testing CLI runs normally (admin)', 'success'),
+  ], SHAPES);
+
+  assert.deepEqual(result.executions.map((e) => [e.campaign, e.failure_kind]), [
+    ['audit', 'infra'],
+    ['functional:API', 'test'],
+    ['sanity', 'none'],
+  ]);
+  assert.deepEqual(result.unclassified, []);
+  assert.equal(result.buildShopFailed, false);
+
+  const failedBuild = toExecutions([job(2, 'test / Build release', 'failure'), job(3, 'test / Campaign', 'skipped')], SHAPES);
+  assert.equal(failedBuild.buildShopFailed, true);
+  assert.deepEqual(failedBuild.executions, []);
+});

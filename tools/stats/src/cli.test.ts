@@ -30,7 +30,7 @@ test('every option is read', () => {
   const options = parseArgs([
     '--repo', 'a/r', '--repo', 'b/r', '--root', 'o/r', '--max-runs', '40', '--max-minutes', '25',
     '--data-dir', './d', '--out', './s', '--csv', './e.csv', '--no-logs',
-    '--rate-floor', '10', '--record', './rec',
+    '--rate-floor', '10', '--record', './rec', '--reread-unknown',
   ]);
   assert.deepEqual(options.repos, ['a/r', 'b/r']);
   assert.equal(options.root, 'o/r');
@@ -40,6 +40,7 @@ test('every option is read', () => {
   assert.equal(options.outDir, './s');
   assert.equal(options.csvPath, './e.csv');
   assert.equal(options.withLogs, false);
+  assert.equal(options.rereadUnknown, true);
   assert.equal(options.rateFloor, 10);
   assert.equal(options.record, './rec');
 });
@@ -69,4 +70,14 @@ test('a floor that is not a number is refused rather than disabling the guard', 
 test('an option with no value, and an unknown option, both stop', () => {
   assert.throws(() => parseArgs(['--max-runs']), /--max-runs needs a value/);
   assert.throws(() => parseArgs(['--nope']), /Unknown option: --nope/);
+});
+
+test('a described source and other stores are read from the command line', () => {
+  const options = parseArgs(['--source-file', './classic.json', '--extra-data-dir', './a', '--extra-data-dir', './b']);
+  assert.equal(options.sourceFile, './classic.json');
+  assert.deepEqual(options.extraDataDirs, ['./a', './b']);
+  assert.equal(parseArgs([]).sourceFile, null);
+  assert.deepEqual(parseArgs([]).extraDataDirs, []);
+  // --root picks among the built-in sources, which a source file replaces.
+  assert.throws(() => parseArgs(['--source-file', './classic.json', '--root', 'o/r']), /cannot be used with --source-file/);
 });

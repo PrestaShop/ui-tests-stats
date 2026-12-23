@@ -25,6 +25,8 @@ export const DATASET_VERSION = 1;
 
 const ABORTED = 1;
 const SECURITY = 2;
+/** The run file gives no link: its `repo` is an alias, not an address. */
+const UNLINKED = 4;
 
 /** @param runs run files as written by collect.ts */
 export function encodeDataset(runs: RunFile[]): PackedDataset {
@@ -38,6 +40,8 @@ export function encodeDataset(runs: RunFile[]): PackedDataset {
     failureKind: new Dictionary(),
     source: new Dictionary(),
     repoName: new Dictionary(),
+    edition: new Dictionary(),
+    event: new Dictionary(),
     // Which scenario failed. Repeated heavily by definition: a flaky scenario is one that
     // fails again and again, so these compress well.
     suite: new Dictionary(),
@@ -58,6 +62,7 @@ export function encodeDataset(runs: RunFile[]): PackedDataset {
     let flags = 0;
     if (run.aborted) flags |= ABORTED;
     if (run.is_security) flags |= SECURITY;
+    if (!run.html_url) flags |= UNLINKED;
 
     packedRuns.push([
       run.run_id,
@@ -71,6 +76,8 @@ export function encodeDataset(runs: RunFile[]): PackedDataset {
       flags,
       dicts.source.index(run.branch_key_source),
       dicts.repoName.index(run.repo.split('/')[1]),
+      dicts.edition.index(run.edition),
+      dicts.event.index(run.event),
     ]);
 
     for (const exec of run.executions ?? []) {
@@ -137,7 +144,10 @@ export function decodeDataset(dataset: PackedDataset): DecodedRun[] {
       aborted: Boolean((r[8] ?? 0) & ABORTED),
       is_security: Boolean((r[8] ?? 0) & SECURITY),
       branch_key_source: text('source', r[9]) as BranchKeySource,
-      html_url: `https://github.com/${repo}/actions/runs/${r[0]}`,
+      edition: maybe('edition', r[11]),
+      // Every run stored before the event was kept had been launched by hand.
+      event: maybe('event', r[12]) ?? 'workflow_dispatch',
+      html_url: (r[8] ?? 0) & UNLINKED ? '' : `https://github.com/${repo}/actions/runs/${r[0]}`,
       executions: [],
     };
   });

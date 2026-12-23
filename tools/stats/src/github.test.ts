@@ -41,9 +41,9 @@ test('a response without rate-limit headers does not look like an exhausted quot
   ]);
   const gh = new GitHub({ token: 't', transport });
 
-  await gh.listDispatchRuns('o/r');
-  await gh.listDispatchRuns('o/r');
-  await gh.listDispatchRuns('o/r');
+  await gh.listRuns('o/r');
+  await gh.listRuns('o/r');
+  await gh.listRuns('o/r');
 
   assert.equal(gh.remaining, Infinity);
   assert.equal(gh.requestCount, 3);
@@ -88,7 +88,7 @@ test('an endpoint returning a bare array paginates too', async () => {
 test('a repository with Actions disabled is skipped, not fatal', async () => {
   const { transport } = fakeTransport([{ status: 404, body: { message: 'Not Found' } }]);
   const gh = new GitHub({ token: 't', transport });
-  assert.equal(await gh.listDispatchRuns('private/repo'), null);
+  assert.equal(await gh.listRuns('private/repo'), null);
 });
 
 test('an expired log reads as null rather than an error', async () => {

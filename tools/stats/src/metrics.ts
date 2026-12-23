@@ -17,6 +17,7 @@
  */
 
 import {
+  CORE_EDITION,
   executionCount,
   scenarioNamings,
   type CampaignOutcome,
@@ -394,6 +395,8 @@ export function filterRuns(runs: DecodedRun[], filters: Filters = {}): DecodedRu
     if (filters.db && run.db !== filters.db) return false;
     if (filters.owner && run.owner !== filters.owner) return false;
     if (filters.workflow && run.workflow !== filters.workflow) return false;
+    if (filters.edition && (run.edition ?? CORE_EDITION) !== filters.edition) return false;
+    if (filters.event && run.event !== filters.event) return false;
     if (!filters.includeSecurity && run.is_security) return false;
 
     const created = Date.parse(run.created_at ?? '');

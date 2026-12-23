@@ -1,0 +1,66 @@
+2026-12-20T00:11:45.2424382Z Complete job name: test (cldr)
+2026-12-20T00:11:45.2995899Z ##[group]Run echo "Inputs:"
+2026-12-20T00:11:45.2996311Z [36;1mecho "Inputs:"[0m
+2026-12-20T00:11:45.2996679Z [36;1mecho "$INPUTS"[0m
+2026-12-20T00:11:45.2996979Z [36;1mecho ""[0m
+2026-12-20T00:11:45.2997342Z [36;1mecho "Resolved from the pull request / the tested code:"[0m
+2026-12-20T00:11:45.2997801Z [36;1mecho "  pr_number:               $PR_NUMBER"[0m
+2026-12-20T00:11:45.2998208Z [36;1mecho "  base_branch (PR target): $BASE_BRANCH"[0m
+2026-12-20T00:11:45.2998623Z [36;1mecho "  branch_key (version):    $BRANCH_KEY"[0m
+2026-12-20T00:11:45.2999027Z [36;1mecho "  ps_version:              $PS_VERSION"[0m
+2026-12-20T00:11:45.2999431Z [36;1mecho "  php_version:             $PHP_VERSION"[0m
+2026-12-20T00:11:45.2999958Z [36;1mecho "  runner:                  $RUNNER"[0m
+2026-12-20T00:11:45.3000355Z [36;1mecho "  repository:              $REPOSITORY"[0m
+2026-12-20T00:11:45.3000740Z [36;1mecho "  ref:                     $REF"[0m
+2026-12-20T00:11:45.3001208Z [36;1mecho "  campaigns:               $CAMPAIGNS"[0m
+2026-12-20T00:11:45.3037152Z shell: /usr/bin/bash -e {0}
+2026-12-20T00:11:45.3037598Z env:
+2026-12-20T00:11:45.3038101Z   INPUTS: {
+  "CAMPAIGN": "All",
+  "DB_SERVER": "mariadb",
+  "PHP_VERSION": "Default",
+  "DEV_MODE": "false",
+  "FAST_FAIL": "true"
+}
+2026-12-20T00:11:45.3038664Z   PR_NUMBER: 
+2026-12-20T00:11:45.3038922Z   BASE_BRANCH: 
+2026-12-20T00:11:45.3039184Z   BRANCH_KEY: 9.2.x
+2026-12-20T00:11:45.3039450Z   PS_VERSION: 9.2.3
+2026-12-20T00:11:45.3039880Z   PHP_VERSION: 8.5
+2026-12-20T00:11:45.3040208Z   RUNNER: ubuntu-latest
+2026-12-20T00:11:45.3040506Z   REPOSITORY: zealbala/PrestaShop
+2026-12-20T00:11:45.3040857Z   REF: refs/heads/fix/43996-cart-list-currency
+2026-12-20T00:11:45.3044686Z   CAMPAIGNS: audit, cldr, functional:API, functional:BO:login, functional:BO:dashboard, functional:BO:orders:01:0-1, functional:BO:orders:01-create-orders, functional:BO:orders:01-view-and-edit-order, functional:BO:orders:02, functional:BO:orders:03-05, functional:BO:catalog:01-02, functional:BO:catalog:03-04, functional:BO:catalog:05-06, functional:BO:catalog:07-08, functional:BO:customer:01, functional:BO:customer:02-03, functional:BO:customer-service, functional:BO:modules, functional:BO:design, functional:BO:shipping, functional:BO:payment, functional:BO:international:01, functional:BO:international:02, functional:BO:international:03-04, functional:BO:shop-parameters:01-02, functional:BO:shop-parameters:03-04, functional:BO:shop-parameters:05-07, functional:BO:advanced-parameters:01-06, functional:BO:advanced-parameters:07-10, functional:BO:advanced-parameters:11-12, functional:BO:header, functional:BO:community, functional:FO:classic:01-03, functional:FO:classic:04-07, functional:FO:classic:08-12, functional:FO:hummingbird:01-03, functional:FO:hummingbird:04-07, functional:FO:hummingbird:08-12, functional:WS, modules:01-09, modules:10-19, modules:20-29, modules:30-39, regression, sanity
+2026-12-20T00:11:45.3049072Z ##[endgroup]
+2026-12-20T00:11:45.3151179Z Inputs:
+2026-12-20T00:11:45.3151482Z {
+2026-12-20T00:11:45.3151736Z   "CAMPAIGN": "All",
+2026-12-20T00:11:45.3152032Z   "DB_SERVER": "mariadb",
+2026-12-20T00:11:45.3152345Z   "PHP_VERSION": "Default",
+2026-12-20T00:11:45.3152642Z   "DEV_MODE": "false",
+2026-12-20T00:11:45.3152993Z   "FAST_FAIL": "true"
+2026-12-20T00:11:45.3153264Z }
+2026-12-20T00:11:45.3153398Z 
+2026-12-20T00:11:45.3153554Z Resolved from the pull request / the tested code:
+2026-12-20T00:11:45.3153937Z   pr_number:               
+2026-12-20T00:11:45.3154235Z   base_branch (PR target): 
+2026-12-20T00:11:45.3154540Z   branch_key (version):    9.2.x
+2026-12-20T00:11:45.3154856Z   ps_version:              9.2.3
+2026-12-20T00:11:45.3155165Z   php_version:             8.5
+2026-12-20T00:11:45.3155477Z   runner:                  ubuntu-latest
+2026-12-20T00:11:45.3155831Z   repository:              zealbala/PrestaShop
+2026-12-20T00:11:45.3156230Z   ref:                     refs/heads/fix/43996-cart-list-currency
+2026-12-20T00:11:45.3160616Z   campaigns:               audit, cldr, functional:API, functional:BO:login, functional:BO:dashboard, functional:BO:orders:01:0-1, functional:BO:orders:01-create-orders, functional:BO:orders:01-view-and-edit-order, functional:BO:orders:02, functional:BO:orders:03-05, functional:BO:catalog:01-02, functional:BO:catalog:03-04, functional:BO:catalog:05-06, functional:BO:catalog:07-08, functional:BO:customer:01, functional:BO:customer:02-03, functional:BO:customer-service, functional:BO:modules, functional:BO:design, functional:BO:shipping, functional:BO:payment, functional:BO:international:01, functional:BO:international:02, functional:BO:international:03-04, functional:BO:shop-parameters:01-02, functional:BO:shop-parameters:03-04, functional:BO:shop-parameters:05-07, functional:BO:advanced-parameters:01-06, functional:BO:advanced-parameters:07-10, functional:BO:advanced-parameters:11-12, functional:BO:header, functional:BO:community, functional:FO:classic:01-03, functional:FO:classic:04-07, functional:FO:classic:08-12, functional:FO:hummingbird:01-03, functional:FO:hummingbird:04-07, functional:FO:hummingbird:08-12, functional:WS, modules:01-09, modules:10-19, modules:20-29, modules:30-39, regression, sanity
+2026-01-01T00:00:00.0000000Z [fixture] setup and docker output between the inputs block and the mocha report removed
+2026-12-20T00:19:24.2804309Z     ✔ should go to Currencies Tab
+2026-12-20T00:19:24.5831187Z     ✔ should filter by iso code of currency 'USD'
+2026-12-20T00:19:25.4451080Z     ✔ should delete currency
+2026-12-20T00:19:25.6825298Z     ✔ should reset filters
+2026-12-20T00:19:25.6890145Z 
+2026-12-20T00:19:25.7328147Z 
+2026-12-20T00:19:25.7341320Z   141 passing (3m)
+2026-12-20T00:19:25.7341784Z 
+2026-12-20T00:19:25.7430547Z [mochawesome] Report JSON saved to /home/runner/work/PrestaShop/PrestaShop/tests/UI/mochawesome-report/mochawesome.json
+2026-12-20T00:19:25.7431033Z 
+2026-12-20T00:19:25.7431636Z [mochawesome] Report HTML saved to /home/runner/work/PrestaShop/PrestaShop/tests/UI/mochawesome-report/mochawesome.html
+2026-12-20T00:19:25.7432097Z 
