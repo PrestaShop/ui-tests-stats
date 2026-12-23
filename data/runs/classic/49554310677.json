@@ -1,0 +1,202 @@
+{
+  "repo": "classic/ui-tests",
+  "owner": "classic",
+  "run_id": 49554310677,
+  "run_number": 521,
+  "run_attempt": 6,
+  "workflow": "ui-tests.yml",
+  "status": "completed",
+  "conclusion": "failure",
+  "created_at": "2026-12-15T13:44:34Z",
+  "updated_at": "2026-12-15T14:32:53Z",
+  "html_url": "",
+  "is_security": false,
+  "aborted": false,
+  "final": true,
+  "pr_number": null,
+  "db": "mysql",
+  "branch_key": "9.2.x",
+  "branch_key_source": "declared",
+  "base_branch": "9.2.x",
+  "ps_version": null,
+  "edition": "classic",
+  "event": "workflow_dispatch",
+  "raw_job_rows": 30,
+  "executions": [
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T13:51:29Z",
+      "completed_at": "2026-12-15T13:57:32Z",
+      "duration_s": 363,
+      "failure_kind": "test",
+      "job_id": 152581418996,
+      "job_url": null,
+      "failing_tests": [
+        {
+          "suite": "API : External Auth Server - Resource Endpoint > Install module Keycloak OAuth2 connector demo",
+          "title": "should upload the module 'Keycloak OAuth2 connector demo'",
+          "error": "page.waitForSelector: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        }
+      ],
+      "test_counts": {
+        "passing": 35,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "sanity",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-15T13:51:29Z",
+      "completed_at": "2026-12-15T14:01:37Z",
+      "duration_s": 608,
+      "failure_kind": "none",
+      "job_id": 152581419039,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T14:01:52Z",
+      "completed_at": "2026-12-15T14:07:28Z",
+      "duration_s": 336,
+      "failure_kind": "test",
+      "job_id": 152588782099,
+      "job_url": null,
+      "failing_tests": [
+        {
+          "suite": "API : External Auth Server - Resource Endpoint > Install module Keycloak OAuth2 connector demo",
+          "title": "should upload the module 'Keycloak OAuth2 connector demo'",
+          "error": "page.waitForSelector: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        }
+      ],
+      "test_counts": {
+        "passing": 35,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T14:07:43Z",
+      "completed_at": "2026-12-15T14:13:23Z",
+      "duration_s": 340,
+      "failure_kind": "test",
+      "job_id": 152593022532,
+      "job_url": null,
+      "failing_tests": [
+        {
+          "suite": "API : External Auth Server - Resource Endpoint > Install module Keycloak OAuth2 connector demo",
+          "title": "should upload the module 'Keycloak OAuth2 connector demo'",
+          "error": "page.waitForSelector: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        }
+      ],
+      "test_counts": {
+        "passing": 35,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T14:13:40Z",
+      "completed_at": "2026-12-15T14:20:04Z",
+      "duration_s": 384,
+      "failure_kind": "test",
+      "job_id": 152597339399,
+      "job_url": null,
+      "failing_tests": [
+        {
+          "suite": "API : External Auth Server - Resource Endpoint > Install module Keycloak OAuth2 connector demo",
+          "title": "should upload the module 'Keycloak OAuth2 connector demo'",
+          "error": "page.waitForSelector: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        }
+      ],
+      "test_counts": {
+        "passing": 35,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T14:20:20Z",
+      "completed_at": "2026-12-15T14:27:05Z",
+      "duration_s": 405,
+      "failure_kind": "test",
+      "job_id": 152602304999,
+      "job_url": null,
+      "failing_tests": [
+        {
+          "suite": "API : External Auth Server - Resource Endpoint > Install module Keycloak OAuth2 connector demo",
+          "title": "should upload the module 'Keycloak OAuth2 connector demo'",
+          "error": "page.waitForSelector: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        }
+      ],
+      "test_counts": {
+        "passing": 35,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-15T14:27:22Z",
+      "completed_at": "2026-12-15T14:32:52Z",
+      "duration_s": 330,
+      "failure_kind": "test",
+      "job_id": 152607602857,
+      "job_url": null,
+      "failing_tests": [
+        {
+          "suite": "API : External Auth Server - Resource Endpoint > Install module Keycloak OAuth2 connector demo",
+          "title": "should upload the module 'Keycloak OAuth2 connector demo'",
+          "error": "page.waitForSelector: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        }
+      ],
+      "test_counts": {
+        "passing": 35,
+        "failing": 1,
+        "pending": 0
+      }
+    }
+  ]
+}

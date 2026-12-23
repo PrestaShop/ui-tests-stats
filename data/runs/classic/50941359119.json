@@ -1,0 +1,1019 @@
+{
+  "repo": "classic/ui-tests",
+  "owner": "classic",
+  "run_id": 50941359119,
+  "run_number": 565,
+  "run_attempt": 3,
+  "workflow": "ui-tests.yml",
+  "status": "completed",
+  "conclusion": "success",
+  "created_at": "2026-12-22T01:05:57Z",
+  "updated_at": "2026-12-22T05:20:21Z",
+  "html_url": "",
+  "is_security": false,
+  "aborted": false,
+  "final": true,
+  "pr_number": null,
+  "db": "mysql",
+  "branch_key": "9.3.x",
+  "branch_key_source": "declared",
+  "base_branch": "develop",
+  "ps_version": null,
+  "edition": "classic",
+  "event": "schedule",
+  "raw_job_rows": 150,
+  "executions": [
+    {
+      "campaign": "audit",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T01:15:05Z",
+      "completed_at": "2026-12-22T01:35:36Z",
+      "duration_s": 1231,
+      "failure_kind": "none",
+      "job_id": 157262725939,
+      "job_url": null
+    },
+    {
+      "campaign": "cldr",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T01:15:05Z",
+      "completed_at": "2026-12-22T01:23:43Z",
+      "duration_s": 518,
+      "failure_kind": "none",
+      "job_id": 157262725665,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T01:15:05Z",
+      "completed_at": "2026-12-22T02:26:19Z",
+      "duration_s": 4274,
+      "failure_kind": "none",
+      "job_id": 157262725754,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:01-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T01:15:05Z",
+      "completed_at": "2026-12-22T01:33:21Z",
+      "duration_s": 1096,
+      "failure_kind": "none",
+      "job_id": 157262726087,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:07-10",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T01:15:05Z",
+      "completed_at": "2026-12-22T01:37:25Z",
+      "duration_s": 1340,
+      "failure_kind": "none",
+      "job_id": 157262726024,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:11-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T01:15:04Z",
+      "completed_at": "2026-12-22T01:20:50Z",
+      "duration_s": 346,
+      "failure_kind": "none",
+      "job_id": 157262726113,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:catalog:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T01:15:04Z",
+      "completed_at": "2026-12-22T01:45:45Z",
+      "duration_s": 1841,
+      "failure_kind": "none",
+      "job_id": 157262725746,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:catalog:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T01:15:11Z",
+      "completed_at": "2026-12-22T01:36:24Z",
+      "duration_s": 1273,
+      "failure_kind": "none",
+      "job_id": 157262725978,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:catalog:05-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T01:15:04Z",
+      "completed_at": "2026-12-22T01:25:33Z",
+      "duration_s": 629,
+      "failure_kind": "none",
+      "job_id": 157262726138,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:catalog:07-08",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T01:15:03Z",
+      "completed_at": "2026-12-22T02:08:59Z",
+      "duration_s": 3236,
+      "failure_kind": "none",
+      "job_id": 157262726154,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:community",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T01:15:05Z",
+      "completed_at": "2026-12-22T01:19:49Z",
+      "duration_s": 284,
+      "failure_kind": "none",
+      "job_id": 157262726210,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T01:15:20Z",
+      "completed_at": "2026-12-22T01:26:09Z",
+      "duration_s": 649,
+      "failure_kind": "none",
+      "job_id": 157262725944,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:customer:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T01:15:04Z",
+      "completed_at": "2026-12-22T01:25:22Z",
+      "duration_s": 618,
+      "failure_kind": "none",
+      "job_id": 157262726524,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T01:15:03Z",
+      "completed_at": "2026-12-22T01:28:01Z",
+      "duration_s": 778,
+      "failure_kind": "none",
+      "job_id": 157262726285,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:dashboard",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T01:15:04Z",
+      "completed_at": "2026-12-22T01:21:00Z",
+      "duration_s": 356,
+      "failure_kind": "none",
+      "job_id": 157262725560,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:design",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T01:15:05Z",
+      "completed_at": "2026-12-22T01:39:05Z",
+      "duration_s": 1440,
+      "failure_kind": "none",
+      "job_id": 157262726242,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:header",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T01:15:05Z",
+      "completed_at": "2026-12-22T01:36:49Z",
+      "duration_s": 1304,
+      "failure_kind": "none",
+      "job_id": 157262726275,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:international:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-22T01:15:05Z",
+      "completed_at": "2026-12-22T01:34:54Z",
+      "duration_s": 1189,
+      "failure_kind": "test",
+      "job_id": 157262726054,
+      "job_url": null,
+      "failing_tests": [
+        {
+          "suite": "BO - International - Localization : Update default language",
+          "title": "should import localization pack",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 366,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:international:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T01:15:04Z",
+      "completed_at": "2026-12-22T01:25:17Z",
+      "duration_s": 613,
+      "failure_kind": "none",
+      "job_id": 157262726066,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:international:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T01:15:04Z",
+      "completed_at": "2026-12-22T01:26:15Z",
+      "duration_s": 671,
+      "failure_kind": "none",
+      "job_id": 157262725988,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:login",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T01:15:04Z",
+      "completed_at": "2026-12-22T01:19:55Z",
+      "duration_s": 291,
+      "failure_kind": "none",
+      "job_id": 157262725743,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:modules",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T01:15:06Z",
+      "completed_at": "2026-12-22T01:25:49Z",
+      "duration_s": 643,
+      "failure_kind": "none",
+      "job_id": 157262726017,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:orders:01-create-orders",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-22T01:15:04Z",
+      "completed_at": "2026-12-22T01:34:14Z",
+      "duration_s": 1150,
+      "failure_kind": "test",
+      "job_id": 157262725669,
+      "job_url": null,
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - Create order : Search and view customer details from new order page > View customer details",
+          "title": "should click on 'Details' button from customer card",
+          "error": "AssertionError: expected false to equal true",
+          "file": "campaigns/functional/BO/02_orders/01_orders/createOrders/01_searchViewCustomer.ts",
+          "line": 177
+        },
+        {
+          "suite": "BO - Orders - Create order : Add a product to the cart > PRE-TEST: Create 6 products in BO",
+          "title": "should login in BO",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        }
+      ],
+      "test_counts": {
+        "passing": 532,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T01:15:03Z",
+      "completed_at": "2026-12-22T01:36:59Z",
+      "duration_s": 1316,
+      "failure_kind": "none",
+      "job_id": 157262726131,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T01:15:12Z",
+      "completed_at": "2026-12-22T01:26:07Z",
+      "duration_s": 655,
+      "failure_kind": "none",
+      "job_id": 157262725697,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T01:15:04Z",
+      "completed_at": "2026-12-22T01:25:00Z",
+      "duration_s": 596,
+      "failure_kind": "none",
+      "job_id": 157262726184,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T01:15:05Z",
+      "completed_at": "2026-12-22T01:35:53Z",
+      "duration_s": 1248,
+      "failure_kind": "none",
+      "job_id": 157262725720,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:payment",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T01:15:04Z",
+      "completed_at": "2026-12-22T01:24:27Z",
+      "duration_s": 563,
+      "failure_kind": "none",
+      "job_id": 157262726073,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:shipping",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-22T01:15:03Z",
+      "completed_at": "2026-12-22T01:33:27Z",
+      "duration_s": 1104,
+      "failure_kind": "test",
+      "job_id": 157262726170,
+      "job_url": null,
+      "failing_tests": [
+        {
+          "suite": "BO - Shipping - Carriers : CRUD carrier in BO > Delete carrier",
+          "title": "should filter list by name",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Shipping - Carriers : Quick edit status and free shipping > Quick edit carrier and check it on FO",
+          "title": "should check the carriers list",
+          "error": "AssertionError: expected [ 'Carrier Updated' ] to deeply equal [ 'My carrier' ]",
+          "file": "campaigns/functional/BO/09_shipping/01_carriers/04_quickEditStatusAndFreeShipping.ts",
+          "line": 125
+        },
+        {
+          "suite": "BO - Shipping - Carriers : Quick edit status and free shipping > Quick edit carrier and check it on FO",
+          "title": "should go back to FO > Checkout page and refresh the page",
+          "error": "AssertionError: expected [ 'My light carrier', 'Carrier Updated' ] to deeply equal [ 'My cheap carrier', 'My carrier' ]",
+          "file": "campaigns/functional/BO/09_shipping/01_carriers/04_quickEditStatusAndFreeShipping.ts",
+          "line": 159
+        },
+        {
+          "suite": "BO - Shipping - Carriers : Quick edit status and free shipping > Quick edit carrier and check it on FO",
+          "title": "should go back to FO > Checkout page and check the data of the first carrier",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/09_shipping/01_carriers/04_quickEditStatusAndFreeShipping.ts",
+          "line": 192
+        },
+        {
+          "suite": "BO - Shipping - Carriers : Quick edit status and free shipping > Quick edit carrier and check it on FO",
+          "title": "should check the data of the second carrier",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/09_shipping/01_carriers/04_quickEditStatusAndFreeShipping.ts",
+          "line": 203
+        },
+        {
+          "suite": "BO - Shipping - Carriers : Change carrier position > Change carrier position",
+          "title": "should check the carriers position",
+          "error": "AssertionError: expected [ 'Carrier Updated', 'My carrier' ] to deeply equal [ 'Click and collect', 'My carrier' ]",
+          "file": "campaigns/functional/BO/09_shipping/01_carriers/05_changePosition.ts",
+          "line": 82
+        },
+        {
+          "suite": "BO - Shipping - Carriers : Change carrier position > Change carrier position",
+          "title": "should go back to FO > Checkout page and check the carriers position",
+          "error": "AssertionError: expected [ 'My carrier', 'Carrier Updated' ] to deeply equal [ 'My carrier', 'Click and collect' ]",
+          "file": "campaigns/functional/BO/09_shipping/01_carriers/05_changePosition.ts",
+          "line": 178
+        },
+        {
+          "suite": "BO - Shipping - Carriers : General Settings",
+          "title": "should check the carriers position",
+          "error": "AssertionError: expected [ 'Carrier Updated', 'My carrier' ] to deeply equal [ 'Click and collect', 'My carrier' ]",
+          "file": "campaigns/functional/BO/09_shipping/01_carriers/06_generalSettings.ts",
+          "line": 302
+        },
+        {
+          "suite": "BO - Shipping - Carriers : General Settings",
+          "title": "should check the carriers position",
+          "error": "AssertionError: expected [ 'Test General', 'Carrier Updated', 'My carrier' ] to deeply equal [ 'Test General', 'Click and collect', 'My carrier' ]",
+          "file": "campaigns/functional/BO/09_shipping/01_carriers/06_generalSettings.ts",
+          "line": 372
+        },
+        {
+          "suite": "BO - Shipping - Carriers : General Settings",
+          "title": "should check the carriers position",
+          "error": "AssertionError: expected [ 'Test General 2', 'Carrier Updated', 'My carrier' ] to deeply equal [ 'Test General 2', 'Click and collect', 'My carrier' ]",
+          "file": "campaigns/functional/BO/09_shipping/01_carriers/06_generalSettings.ts",
+          "line": 421
+        },
+        {
+          "suite": "BO - Shipping - Carriers : General Settings",
+          "title": "should check the carriers position",
+          "error": "AssertionError: expected [ 'Carrier Updated', 'My carrier' ] to deeply equal [ 'Click and collect', 'My carrier' ]",
+          "file": "campaigns/functional/BO/09_shipping/01_carriers/06_generalSettings.ts",
+          "line": 476
+        },
+        {
+          "suite": "BO - Shipping - Carriers : Shipping locations and costs",
+          "title": "should check the carriers",
+          "error": "AssertionError: expected [ 'Test', 'Carrier Updated', 'My carrier' ] to deeply equal [ 'Click and collect', 'Test', 'My carrier' ]",
+          "file": "campaigns/functional/BO/09_shipping/01_carriers/07_shippingLocationsAndCosts.ts",
+          "line": 576
+        },
+        {
+          "suite": "BO - Shipping - Carriers : Shipping locations and costs",
+          "title": "should check the carriers",
+          "error": "AssertionError: expected [ 'Test', 'Carrier Updated', 'My carrier' ] to deeply equal [ 'Test', 'Click and collect', 'My carrier' ]",
+          "file": "campaigns/functional/BO/09_shipping/01_carriers/07_shippingLocationsAndCosts.ts",
+          "line": 654
+        },
+        {
+          "suite": "BO - Shipping - Carriers : Shipping locations and costs",
+          "title": "should check the carriers",
+          "error": "AssertionError: expected [ 'Carrier Updated', 'Test', 'My carrier' ] to deeply equal [ 'Click and collect', 'Test', 'My carrier' ]",
+          "file": "campaigns/functional/BO/09_shipping/01_carriers/07_shippingLocationsAndCosts.ts",
+          "line": 710
+        },
+        {
+          "suite": "BO - Shipping - Carriers : Shipping locations and costs",
+          "title": "should check the carriers",
+          "error": "AssertionError: expected [ 'Carrier Updated', 'Test', 'My carrier' ] to deeply equal [ 'Click and collect', 'My carrier', 'Test' ]",
+          "file": "campaigns/functional/BO/09_shipping/01_carriers/07_shippingLocationsAndCosts.ts",
+          "line": 767
+        },
+        {
+          "suite": "BO - Shipping - Carriers : Shipping locations and costs",
+          "title": "should check the carriers",
+          "error": "AssertionError: expected [ 'My carrier', 'Carrier Updated', 'Test' ] to deeply equal [ 'Click and collect', 'My carrier', 'Test' ]",
+          "file": "campaigns/functional/BO/09_shipping/01_carriers/07_shippingLocationsAndCosts.ts",
+          "line": 844
+        },
+        {
+          "suite": "BO - Shipping - Carriers : Shipping locations and costs",
+          "title": "should check the carriers",
+          "error": "AssertionError: expected [ 'My carrier', 'Carrier Updated', 'Test' ] to deeply equal [ 'Click and collect', 'My carrier', 'Test' ]",
+          "file": "campaigns/functional/BO/09_shipping/01_carriers/07_shippingLocationsAndCosts.ts",
+          "line": 932
+        },
+        {
+          "suite": "BO - Shipping - Carriers : Shipping locations and costs",
+          "title": "should check carriers",
+          "error": "AssertionError: expected [ 'My carrier', 'Carrier Updated' ] to deeply equal [ 'Click and collect', 'My carrier' ]",
+          "file": "campaigns/functional/BO/09_shipping/01_carriers/07_shippingLocationsAndCosts.ts",
+          "line": 984
+        },
+        {
+          "suite": "BO - Shipping - Carriers : Shipping locations and costs",
+          "title": "should check the carriers",
+          "error": "AssertionError: expected [ 'My carrier', 'Carrier Updated', 'Test' ] to deeply equal [ 'Click and collect', 'My carrier', 'Test' ]",
+          "file": "campaigns/functional/BO/09_shipping/01_carriers/07_shippingLocationsAndCosts.ts",
+          "line": 1023
+        },
+        {
+          "suite": "BO - Shipping - Carriers : Shipping locations and costs",
+          "title": "should check the carriers",
+          "error": "AssertionError: expected [ 'My carrier', 'Carrier Updated', 'Test' ] to deeply equal [ 'Click and collect', 'My carrier', 'Test' ]",
+          "file": "campaigns/functional/BO/09_shipping/01_carriers/07_shippingLocationsAndCosts.ts",
+          "line": 1077
+        },
+        {
+          "suite": "BO - Shipping - Carriers : Shipping locations and costs",
+          "title": "should check carriers",
+          "error": "AssertionError: expected [ 'My carrier', 'Carrier Updated' ] to deeply equal [ 'Click and collect', 'My carrier' ]",
+          "file": "campaigns/functional/BO/09_shipping/01_carriers/07_shippingLocationsAndCosts.ts",
+          "line": 1131
+        },
+        {
+          "suite": "BO - Shipping - Carriers : Size and weight > Size and weight",
+          "title": "should check carriers",
+          "error": "AssertionError: expected [ 'My carrier', 'Test' ] to deeply equal [ 'Click and collect', 'My carrier', 'Test' ]",
+          "file": "campaigns/functional/BO/09_shipping/01_carriers/08_sizeAndWeight.ts",
+          "line": 278
+        },
+        {
+          "suite": "BO - Shipping - Carriers : Size and weight > Size and weight",
+          "title": "should check carriers",
+          "error": "AssertionError: expected [ 'My carrier' ] to deeply equal [ 'Click and collect', 'My carrier' ]",
+          "file": "campaigns/functional/BO/09_shipping/01_carriers/08_sizeAndWeight.ts",
+          "line": 325
+        },
+        {
+          "suite": "BO - Shipping - Carriers : Size and weight > Size and weight",
+          "title": "should check carriers",
+          "error": "AssertionError: expected [ 'My carrier' ] to deeply equal [ 'Click and collect', 'My carrier' ]",
+          "file": "campaigns/functional/BO/09_shipping/01_carriers/08_sizeAndWeight.ts",
+          "line": 381
+        },
+        {
+          "suite": "BO - Shipping - Preferences : Update default carrier and check it in FO > Set default carrier to 'Click and collect' and check result in FO",
+          "title": "should set default carrier to Click and collect in BO",
+          "error": "locator.selectOption: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/09_shipping/02_preferences/02_carrierOptions/01_defaultCarrier.ts",
+          "line": 77
+        },
+        {
+          "suite": "BO - Shipping - Preferences : Update default carrier and check it in FO > Set default carrier to 'Click and collect' and check result in FO",
+          "title": "should verify default carrier",
+          "error": "Wrong carrier was selected in FO",
+          "file": "campaigns/functional/BO/09_shipping/02_preferences/02_carrierOptions/01_defaultCarrier.ts",
+          "line": 119
+        },
+        {
+          "suite": "BO - Shipping - Preferences : Update 'sort carriers by' and 'Order carriers by' > Choose the sort option in BO and check it in FO",
+          "title": "should verify the sort of carriers",
+          "error": "AssertionError: expected [ 'My carrier', 'My cheap carrier', 'My light carrier', 'Carrier Updated' ] to deeply equal [ 'Click and collect', 'My carrier', 'My cheap carrier', 'My light carrier' ]",
+          "file": "campaigns/functional/BO/09_shipping/02_preferences/02_carrierOptions/02_updateCarriersSortOption.ts",
+          "line": 201
+        },
+        {
+          "suite": "BO - Shipping - Preferences : Update 'sort carriers by' and 'Order carriers by' > Choose the sort option in BO and check it in FO",
+          "title": "should verify the sort of carriers",
+          "error": "AssertionError: expected [ 'Carrier Updated', 'My light carrier', 'My cheap carrier', 'My carrier' ] to deeply equal [ 'My light carrier', 'My cheap carrier', 'My carrier', 'Click and collect' ]",
+          "file": "campaigns/functional/BO/09_shipping/02_preferences/02_carrierOptions/02_updateCarriersSortOption.ts",
+          "line": 203
+        }
+      ],
+      "test_counts": {
+        "passing": 359,
+        "failing": 28,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T01:15:03Z",
+      "completed_at": "2026-12-22T01:30:57Z",
+      "duration_s": 954,
+      "failure_kind": "none",
+      "job_id": 157262726259,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T01:15:04Z",
+      "completed_at": "2026-12-22T01:37:11Z",
+      "duration_s": 1327,
+      "failure_kind": "none",
+      "job_id": 157262726063,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:05-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T01:15:05Z",
+      "completed_at": "2026-12-22T01:42:45Z",
+      "duration_s": 1660,
+      "failure_kind": "none",
+      "job_id": 157262726217,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T01:15:05Z",
+      "completed_at": "2026-12-22T02:05:48Z",
+      "duration_s": 3043,
+      "failure_kind": "none",
+      "job_id": 157262726307,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:FO:classic:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T01:15:05Z",
+      "completed_at": "2026-12-22T01:37:50Z",
+      "duration_s": 1365,
+      "failure_kind": "none",
+      "job_id": 157262725953,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:FO:classic:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-22T01:15:05Z",
+      "completed_at": "2026-12-22T02:30:46Z",
+      "duration_s": 4541,
+      "failure_kind": "test",
+      "job_id": 157262726256,
+      "job_url": null,
+      "failing_tests": [
+        {
+          "suite": "FO - Menu and Navigation - Sort and filter : Filter products > Enable Classic theme",
+          "title": "should enable the theme Classic",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 1446,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T01:15:04Z",
+      "completed_at": "2026-12-22T01:35:55Z",
+      "duration_s": 1251,
+      "failure_kind": "none",
+      "job_id": 157262726234,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:FO:hummingbird:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T01:15:04Z",
+      "completed_at": "2026-12-22T01:22:57Z",
+      "duration_s": 473,
+      "failure_kind": "none",
+      "job_id": 157262726248,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:FO:hummingbird:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T01:15:03Z",
+      "completed_at": "2026-12-22T01:44:10Z",
+      "duration_s": 1747,
+      "failure_kind": "none",
+      "job_id": 157262726139,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:WS",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-22T01:15:03Z",
+      "completed_at": "2026-12-22T01:24:28Z",
+      "duration_s": 565,
+      "failure_kind": "test",
+      "job_id": 157262725996,
+      "job_url": null,
+      "failing_tests": [
+        {
+          "suite": "WS - Stores : CRUD > Remove a new webservice key named \"Webservice Key - Stores\"",
+          "title": "should login in BO",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        }
+      ],
+      "test_counts": {
+        "passing": 579,
+        "failing": 1,
+        "pending": 3
+      }
+    },
+    {
+      "campaign": "modules:01-09",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T01:15:19Z",
+      "completed_at": "2026-12-22T01:29:24Z",
+      "duration_s": 845,
+      "failure_kind": "none",
+      "job_id": 157262726125,
+      "job_url": null
+    },
+    {
+      "campaign": "modules:10-19",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T01:15:04Z",
+      "completed_at": "2026-12-22T01:22:46Z",
+      "duration_s": 462,
+      "failure_kind": "none",
+      "job_id": 157262726086,
+      "job_url": null
+    },
+    {
+      "campaign": "modules:20-29",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T01:15:05Z",
+      "completed_at": "2026-12-22T01:49:45Z",
+      "duration_s": 2080,
+      "failure_kind": "none",
+      "job_id": 157262726227,
+      "job_url": null
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T01:15:04Z",
+      "completed_at": "2026-12-22T01:27:23Z",
+      "duration_s": 739,
+      "failure_kind": "none",
+      "job_id": 157262726165,
+      "job_url": null
+    },
+    {
+      "campaign": "regression",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T01:15:05Z",
+      "completed_at": "2026-12-22T01:21:27Z",
+      "duration_s": 382,
+      "failure_kind": "none",
+      "job_id": 157262726036,
+      "job_url": null
+    },
+    {
+      "campaign": "sanity",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T01:15:04Z",
+      "completed_at": "2026-12-22T01:23:27Z",
+      "duration_s": 503,
+      "failure_kind": "none",
+      "job_id": 157262725942,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:international:01",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T02:31:13Z",
+      "completed_at": "2026-12-22T02:48:02Z",
+      "duration_s": 1009,
+      "failure_kind": "none",
+      "job_id": 157302350063,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:orders:01-create-orders",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T02:31:13Z",
+      "completed_at": "2026-12-22T02:52:07Z",
+      "duration_s": 1254,
+      "failure_kind": "none",
+      "job_id": 157302350096,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:shipping",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T02:31:12Z",
+      "completed_at": "2026-12-22T02:47:58Z",
+      "duration_s": 1006,
+      "failure_kind": "none",
+      "job_id": 157302350110,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:FO:classic:08-12",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-22T02:31:13Z",
+      "completed_at": "2026-12-22T03:52:38Z",
+      "duration_s": 4885,
+      "failure_kind": "test",
+      "job_id": 157302350124,
+      "job_url": null,
+      "failing_tests": [
+        {
+          "suite": "FO - Order confirmation : List of ordered products > Create new order in FO",
+          "title": "should select the first carrier and go to payment step",
+          "error": "AssertionError: expected false to equal true",
+          "file": "campaigns/functional/FO/classic/12_orderConfirmation/01_listOfOrderedProducts.ts",
+          "line": 160
+        },
+        {
+          "suite": "FO - Order confirmation : List of ordered products > Create new order in FO",
+          "title": "should Pay by bank wire and confirm order",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "FO - Order confirmation : List of ordered products > Check list of ordered products",
+          "title": "should check the payment information",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/FO/classic/12_orderConfirmation/01_listOfOrderedProducts.ts",
+          "line": 218
+        },
+        {
+          "suite": "FO - Order confirmation : List of ordered products > Check list of ordered products",
+          "title": "should check the order details",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/FO/classic/12_orderConfirmation/01_listOfOrderedProducts.ts",
+          "line": 231
+        },
+        {
+          "suite": "FO - Order confirmation : List of ordered products > Check list of ordered products",
+          "title": "should check the details of the first product in list",
+          "error": "locator.getAttribute: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/FO/classic/12_orderConfirmation/01_listOfOrderedProducts.ts",
+          "line": 240
+        },
+        {
+          "suite": "FO - Order confirmation : List of ordered products > Check list of ordered products",
+          "title": "should check the details of the second product in list",
+          "error": "locator.getAttribute: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/FO/classic/12_orderConfirmation/01_listOfOrderedProducts.ts",
+          "line": 251
+        },
+        {
+          "suite": "FO - Order confirmation : List of ordered products > Check list of ordered products",
+          "title": "should check the details of the third product in list",
+          "error": "locator.getAttribute: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/FO/classic/12_orderConfirmation/01_listOfOrderedProducts.ts",
+          "line": 263
+        },
+        {
+          "suite": "FO - Checkout - Shipping methods : MultiCarrier > Enable Classic theme",
+          "title": "should login in BO",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        }
+      ],
+      "test_counts": {
+        "passing": 1439,
+        "failing": 8,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:WS",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T02:31:13Z",
+      "completed_at": "2026-12-22T02:43:11Z",
+      "duration_s": 718,
+      "failure_kind": "none",
+      "job_id": 157302349889,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:FO:classic:08-12",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-22T03:53:09Z",
+      "completed_at": "2026-12-22T05:20:21Z",
+      "duration_s": 5232,
+      "failure_kind": "none",
+      "job_id": 157343002499,
+      "job_url": null
+    }
+  ]
+}

@@ -1,0 +1,947 @@
+{
+  "repo": "classic/ui-tests",
+  "owner": "classic",
+  "run_id": 50562782844,
+  "run_number": 550,
+  "run_attempt": 6,
+  "workflow": "ui-tests.yml",
+  "status": "completed",
+  "conclusion": "failure",
+  "created_at": "2026-12-20T01:03:57Z",
+  "updated_at": "2026-12-20T04:28:42Z",
+  "html_url": "",
+  "is_security": false,
+  "aborted": false,
+  "final": true,
+  "pr_number": null,
+  "db": "mysql",
+  "branch_key": "9.3.x",
+  "branch_key_source": "declared",
+  "base_branch": "develop",
+  "ps_version": null,
+  "edition": "classic",
+  "event": "schedule",
+  "raw_job_rows": 300,
+  "executions": [
+    {
+      "campaign": "audit",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-20T01:10:34Z",
+      "completed_at": "2026-12-20T01:29:00Z",
+      "duration_s": 1106,
+      "failure_kind": "none",
+      "job_id": 156018831348,
+      "job_url": null
+    },
+    {
+      "campaign": "cldr",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-20T01:10:35Z",
+      "completed_at": "2026-12-20T01:19:47Z",
+      "duration_s": 552,
+      "failure_kind": "none",
+      "job_id": 156018831409,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-20T01:10:36Z",
+      "completed_at": "2026-12-20T02:26:41Z",
+      "duration_s": 4565,
+      "failure_kind": "none",
+      "job_id": 156018831316,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:01-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-20T01:10:36Z",
+      "completed_at": "2026-12-20T01:29:22Z",
+      "duration_s": 1126,
+      "failure_kind": "none",
+      "job_id": 156018831492,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:07-10",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-20T01:10:35Z",
+      "completed_at": "2026-12-20T01:28:46Z",
+      "duration_s": 1091,
+      "failure_kind": "none",
+      "job_id": 156018831672,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:11-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-20T01:10:46Z",
+      "completed_at": "2026-12-20T01:15:32Z",
+      "duration_s": 286,
+      "failure_kind": "none",
+      "job_id": 156018831560,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:catalog:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-20T01:10:36Z",
+      "completed_at": "2026-12-20T01:38:49Z",
+      "duration_s": 1693,
+      "failure_kind": "none",
+      "job_id": 156018831520,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:catalog:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-20T01:10:50Z",
+      "completed_at": "2026-12-20T01:34:09Z",
+      "duration_s": 1399,
+      "failure_kind": "test",
+      "job_id": 156018831565,
+      "job_url": null,
+      "failing_tests": [
+        {
+          "suite": "BO - Catalog - Attributes & Features : Sort, pagination and bulk delete features > PRE-TEST: Create feature 'toDelete1'",
+          "title": "should login in BO",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        }
+      ],
+      "test_counts": {
+        "passing": 628,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:catalog:05-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-20T01:10:36Z",
+      "completed_at": "2026-12-20T01:22:36Z",
+      "duration_s": 720,
+      "failure_kind": "test",
+      "job_id": 156018831590,
+      "job_url": null,
+      "failing_tests": [
+        {
+          "suite": "BO - Catalog - Brands & Suppliers : CRUD supplier",
+          "title": "should login in BO",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        }
+      ],
+      "test_counts": {
+        "passing": 278,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:catalog:07-08",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-20T01:10:39Z",
+      "completed_at": "2026-12-20T02:11:03Z",
+      "duration_s": 3624,
+      "failure_kind": "none",
+      "job_id": 156018831541,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:community",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-20T01:10:35Z",
+      "completed_at": "2026-12-20T01:14:43Z",
+      "duration_s": 248,
+      "failure_kind": "none",
+      "job_id": 156018831647,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-20T01:10:36Z",
+      "completed_at": "2026-12-20T01:22:12Z",
+      "duration_s": 696,
+      "failure_kind": "none",
+      "job_id": 156018831615,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:customer:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-20T01:10:34Z",
+      "completed_at": "2026-12-20T01:20:42Z",
+      "duration_s": 608,
+      "failure_kind": "test",
+      "job_id": 156018831447,
+      "job_url": null,
+      "failing_tests": [
+        {
+          "suite": "BO - Customers - Customers : Pagination and sort customers table > PRE-TEST: Import file 'customers.csv'",
+          "title": "should check that the import is completed",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        }
+      ],
+      "test_counts": {
+        "passing": 254,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-20T01:10:36Z",
+      "completed_at": "2026-12-20T01:25:31Z",
+      "duration_s": 895,
+      "failure_kind": "none",
+      "job_id": 156018831508,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:dashboard",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-20T01:10:35Z",
+      "completed_at": "2026-12-20T01:16:30Z",
+      "duration_s": 355,
+      "failure_kind": "none",
+      "job_id": 156018831386,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:design",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-20T01:10:35Z",
+      "completed_at": "2026-12-20T01:35:10Z",
+      "duration_s": 1475,
+      "failure_kind": "none",
+      "job_id": 156018831452,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:header",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-20T01:10:35Z",
+      "completed_at": "2026-12-20T01:32:07Z",
+      "duration_s": 1292,
+      "failure_kind": "none",
+      "job_id": 156018831793,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:international:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-20T01:10:36Z",
+      "completed_at": "2026-12-20T01:27:24Z",
+      "duration_s": 1008,
+      "failure_kind": "test",
+      "job_id": 156018831576,
+      "job_url": null,
+      "failing_tests": [
+        {
+          "suite": "BO - International - Languages : Bulk disable, enable and delete languages",
+          "title": "should login in BO",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        }
+      ],
+      "test_counts": {
+        "passing": 366,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:international:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-20T01:10:35Z",
+      "completed_at": "2026-12-20T01:21:30Z",
+      "duration_s": 655,
+      "failure_kind": "none",
+      "job_id": 156018831474,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:international:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-20T01:10:35Z",
+      "completed_at": "2026-12-20T01:22:12Z",
+      "duration_s": 697,
+      "failure_kind": "none",
+      "job_id": 156018831692,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:login",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-20T01:10:35Z",
+      "completed_at": "2026-12-20T01:14:59Z",
+      "duration_s": 264,
+      "failure_kind": "none",
+      "job_id": 156018831537,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:modules",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-20T01:10:36Z",
+      "completed_at": "2026-12-20T01:20:38Z",
+      "duration_s": 602,
+      "failure_kind": "none",
+      "job_id": 156018831519,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:orders:01-create-orders",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-20T01:10:35Z",
+      "completed_at": "2026-12-20T01:30:34Z",
+      "duration_s": 1199,
+      "failure_kind": "none",
+      "job_id": 156018831396,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-20T01:10:35Z",
+      "completed_at": "2026-12-20T01:36:00Z",
+      "duration_s": 1525,
+      "failure_kind": "none",
+      "job_id": 156018831342,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-20T01:10:35Z",
+      "completed_at": "2026-12-20T01:22:17Z",
+      "duration_s": 702,
+      "failure_kind": "none",
+      "job_id": 156018831340,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-20T01:10:36Z",
+      "completed_at": "2026-12-20T01:19:47Z",
+      "duration_s": 551,
+      "failure_kind": "none",
+      "job_id": 156018831422,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-20T01:10:36Z",
+      "completed_at": "2026-12-20T01:31:37Z",
+      "duration_s": 1261,
+      "failure_kind": "none",
+      "job_id": 156018831442,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:payment",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-20T01:10:36Z",
+      "completed_at": "2026-12-20T01:19:46Z",
+      "duration_s": 550,
+      "failure_kind": "none",
+      "job_id": 156018831620,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:shipping",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-20T01:10:35Z",
+      "completed_at": "2026-12-20T01:30:20Z",
+      "duration_s": 1185,
+      "failure_kind": "test",
+      "job_id": 156018831671,
+      "job_url": null,
+      "failing_tests": [
+        {
+          "suite": "BO - Shipping - Carriers : Filter, sort and pagination carriers > Sort carriers table",
+          "title": "should sort by 'id_carrier' 'desc' and check result",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        }
+      ],
+      "test_counts": {
+        "passing": 386,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-20T01:10:35Z",
+      "completed_at": "2026-12-20T01:28:01Z",
+      "duration_s": 1046,
+      "failure_kind": "none",
+      "job_id": 156018831521,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-20T01:10:36Z",
+      "completed_at": "2026-12-20T01:34:09Z",
+      "duration_s": 1413,
+      "failure_kind": "none",
+      "job_id": 156018831591,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:05-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-20T01:10:36Z",
+      "completed_at": "2026-12-20T01:39:38Z",
+      "duration_s": 1742,
+      "failure_kind": "none",
+      "job_id": 156018831605,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-20T01:10:35Z",
+      "completed_at": "2026-12-20T01:52:14Z",
+      "duration_s": 2499,
+      "failure_kind": "none",
+      "job_id": 156018831736,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:FO:classic:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-20T01:10:50Z",
+      "completed_at": "2026-12-20T01:29:40Z",
+      "duration_s": 1130,
+      "failure_kind": "test",
+      "job_id": 156018831589,
+      "job_url": null,
+      "failing_tests": [
+        {
+          "suite": "FO - Search Page : Consult product quick view > Enable Classic theme",
+          "title": "should enable the theme Classic",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 306,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:classic:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-20T01:10:36Z",
+      "completed_at": "2026-12-20T02:27:47Z",
+      "duration_s": 4631,
+      "failure_kind": "test",
+      "job_id": 156018831583,
+      "job_url": null,
+      "failing_tests": [
+        {
+          "suite": "FO - Menu and Navigation - Sort and filter : Filter products > Enable Classic theme",
+          "title": "should login in BO",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        }
+      ],
+      "test_counts": {
+        "passing": 1446,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-20T01:10:34Z",
+      "completed_at": "2026-12-20T01:30:15Z",
+      "duration_s": 1181,
+      "failure_kind": "none",
+      "job_id": 156018831656,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:FO:hummingbird:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-20T01:10:35Z",
+      "completed_at": "2026-12-20T01:18:31Z",
+      "duration_s": 476,
+      "failure_kind": "none",
+      "job_id": 156018831611,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:FO:hummingbird:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-20T01:10:34Z",
+      "completed_at": "2026-12-20T01:40:01Z",
+      "duration_s": 1767,
+      "failure_kind": "none",
+      "job_id": 156018831601,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:WS",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-20T01:10:36Z",
+      "completed_at": "2026-12-20T01:21:57Z",
+      "duration_s": 681,
+      "failure_kind": "none",
+      "job_id": 156018831660,
+      "job_url": null
+    },
+    {
+      "campaign": "modules:01-09",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-20T01:10:36Z",
+      "completed_at": "2026-12-20T01:27:19Z",
+      "duration_s": 1003,
+      "failure_kind": "none",
+      "job_id": 156018831643,
+      "job_url": null
+    },
+    {
+      "campaign": "modules:10-19",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-20T01:10:34Z",
+      "completed_at": "2026-12-20T01:18:08Z",
+      "duration_s": 454,
+      "failure_kind": "none",
+      "job_id": 156018831667,
+      "job_url": null
+    },
+    {
+      "campaign": "modules:20-29",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-20T01:10:34Z",
+      "completed_at": "2026-12-20T01:38:38Z",
+      "duration_s": 1684,
+      "failure_kind": "none",
+      "job_id": 156018831703,
+      "job_url": null
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-20T01:10:35Z",
+      "completed_at": "2026-12-20T01:22:13Z",
+      "duration_s": 698,
+      "failure_kind": "none",
+      "job_id": 156018831734,
+      "job_url": null
+    },
+    {
+      "campaign": "regression",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-20T01:10:35Z",
+      "completed_at": "2026-12-20T01:16:38Z",
+      "duration_s": 363,
+      "failure_kind": "none",
+      "job_id": 156018831726,
+      "job_url": null
+    },
+    {
+      "campaign": "sanity",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-20T01:10:34Z",
+      "completed_at": "2026-12-20T01:18:32Z",
+      "duration_s": 478,
+      "failure_kind": "none",
+      "job_id": 156018831695,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:catalog:03-04",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-20T02:28:13Z",
+      "completed_at": "2026-12-20T03:02:14Z",
+      "duration_s": 2041,
+      "failure_kind": "test",
+      "job_id": 156041060487,
+      "job_url": null,
+      "failing_tests": [
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products without image > PRE-TEST: Import file 'products.csv'",
+          "title": "should go to next import file step",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products without image > PRE-TEST: Import file 'products.csv'",
+          "title": "should start import file",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/versions/develop/pages/BO/advancedParameters/import.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products without image > PRE-TEST: Import file 'products.csv'",
+          "title": "should check that the import is completed",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products without image > PRE-TEST: Import file 'products.csv'",
+          "title": "should close import progress modal",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products without image > Sort List of products without image in monitoring page",
+          "title": "should check that the number of imported products is greater than 10",
+          "error": "AssertionError: expected +0 to be at least 10",
+          "file": "campaigns/functional/BO/03_catalog/03_monitoring/sortPaginationAndBulkDelete/05_productsWithoutImage.ts",
+          "line": 86
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products without image > Sort List of products without image in monitoring page",
+          "title": "should sort by 'id_product' 'desc' and check result",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products without image > Sort List of products without image in monitoring page",
+          "title": "should sort by 'reference' 'desc' and check result",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products without image > Sort List of products without image in monitoring page",
+          "title": "should sort by 'reference' 'asc' and check result",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products without image > Sort List of products without image in monitoring page",
+          "title": "should sort by 'name' 'desc' and check result",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products without image > Sort List of products without image in monitoring page",
+          "title": "should sort by 'name' 'asc' and check result",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products without image > Sort List of products without image in monitoring page",
+          "title": "should sort by 'active' 'asc' and check result",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products without image > Sort List of products without image in monitoring page",
+          "title": "should sort by 'active' 'desc' and check result",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products without image > Sort List of products without image in monitoring page",
+          "title": "should sort by 'id_product' 'asc' and check result",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products without image > Pagination next and previous",
+          "title": "should change the items number to 10 per page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/03_monitoring/sortPaginationAndBulkDelete/05_productsWithoutImage.ts",
+          "line": 163
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products without image > Pagination next and previous",
+          "title": "should click on next",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/03_monitoring/sortPaginationAndBulkDelete/05_productsWithoutImage.ts",
+          "line": 170
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products without image > Pagination next and previous",
+          "title": "should click on previous",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/03_monitoring/sortPaginationAndBulkDelete/05_productsWithoutImage.ts",
+          "line": 177
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products without image > Pagination next and previous",
+          "title": "should change the items number to 20 per page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/03_monitoring/sortPaginationAndBulkDelete/05_productsWithoutImage.ts",
+          "line": 184
+        },
+        {
+          "suite": "BO - Catalog - Monitoring : Sort and pagination list of products without image > POST-TEST: Bulk delete products from 'product_without_image' table",
+          "title": "should bulk delete elements on table",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        }
+      ],
+      "test_counts": {
+        "passing": 611,
+        "failing": 18,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:catalog:05-06",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-20T02:28:12Z",
+      "completed_at": "2026-12-20T02:39:33Z",
+      "duration_s": 681,
+      "failure_kind": "none",
+      "job_id": 156041060502,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:customer:01",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-20T02:28:13Z",
+      "completed_at": "2026-12-20T02:40:26Z",
+      "duration_s": 733,
+      "failure_kind": "none",
+      "job_id": 156041060449,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:international:01",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-20T02:28:11Z",
+      "completed_at": "2026-12-20T02:43:50Z",
+      "duration_s": 939,
+      "failure_kind": "none",
+      "job_id": 156041060483,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:shipping",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-20T02:28:18Z",
+      "completed_at": "2026-12-20T02:45:18Z",
+      "duration_s": 1020,
+      "failure_kind": "none",
+      "job_id": 156041060462,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:FO:classic:04-07",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-20T02:28:12Z",
+      "completed_at": "2026-12-20T02:50:18Z",
+      "duration_s": 1326,
+      "failure_kind": "none",
+      "job_id": 156041060501,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:FO:classic:08-12",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-20T02:28:12Z",
+      "completed_at": "2026-12-20T03:41:13Z",
+      "duration_s": 4381,
+      "failure_kind": "none",
+      "job_id": 156041060486,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:catalog:03-04",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-20T03:41:56Z",
+      "completed_at": "2026-12-20T04:07:06Z",
+      "duration_s": 1510,
+      "failure_kind": "none",
+      "job_id": 156061286301,
+      "job_url": null
+    }
+  ]
+}

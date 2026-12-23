@@ -1,0 +1,945 @@
+{
+  "repo": "classic/ui-tests",
+  "owner": "classic",
+  "run_id": 49788781535,
+  "run_number": 530,
+  "run_attempt": 7,
+  "workflow": "ui-tests.yml",
+  "status": "completed",
+  "conclusion": "failure",
+  "created_at": "2026-12-16T11:44:23Z",
+  "updated_at": "2026-12-16T15:26:32Z",
+  "html_url": "",
+  "is_security": false,
+  "aborted": false,
+  "final": true,
+  "pr_number": null,
+  "db": "mysql",
+  "branch_key": "9.3.x",
+  "branch_key_source": "declared",
+  "base_branch": "develop",
+  "ps_version": null,
+  "edition": "classic",
+  "event": "workflow_dispatch",
+  "raw_job_rows": 350,
+  "executions": [
+    {
+      "campaign": "audit",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-16T11:51:25Z",
+      "completed_at": "2026-12-16T12:11:56Z",
+      "duration_s": 1231,
+      "failure_kind": "none",
+      "job_id": 153394827367,
+      "job_url": null
+    },
+    {
+      "campaign": "cldr",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-16T11:51:56Z",
+      "completed_at": "2026-12-16T11:59:59Z",
+      "duration_s": 483,
+      "failure_kind": "none",
+      "job_id": 153394827564,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-16T11:51:38Z",
+      "completed_at": "2026-12-16T11:59:20Z",
+      "duration_s": 462,
+      "failure_kind": "test",
+      "job_id": 153394827444,
+      "job_url": null,
+      "failing_tests": [
+        {
+          "suite": "API : Check endpoints > Check endpoints",
+          "title": "should check endpoints",
+          "error": "AssertionError: expected [ '/addresses/bulk-delete: DELETE', '/addresses/carts/{cartId}: PATCH', '/addresses/customers/{addressId}: GET', '/addresses/customers/{addressId}: PATCH', '/addresses/customers: POST', '/addresses/manufacturers/{addressId}: GET', '/addresses/manufacturers/{addressId}: PATCH', '/addresses/manufacturers: POST', '/addresses/orders/{orderId}: PATCH', '/addresses/{addressId}: …",
+          "file": "campaigns/functional/API/02_checkEndpoints.ts",
+          "line": 675
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check endpoints\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 62,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:01-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-16T11:53:12Z",
+      "completed_at": "2026-12-16T12:10:18Z",
+      "duration_s": 1026,
+      "failure_kind": "none",
+      "job_id": 153394827880,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:07-10",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-16T11:52:22Z",
+      "completed_at": "2026-12-16T12:17:27Z",
+      "duration_s": 1505,
+      "failure_kind": "none",
+      "job_id": 153394827724,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:11-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-16T11:51:55Z",
+      "completed_at": "2026-12-16T11:56:55Z",
+      "duration_s": 300,
+      "failure_kind": "none",
+      "job_id": 153394827834,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:catalog:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-16T11:51:39Z",
+      "completed_at": "2026-12-16T12:17:36Z",
+      "duration_s": 1557,
+      "failure_kind": "none",
+      "job_id": 153394827424,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:catalog:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-16T11:53:53Z",
+      "completed_at": "2026-12-16T12:20:55Z",
+      "duration_s": 1622,
+      "failure_kind": "none",
+      "job_id": 153394827523,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:catalog:05-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-16T11:51:58Z",
+      "completed_at": "2026-12-16T12:03:37Z",
+      "duration_s": 699,
+      "failure_kind": "none",
+      "job_id": 153394827619,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:catalog:07-08",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-16T11:51:36Z",
+      "completed_at": "2026-12-16T12:49:21Z",
+      "duration_s": 3465,
+      "failure_kind": "none",
+      "job_id": 153394827454,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:community",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-16T11:53:55Z",
+      "completed_at": "2026-12-16T11:58:37Z",
+      "duration_s": 282,
+      "failure_kind": "none",
+      "job_id": 153394827795,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-16T11:51:48Z",
+      "completed_at": "2026-12-16T12:04:54Z",
+      "duration_s": 786,
+      "failure_kind": "none",
+      "job_id": 153394827512,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:customer:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-16T11:51:51Z",
+      "completed_at": "2026-12-16T12:04:35Z",
+      "duration_s": 764,
+      "failure_kind": "none",
+      "job_id": 153394827542,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-16T11:53:17Z",
+      "completed_at": "2026-12-16T12:06:51Z",
+      "duration_s": 814,
+      "failure_kind": "none",
+      "job_id": 153394827608,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:dashboard",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-16T11:51:54Z",
+      "completed_at": "2026-12-16T11:58:11Z",
+      "duration_s": 377,
+      "failure_kind": "test",
+      "job_id": 153394827442,
+      "job_url": null,
+      "failing_tests": [
+        {
+          "suite": "BO - Dashboard : Activity overview > Check Traffic block > Check Traffic Sources",
+          "title": "should check traffic sources",
+          "error": "AssertionError: expected [] to include 'Direct link'",
+          "file": "campaigns/functional/BO/01_dashboard/02_activityOverview.ts",
+          "line": 712
+        }
+      ],
+      "test_counts": {
+        "passing": 74,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:design",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-16T11:52:59Z",
+      "completed_at": "2026-12-16T11:58:34Z",
+      "duration_s": 335,
+      "failure_kind": "test",
+      "job_id": 153394827552,
+      "job_url": null,
+      "failing_tests": [
+        {
+          "suite": "BO - Design - Theme & Logo : See all theme's modules button",
+          "title": "should click on 'See all theme's modules' button",
+          "error": "AssertionError: expected '' to include 'Module manager • PrestaShop'",
+          "file": "campaigns/functional/BO/08_design/01_themeAndLogo/02_pagesConfiguration/04_seeAllThemesModulesButton.ts",
+          "line": 70
+        }
+      ],
+      "test_counts": {
+        "passing": 33,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:header",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-16T11:51:26Z",
+      "completed_at": "2026-12-16T12:13:55Z",
+      "duration_s": 1349,
+      "failure_kind": "none",
+      "job_id": 153394827573,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:international:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-16T11:53:14Z",
+      "completed_at": "2026-12-16T12:10:33Z",
+      "duration_s": 1039,
+      "failure_kind": "none",
+      "job_id": 153394827538,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:international:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-16T11:51:52Z",
+      "completed_at": "2026-12-16T12:04:49Z",
+      "duration_s": 777,
+      "failure_kind": "none",
+      "job_id": 153394827604,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:international:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-16T11:53:17Z",
+      "completed_at": "2026-12-16T12:05:43Z",
+      "duration_s": 746,
+      "failure_kind": "none",
+      "job_id": 153394827616,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:login",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-16T11:51:25Z",
+      "completed_at": "2026-12-16T11:56:11Z",
+      "duration_s": 286,
+      "failure_kind": "none",
+      "job_id": 153394827380,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:modules",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-16T11:51:48Z",
+      "completed_at": "2026-12-16T12:03:25Z",
+      "duration_s": 697,
+      "failure_kind": "none",
+      "job_id": 153394827505,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:orders:01-create-orders",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-16T11:51:42Z",
+      "completed_at": "2026-12-16T12:14:31Z",
+      "duration_s": 1369,
+      "failure_kind": "none",
+      "job_id": 153394827466,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-16T11:52:06Z",
+      "completed_at": "2026-12-16T12:12:48Z",
+      "duration_s": 1242,
+      "failure_kind": "test",
+      "job_id": 153394827504,
+      "job_url": null,
+      "failing_tests": [
+        {
+          "suite": "BO - Orders - View and edit order : Add discount > Create discount and check it",
+          "title": "should add a discount amount greater than the total and check error message",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 547,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-16T11:51:50Z",
+      "completed_at": "2026-12-16T12:03:57Z",
+      "duration_s": 727,
+      "failure_kind": "none",
+      "job_id": 153394827525,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-16T11:51:25Z",
+      "completed_at": "2026-12-16T12:01:09Z",
+      "duration_s": 584,
+      "failure_kind": "none",
+      "job_id": 153394827487,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-16T11:52:32Z",
+      "completed_at": "2026-12-16T12:11:57Z",
+      "duration_s": 1165,
+      "failure_kind": "none",
+      "job_id": 153394828240,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:payment",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-16T11:51:51Z",
+      "completed_at": "2026-12-16T12:01:54Z",
+      "duration_s": 603,
+      "failure_kind": "none",
+      "job_id": 153394827578,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:shipping",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-16T11:51:26Z",
+      "completed_at": "2026-12-16T12:11:41Z",
+      "duration_s": 1215,
+      "failure_kind": "none",
+      "job_id": 153394827527,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-16T11:51:25Z",
+      "completed_at": "2026-12-16T12:10:53Z",
+      "duration_s": 1168,
+      "failure_kind": "none",
+      "job_id": 153394827468,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-16T11:52:14Z",
+      "completed_at": "2026-12-16T12:13:15Z",
+      "duration_s": 1261,
+      "failure_kind": "none",
+      "job_id": 153394827766,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:05-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-16T11:51:28Z",
+      "completed_at": "2026-12-16T12:17:56Z",
+      "duration_s": 1588,
+      "failure_kind": "none",
+      "job_id": 153394827729,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-16T11:52:37Z",
+      "completed_at": "2026-12-16T12:39:14Z",
+      "duration_s": 2797,
+      "failure_kind": "none",
+      "job_id": 153394827703,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:FO:classic:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-16T11:52:00Z",
+      "completed_at": "2026-12-16T12:01:37Z",
+      "duration_s": 577,
+      "failure_kind": "test",
+      "job_id": 153394827772,
+      "job_url": null,
+      "failing_tests": [
+        {
+          "suite": "FO - Contact us : Send message from contact us page with customer not logged > PRE-TEST: Setup SMTP config",
+          "title": "should login in BO",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        }
+      ],
+      "test_counts": {
+        "passing": 76,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:classic:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-16T11:53:14Z",
+      "completed_at": "2026-12-16T13:20:19Z",
+      "duration_s": 5225,
+      "failure_kind": "none",
+      "job_id": 153394827929,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-16T11:53:33Z",
+      "completed_at": "2026-12-16T12:15:09Z",
+      "duration_s": 1296,
+      "failure_kind": "none",
+      "job_id": 153394827862,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:FO:hummingbird:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-16T11:53:10Z",
+      "completed_at": "2026-12-16T12:02:39Z",
+      "duration_s": 569,
+      "failure_kind": "none",
+      "job_id": 153394827740,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:FO:hummingbird:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-16T11:53:23Z",
+      "completed_at": "2026-12-16T12:27:55Z",
+      "duration_s": 2072,
+      "failure_kind": "none",
+      "job_id": 153394827889,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:WS",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-16T11:53:16Z",
+      "completed_at": "2026-12-16T12:05:06Z",
+      "duration_s": 710,
+      "failure_kind": "none",
+      "job_id": 153394827745,
+      "job_url": null
+    },
+    {
+      "campaign": "modules:01-09",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-16T11:53:04Z",
+      "completed_at": "2026-12-16T12:10:23Z",
+      "duration_s": 1039,
+      "failure_kind": "none",
+      "job_id": 153394827940,
+      "job_url": null
+    },
+    {
+      "campaign": "modules:10-19",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-16T11:54:56Z",
+      "completed_at": "2026-12-16T12:03:18Z",
+      "duration_s": 502,
+      "failure_kind": "none",
+      "job_id": 153394827922,
+      "job_url": null
+    },
+    {
+      "campaign": "modules:20-29",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-16T11:53:23Z",
+      "completed_at": "2026-12-16T12:28:01Z",
+      "duration_s": 2078,
+      "failure_kind": "none",
+      "job_id": 153394827797,
+      "job_url": null
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-16T11:52:59Z",
+      "completed_at": "2026-12-16T12:05:21Z",
+      "duration_s": 742,
+      "failure_kind": "none",
+      "job_id": 153394827907,
+      "job_url": null
+    },
+    {
+      "campaign": "regression",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-16T11:53:06Z",
+      "completed_at": "2026-12-16T11:59:38Z",
+      "duration_s": 392,
+      "failure_kind": "none",
+      "job_id": 153394828047,
+      "job_url": null
+    },
+    {
+      "campaign": "sanity",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-16T11:51:56Z",
+      "completed_at": "2026-12-16T12:01:26Z",
+      "duration_s": 570,
+      "failure_kind": "none",
+      "job_id": 153394827958,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-16T13:20:39Z",
+      "completed_at": "2026-12-16T13:29:14Z",
+      "duration_s": 515,
+      "failure_kind": "test",
+      "job_id": 153451359271,
+      "job_url": null,
+      "failing_tests": [
+        {
+          "suite": "API : Check endpoints > Check endpoints",
+          "title": "should check endpoints",
+          "error": "AssertionError: expected [ '/addresses/bulk-delete: DELETE', '/addresses/carts/{cartId}: PATCH', '/addresses/customers/{addressId}: GET', '/addresses/customers/{addressId}: PATCH', '/addresses/customers: POST', '/addresses/manufacturers/{addressId}: GET', '/addresses/manufacturers/{addressId}: PATCH', '/addresses/manufacturers: POST', '/addresses/orders/{orderId}: PATCH', '/addresses/{addressId}: …",
+          "file": "campaigns/functional/API/02_checkEndpoints.ts",
+          "line": 675
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check endpoints\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 62,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:dashboard",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-16T13:20:39Z",
+      "completed_at": "2026-12-16T13:26:41Z",
+      "duration_s": 362,
+      "failure_kind": "none",
+      "job_id": 153451359167,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:design",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-16T13:20:38Z",
+      "completed_at": "2026-12-16T13:45:43Z",
+      "duration_s": 1505,
+      "failure_kind": "none",
+      "job_id": 153451359283,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-16T13:20:39Z",
+      "completed_at": "2026-12-16T13:49:26Z",
+      "duration_s": 1727,
+      "failure_kind": "none",
+      "job_id": 153451359179,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:FO:classic:04-07",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-16T13:20:39Z",
+      "completed_at": "2026-12-16T13:45:09Z",
+      "duration_s": 1470,
+      "failure_kind": "none",
+      "job_id": 153451359194,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-16T13:49:41Z",
+      "completed_at": "2026-12-16T13:59:00Z",
+      "duration_s": 559,
+      "failure_kind": "test",
+      "job_id": 153471232290,
+      "job_url": null,
+      "failing_tests": [
+        {
+          "suite": "API : Check endpoints > Check endpoints",
+          "title": "should check endpoints",
+          "error": "AssertionError: expected [ '/addresses/bulk-delete: DELETE', '/addresses/carts/{cartId}: PATCH', '/addresses/customers/{addressId}: GET', '/addresses/customers/{addressId}: PATCH', '/addresses/customers: POST', '/addresses/manufacturers/{addressId}: GET', '/addresses/manufacturers/{addressId}: PATCH', '/addresses/manufacturers: POST', '/addresses/orders/{orderId}: PATCH', '/addresses/{addressId}: …",
+          "file": "campaigns/functional/API/02_checkEndpoints.ts",
+          "line": 675
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check endpoints\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 62,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-16T13:59:21Z",
+      "completed_at": "2026-12-16T14:07:45Z",
+      "duration_s": 504,
+      "failure_kind": "test",
+      "job_id": 153477901715,
+      "job_url": null,
+      "failing_tests": [
+        {
+          "suite": "API : Check endpoints > Check endpoints",
+          "title": "should check endpoints",
+          "error": "AssertionError: expected [ '/addresses/bulk-delete: DELETE', '/addresses/carts/{cartId}: PATCH', '/addresses/customers/{addressId}: GET', '/addresses/customers/{addressId}: PATCH', '/addresses/customers: POST', '/addresses/manufacturers/{addressId}: GET', '/addresses/manufacturers/{addressId}: PATCH', '/addresses/manufacturers: POST', '/addresses/orders/{orderId}: PATCH', '/addresses/{addressId}: …",
+          "file": "campaigns/functional/API/02_checkEndpoints.ts",
+          "line": 675
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check endpoints\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 62,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 5,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-16T14:08:03Z",
+      "completed_at": "2026-12-16T14:17:53Z",
+      "duration_s": 590,
+      "failure_kind": "test",
+      "job_id": 153484101690,
+      "job_url": null,
+      "failing_tests": [
+        {
+          "suite": "API : Check endpoints > Check endpoints",
+          "title": "should check endpoints",
+          "error": "AssertionError: expected [ '/addresses/bulk-delete: DELETE', '/addresses/carts/{cartId}: PATCH', '/addresses/customers/{addressId}: GET', '/addresses/customers/{addressId}: PATCH', '/addresses/customers: POST', '/addresses/manufacturers/{addressId}: GET', '/addresses/manufacturers/{addressId}: PATCH', '/addresses/manufacturers: POST', '/addresses/orders/{orderId}: PATCH', '/addresses/{addressId}: …",
+          "file": "campaigns/functional/API/02_checkEndpoints.ts",
+          "line": 675
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check endpoints\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 62,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 6,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-16T14:18:09Z",
+      "completed_at": "2026-12-16T14:25:38Z",
+      "duration_s": 449,
+      "failure_kind": "test",
+      "job_id": 153491610646,
+      "job_url": null,
+      "failing_tests": [
+        {
+          "suite": "API : Check endpoints > Check endpoints",
+          "title": "should check endpoints",
+          "error": "AssertionError: expected [ '/addresses/bulk-delete: DELETE', '/addresses/carts/{cartId}: PATCH', '/addresses/customers/{addressId}: GET', '/addresses/customers/{addressId}: PATCH', '/addresses/customers: POST', '/addresses/manufacturers/{addressId}: GET', '/addresses/manufacturers/{addressId}: PATCH', '/addresses/manufacturers: POST', '/addresses/orders/{orderId}: PATCH', '/addresses/{addressId}: …",
+          "file": "campaigns/functional/API/02_checkEndpoints.ts",
+          "line": 675
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check endpoints\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 62,
+        "failing": 2,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 7,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-16T15:13:44Z",
+      "completed_at": "2026-12-16T15:26:32Z",
+      "duration_s": 768,
+      "failure_kind": "test",
+      "job_id": 153534364878,
+      "job_url": null,
+      "failing_tests": [
+        {
+          "suite": "API : Check endpoints > Check endpoints",
+          "title": "should check endpoints",
+          "error": "AssertionError: expected [ '/addresses/bulk-delete: DELETE', '/addresses/carts/{cartId}: PATCH', '/addresses/customers/{addressId}: GET', '/addresses/customers/{addressId}: PATCH', '/addresses/customers: POST', '/addresses/manufacturers/{addressId}: GET', '/addresses/manufacturers/{addressId}: PATCH', '/addresses/manufacturers: POST', '/addresses/orders/{orderId}: PATCH', '/addresses/{addressId}: …",
+          "file": "campaigns/functional/API/02_checkEndpoints.ts",
+          "line": 675
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should check endpoints\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 62,
+        "failing": 2,
+        "pending": 0
+      }
+    }
+  ]
+}
