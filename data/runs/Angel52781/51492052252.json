@@ -1,0 +1,39 @@
+{
+  "repo": "Angel52781/PrestaShop",
+  "owner": "Angel52781",
+  "run_id": 51492052252,
+  "run_number": 3,
+  "run_attempt": 1,
+  "workflow": "ui_tests.yml",
+  "status": "completed",
+  "conclusion": "success",
+  "created_at": "2026-12-24T02:30:34Z",
+  "updated_at": "2026-12-24T03:22:06Z",
+  "html_url": "https://github.com/Angel52781/PrestaShop/actions/runs/51492052252",
+  "is_security": false,
+  "aborted": false,
+  "final": true,
+  "pr_number": null,
+  "db": "mariadb",
+  "branch_key": "9.2.x",
+  "branch_key_source": "resolved-log",
+  "base_branch": null,
+  "ps_version": "9.2.3",
+  "event": "workflow_dispatch",
+  "raw_job_rows": 3,
+  "executions": [
+    {
+      "campaign": "functional:BO:catalog:07-08",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-24T02:31:31Z",
+      "completed_at": "2026-12-24T03:21:56Z",
+      "duration_s": 3025,
+      "failure_kind": "none",
+      "job_id": 159130431004,
+      "job_url": "https://github.com/Angel52781/PrestaShop/actions/runs/51492052252/job/159130431004"
+    }
+  ]
+}
