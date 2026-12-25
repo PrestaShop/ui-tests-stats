@@ -1,0 +1,39 @@
+{
+  "repo": "NicoVmax/PrestaShop",
+  "owner": "NicoVmax",
+  "run_id": 51633001152,
+  "run_number": 20,
+  "run_attempt": 1,
+  "workflow": "ui_tests.yml",
+  "status": "completed",
+  "conclusion": "success",
+  "created_at": "2026-12-24T17:18:41Z",
+  "updated_at": "2026-12-24T17:32:25Z",
+  "html_url": "https://github.com/NicoVmax/PrestaShop/actions/runs/51633001152",
+  "is_security": false,
+  "aborted": false,
+  "final": true,
+  "pr_number": null,
+  "db": "mariadb",
+  "branch_key": "9.2.x",
+  "branch_key_source": "resolved-log",
+  "base_branch": null,
+  "ps_version": "9.2.3",
+  "event": "workflow_dispatch",
+  "raw_job_rows": 3,
+  "executions": [
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-24T17:19:39Z",
+      "completed_at": "2026-12-24T17:32:16Z",
+      "duration_s": 757,
+      "failure_kind": "none",
+      "job_id": 159597160845,
+      "job_url": "https://github.com/NicoVmax/PrestaShop/actions/runs/51633001152/job/159597160845"
+    }
+  ]
+}
