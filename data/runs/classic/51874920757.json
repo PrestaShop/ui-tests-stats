@@ -1,0 +1,2065 @@
+{
+  "repo": "classic/ui-tests",
+  "owner": "classic",
+  "run_id": 51874920757,
+  "run_number": 589,
+  "run_attempt": 2,
+  "workflow": "ui-tests.yml",
+  "status": "completed",
+  "conclusion": "success",
+  "created_at": "2026-12-26T01:04:27Z",
+  "updated_at": "2026-12-26T03:35:03Z",
+  "html_url": "",
+  "is_security": false,
+  "aborted": false,
+  "final": true,
+  "pr_number": null,
+  "db": "mysql",
+  "branch_key": "9.3.x",
+  "branch_key_source": "resolved-log",
+  "base_branch": "develop",
+  "ps_version": "9.3.0",
+  "edition": "classic",
+  "event": "schedule",
+  "raw_job_rows": 100,
+  "executions": [
+    {
+      "campaign": "audit",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-26T01:12:59Z",
+      "completed_at": "2026-12-26T01:31:31Z",
+      "duration_s": 1112,
+      "failure_kind": "none",
+      "job_id": 160383543771,
+      "job_url": null
+    },
+    {
+      "campaign": "cldr",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-26T01:13:00Z",
+      "completed_at": "2026-12-26T01:21:58Z",
+      "duration_s": 538,
+      "failure_kind": "none",
+      "job_id": 160383543748,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-26T01:12:59Z",
+      "completed_at": "2026-12-26T02:17:15Z",
+      "duration_s": 3856,
+      "failure_kind": "test",
+      "job_id": 160383543736,
+      "job_url": null,
+      "failing_tests": [
+        {
+          "suite": "API : GET /admin-api/discounts/types > BackOffice : Expected data",
+          "title": "should login in BO",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        }
+      ],
+      "test_counts": {
+        "passing": 1672,
+        "failing": 1,
+        "pending": 7
+      }
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:01-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-26T01:13:00Z",
+      "completed_at": "2026-12-26T01:31:32Z",
+      "duration_s": 1112,
+      "failure_kind": "none",
+      "job_id": 160383543829,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:07-10",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-26T01:13:00Z",
+      "completed_at": "2026-12-26T01:35:59Z",
+      "duration_s": 1379,
+      "failure_kind": "none",
+      "job_id": 160383543775,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:11-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-26T01:13:00Z",
+      "completed_at": "2026-12-26T01:18:15Z",
+      "duration_s": 315,
+      "failure_kind": "none",
+      "job_id": 160383543809,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:catalog:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-26T01:13:00Z",
+      "completed_at": "2026-12-26T01:42:42Z",
+      "duration_s": 1782,
+      "failure_kind": "none",
+      "job_id": 160383543792,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:catalog:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-26T01:13:00Z",
+      "completed_at": "2026-12-26T01:37:05Z",
+      "duration_s": 1445,
+      "failure_kind": "none",
+      "job_id": 160383543737,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:catalog:05-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-26T01:12:59Z",
+      "completed_at": "2026-12-26T01:23:51Z",
+      "duration_s": 652,
+      "failure_kind": "none",
+      "job_id": 160383543871,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:catalog:07-08",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-26T01:12:59Z",
+      "completed_at": "2026-12-26T02:08:06Z",
+      "duration_s": 3307,
+      "failure_kind": "none",
+      "job_id": 160383543777,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:community",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-26T01:13:10Z",
+      "completed_at": "2026-12-26T01:17:26Z",
+      "duration_s": 256,
+      "failure_kind": "test",
+      "job_id": 160383543926,
+      "job_url": null,
+      "failing_tests": [
+        {
+          "suite": "BO - Wall of Fame : How to contribute",
+          "title": "should check that the 'How to contribute' section is visible",
+          "error": "The 'How to contribute' section is visible",
+          "file": "campaigns/functional/BO/16_wallOfFame/05_howToContribute.ts",
+          "line": 52
+        }
+      ],
+      "test_counts": {
+        "passing": 45,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-26T01:13:00Z",
+      "completed_at": "2026-12-26T01:25:19Z",
+      "duration_s": 739,
+      "failure_kind": "none",
+      "job_id": 160383543781,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:customer:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-26T01:12:59Z",
+      "completed_at": "2026-12-26T02:08:03Z",
+      "duration_s": 3304,
+      "failure_kind": "test",
+      "job_id": 160383543828,
+      "job_url": null,
+      "failing_tests": [
+        {
+          "suite": "BO - Customers - Customers : Filter and quick edit > Filter customers table",
+          "title": "should filter by registration 'Date from' and 'Date to'",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Filter and quick edit > Filter customers table",
+          "title": "should reset all filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Filter and quick edit > Quick edit customers",
+          "title": "should filter by email 'pub@prestashop.com'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/01_filterAndQuickEditCustomers.ts",
+          "line": 218
+        },
+        {
+          "suite": "BO - Customers - Customers : Filter and quick edit > Quick edit customers > Quick edit customer status",
+          "title": "should disable customer status",
+          "error": "locator.getAttribute: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/01_filterAndQuickEditCustomers.ts",
+          "line": 237
+        },
+        {
+          "suite": "BO - Customers - Customers : Filter and quick edit > Quick edit customers > Quick edit customer status",
+          "title": "should enable customer status",
+          "error": "locator.getAttribute: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/01_filterAndQuickEditCustomers.ts",
+          "line": 237
+        },
+        {
+          "suite": "BO - Customers - Customers : Filter and quick edit > Quick edit customers > Quick edit newsletter status",
+          "title": "should enable customer newsletter status",
+          "error": "locator.getAttribute: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/01_filterAndQuickEditCustomers.ts",
+          "line": 257
+        },
+        {
+          "suite": "BO - Customers - Customers : Filter and quick edit > Quick edit customers > Quick edit newsletter status",
+          "title": "should disable customer newsletter status",
+          "error": "locator.getAttribute: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/01_filterAndQuickEditCustomers.ts",
+          "line": 257
+        },
+        {
+          "suite": "BO - Customers - Customers : Filter and quick edit > Quick edit customers > Quick edit partner offers status",
+          "title": "should enable customer partner offers status",
+          "error": "locator.getAttribute: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/01_filterAndQuickEditCustomers.ts",
+          "line": 277
+        },
+        {
+          "suite": "BO - Customers - Customers : Filter and quick edit > Quick edit customers > Quick edit partner offers status",
+          "title": "should disable customer partner offers status",
+          "error": "locator.getAttribute: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/01_filterAndQuickEditCustomers.ts",
+          "line": 277
+        },
+        {
+          "suite": "BO - Customers - Customers : Filter and quick edit > Quick edit customers",
+          "title": "\"after all\" hook for \"should filter by email 'pub@prestashop.com'\"",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : CRUD Customer in BO",
+          "title": "should go to 'Customers > Customers' page",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : CRUD Customer in BO",
+          "title": "should reset all filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : CRUD Customer in BO > Create customer in BO and check sign in in FO",
+          "title": "should go to add new customer page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/02_CRUDCustomer.ts",
+          "line": 78
+        },
+        {
+          "suite": "BO - Customers - Customers : CRUD Customer in BO > Create customer in BO and check sign in in FO",
+          "title": "should create customer and check result",
+          "error": "locator.isChecked: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/02_CRUDCustomer.ts",
+          "line": 87
+        },
+        {
+          "suite": "BO - Customers - Customers : CRUD Customer in BO > Check sign in in FO by new customer",
+          "title": "should view my shop",
+          "error": "page.waitForEvent: Timeout 30000ms exceeded while waiting for event \"popup\"",
+          "file": "campaigns/functional/BO/04_customers/01_customers/02_CRUDCustomer.ts",
+          "line": 101
+        },
+        {
+          "suite": "BO - Customers - Customers : CRUD Customer in BO > Check sign in in FO by new customer",
+          "title": "should sign in by new customer",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : CRUD Customer in BO > Check sign in in FO by new customer",
+          "title": "should logout",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/02_CRUDCustomer.ts",
+          "line": 123
+        },
+        {
+          "suite": "BO - Customers - Customers : CRUD Customer in BO > Check sign in in FO by new customer",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'title')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/02_CRUDCustomer.ts",
+          "line": 135
+        },
+        {
+          "suite": "BO - Customers - Customers : CRUD Customer in BO > View created customer",
+          "title": "should filter list by email 'Vladimir_Green84@prestashop.com'",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/02_CRUDCustomer.ts",
+          "line": 146
+        },
+        {
+          "suite": "BO - Customers - Customers : CRUD Customer in BO > View created customer",
+          "title": "should click on view customer",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/02_CRUDCustomer.ts",
+          "line": 155
+        },
+        {
+          "suite": "BO - Customers - Customers : CRUD Customer in BO > View created customer",
+          "title": "should check customer personal information",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/02_CRUDCustomer.ts",
+          "line": 164
+        },
+        {
+          "suite": "BO - Customers - Customers : CRUD Customer in BO > Update customer in BO",
+          "title": "should go to 'Customers > Customers' page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : CRUD Customer in BO > Update customer in BO",
+          "title": "should filter list by email 'Vladimir_Green84@prestashop.com'",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/02_CRUDCustomer.ts",
+          "line": 196
+        },
+        {
+          "suite": "BO - Customers - Customers : CRUD Customer in BO > Update customer in BO",
+          "title": "should go to edit customer page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/02_CRUDCustomer.ts",
+          "line": 205
+        },
+        {
+          "suite": "BO - Customers - Customers : CRUD Customer in BO > Update customer in BO",
+          "title": "should update customer",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/02_CRUDCustomer.ts",
+          "line": 214
+        },
+        {
+          "suite": "BO - Customers - Customers : CRUD Customer in BO > Check sign in in FO by disabled customer",
+          "title": "should view my shop",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForEvent')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/02_CRUDCustomer.ts",
+          "line": 228
+        },
+        {
+          "suite": "BO - Customers - Customers : CRUD Customer in BO > Check sign in in FO by disabled customer",
+          "title": "should check sign in by edited account",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/02_CRUDCustomer.ts",
+          "line": 240
+        },
+        {
+          "suite": "BO - Customers - Customers : CRUD Customer in BO > Check sign in in FO by disabled customer",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'close')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/02_CRUDCustomer.ts",
+          "line": 254
+        },
+        {
+          "suite": "BO - Customers - Customers : CRUD Customer in BO > View updated customer",
+          "title": "should filter list by email 'Waino.Walker@prestashop.com'",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/02_CRUDCustomer.ts",
+          "line": 267
+        },
+        {
+          "suite": "BO - Customers - Customers : CRUD Customer in BO > View updated customer",
+          "title": "should click on view customer",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/02_CRUDCustomer.ts",
+          "line": 276
+        },
+        {
+          "suite": "BO - Customers - Customers : CRUD Customer in BO > View updated customer",
+          "title": "should check customer personal information",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/02_CRUDCustomer.ts",
+          "line": 285
+        },
+        {
+          "suite": "BO - Customers - Customers : CRUD Customer in BO > Delete customer",
+          "title": "should go to 'Customers > Customers' page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : CRUD Customer in BO > Delete customer",
+          "title": "should filter list by email 'Waino.Walker@prestashop.com'",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/02_CRUDCustomer.ts",
+          "line": 317
+        },
+        {
+          "suite": "BO - Customers - Customers : CRUD Customer in BO > Delete customer",
+          "title": "should delete customer",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/02_CRUDCustomer.ts",
+          "line": 326
+        },
+        {
+          "suite": "BO - Customers - Customers : CRUD Customer in BO > Delete customer",
+          "title": "should reset all filters",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForTimeout')",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Customers bulk actions",
+          "title": "should go to 'Customers > Customers' page",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Customers bulk actions",
+          "title": "should reset all filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Customers bulk actions > Create 2 customers in BO",
+          "title": "should go to add new customer page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/03_customersBulkActions.ts",
+          "line": 81
+        },
+        {
+          "suite": "BO - Customers - Customers : Customers bulk actions > Create 2 customers in BO",
+          "title": "should create customer n°1 and check result",
+          "error": "locator.isChecked: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/03_customersBulkActions.ts",
+          "line": 90
+        },
+        {
+          "suite": "BO - Customers - Customers : Customers bulk actions > Create 2 customers in BO",
+          "title": "should go to add new customer page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/03_customersBulkActions.ts",
+          "line": 81
+        },
+        {
+          "suite": "BO - Customers - Customers : Customers bulk actions > Create 2 customers in BO",
+          "title": "should create customer n°2 and check result",
+          "error": "locator.isChecked: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/03_customersBulkActions.ts",
+          "line": 90
+        },
+        {
+          "suite": "BO - Customers - Customers : Customers bulk actions > Enable/Disable customers by bulk actions",
+          "title": "should filter list by firstName",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/03_customersBulkActions.ts",
+          "line": 104
+        },
+        {
+          "suite": "BO - Customers - Customers : Customers bulk actions > Enable/Disable customers by bulk actions",
+          "title": "should disable customers with bulk actions and check result",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/03_customersBulkActions.ts",
+          "line": 117
+        },
+        {
+          "suite": "BO - Customers - Customers : Customers bulk actions > Enable/Disable customers by bulk actions",
+          "title": "should enable customers with bulk actions and check result",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/03_customersBulkActions.ts",
+          "line": 117
+        },
+        {
+          "suite": "BO - Customers - Customers : Customers bulk actions > Delete customers by bulk actions",
+          "title": "should filter list by firstName",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/03_customersBulkActions.ts",
+          "line": 136
+        },
+        {
+          "suite": "BO - Customers - Customers : Customers bulk actions > Delete customers by bulk actions",
+          "title": "should delete customers",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/03_customersBulkActions.ts",
+          "line": 145
+        },
+        {
+          "suite": "BO - Customers - Customers : Customers bulk actions > Delete customers by bulk actions",
+          "title": "should reset all filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Pagination and sort customers table > Go to 'Customers > Customers' page",
+          "title": "should go to 'Customers > Customers' page",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Pagination and sort customers table > Go to 'Customers > Customers' page",
+          "title": "should reset all filters and get number of customers in BO",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Pagination and sort customers table > Pagination next and previous",
+          "title": "should change the items number to 10 per page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/04_paginationAndSortCustomers.ts",
+          "line": 96
+        },
+        {
+          "suite": "BO - Customers - Customers : Pagination and sort customers table > Pagination next and previous",
+          "title": "should click on next",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/04_paginationAndSortCustomers.ts",
+          "line": 103
+        },
+        {
+          "suite": "BO - Customers - Customers : Pagination and sort customers table > Pagination next and previous",
+          "title": "should click on previous",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/04_paginationAndSortCustomers.ts",
+          "line": 110
+        },
+        {
+          "suite": "BO - Customers - Customers : Pagination and sort customers table > Pagination next and previous",
+          "title": "should change the items number to 50 per page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/04_paginationAndSortCustomers.ts",
+          "line": 117
+        },
+        {
+          "suite": "BO - Customers - Customers : Pagination and sort customers table > Sort customers table",
+          "title": "should sort by 'id_customer' 'desc' and check result",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Pagination and sort customers table > Sort customers table",
+          "title": "should sort by 'social_title' 'asc' and check result",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Pagination and sort customers table > Sort customers table",
+          "title": "should sort by 'social_title' 'desc' and check result",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Pagination and sort customers table > Sort customers table",
+          "title": "should sort by 'firstname' 'asc' and check result",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Pagination and sort customers table > Sort customers table",
+          "title": "should sort by 'firstname' 'desc' and check result",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Pagination and sort customers table > Sort customers table",
+          "title": "should sort by 'lastname' 'asc' and check result",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Pagination and sort customers table > Sort customers table",
+          "title": "should sort by 'lastname' 'desc' and check result",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Pagination and sort customers table > Sort customers table",
+          "title": "should sort by 'email' 'asc' and check result",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Pagination and sort customers table > Sort customers table",
+          "title": "should sort by 'email' 'desc' and check result",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Pagination and sort customers table > Sort customers table",
+          "title": "should sort by 'total_spent' 'asc' and check result",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Pagination and sort customers table > Sort customers table",
+          "title": "should sort by 'total_spent' 'desc' and check result",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Pagination and sort customers table > Sort customers table",
+          "title": "should sort by 'active' 'asc' and check result",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Pagination and sort customers table > Sort customers table",
+          "title": "should sort by 'active' 'desc' and check result",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Pagination and sort customers table > Sort customers table",
+          "title": "should sort by 'newsletter' 'asc' and check result",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Pagination and sort customers table > Sort customers table",
+          "title": "should sort by 'newsletter' 'desc' and check result",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Pagination and sort customers table > Sort customers table",
+          "title": "should sort by 'optin' 'asc' and check result",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Pagination and sort customers table > Sort customers table",
+          "title": "should sort by 'optin' 'desc' and check result",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Pagination and sort customers table > Sort customers table",
+          "title": "should sort by 'date_add' 'asc' and check result",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Pagination and sort customers table > Sort customers table",
+          "title": "should sort by 'date_add' 'desc' and check result",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Pagination and sort customers table > Sort customers table",
+          "title": "should sort by 'connect' 'asc' and check result",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Pagination and sort customers table > Sort customers table",
+          "title": "should sort by 'connect' 'desc' and check result",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Pagination and sort customers table > Sort customers table",
+          "title": "should sort by 'id_customer' 'asc' and check result",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Pagination and sort customers table > POST-TEST: Delete customers by bulk actions",
+          "title": "should go 'Customers > Customers' page",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Pagination and sort customers table > POST-TEST: Delete customers by bulk actions",
+          "title": "should reset all filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Pagination and sort customers table > POST-TEST: Delete customers by bulk actions",
+          "title": "should filter list by 'email'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Pagination and sort customers table > POST-TEST: Delete customers by bulk actions",
+          "title": "should delete customers with Bulk Actions and check result",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Pagination and sort customers table > POST-TEST: Delete customers by bulk actions",
+          "title": "should reset all filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Set required fields",
+          "title": "should go to 'Customers > Customers' page",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Set required fields",
+          "title": "should select 'Partner offers' as required fields",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Set required fields",
+          "title": "should view my shop",
+          "error": "page.waitForEvent: Timeout 30000ms exceeded while waiting for event \"popup\"",
+          "file": "campaigns/functional/BO/04_customers/01_customers/05_setRequiredFields.ts",
+          "line": 70
+        },
+        {
+          "suite": "BO - Customers - Customers : Set required fields",
+          "title": "should go to create account FO and check 'Receive offers from our partners' checkbox",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Set required fields",
+          "title": "should check 'Receive offers from our partners' checkbox",
+          "error": "AssertionError: expected false to equal true",
+          "file": "campaigns/functional/BO/04_customers/01_customers/05_setRequiredFields.ts",
+          "line": 94
+        },
+        {
+          "suite": "BO - Customers - Customers : Set required fields",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'title')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/05_setRequiredFields.ts",
+          "line": 103
+        },
+        {
+          "suite": "BO - Customers - Customers : Set required fields",
+          "title": "should unselect 'Partner offers' as required fields",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Set required fields",
+          "title": "should view my shop",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForEvent')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/05_setRequiredFields.ts",
+          "line": 70
+        },
+        {
+          "suite": "BO - Customers - Customers : Set required fields",
+          "title": "should go to create account FO and check 'Receive offers from our partners' checkbox",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/05_setRequiredFields.ts",
+          "line": 82
+        },
+        {
+          "suite": "BO - Customers - Customers : Set required fields",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'close')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/05_setRequiredFields.ts",
+          "line": 101
+        },
+        {
+          "suite": "BO - Customers - Customers : Export customers",
+          "title": "should go to 'Customers > Customers' page",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Export customers",
+          "title": "should reset all filters and get number of customers in BO",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Export customers",
+          "title": "should export customers to a csv file",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/06_exportCustomers.ts",
+          "line": 71
+        },
+        {
+          "suite": "BO - Customers - Customers : Export customers",
+          "title": "should check existence of customers data in csv file",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Help card on customers page",
+          "title": "should go to 'Customers > Customers' page",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Help card on customers page",
+          "title": "should open the help side bar and check the document language",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Help card on customers page",
+          "title": "should close the help side bar",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer",
+          "title": "should go to 'Customers > Customers' page",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer",
+          "title": "should reset all filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > Create customer in BO",
+          "title": "should go to add new customer page",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 115
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > Create customer in BO",
+          "title": "should create customer and check result",
+          "error": "locator.isChecked: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 124
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > View customer created",
+          "title": "should filter list by email 'Beatrice.Nolan@prestashop.com'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 138
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > View customer created",
+          "title": "should click on view customer",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 152
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > View customer created",
+          "title": "should check personal information title",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 161
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > View customer created",
+          "title": "should check customer personal information",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 170
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > View customer created",
+          "title": "should check Orders number",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 190
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > View customer created",
+          "title": "should check Carts number",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 190
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > View customer created",
+          "title": "should check Messages number",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 190
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > View customer created",
+          "title": "should check Vouchers number",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 190
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > View customer created",
+          "title": "should check Groups number",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 190
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > Create order in FO",
+          "title": "should view my shop",
+          "error": "page.waitForEvent: Timeout 30000ms exceeded while waiting for event \"popup\"",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 202
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > Create order in FO",
+          "title": "should add the first product to the cart",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 214
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > Create order in FO",
+          "title": "should proceed to checkout",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 226
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > Create order in FO",
+          "title": "should login and go to address step",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 235
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > Create order in FO",
+          "title": "should create address then continue to delivery step",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > Create order in FO",
+          "title": "should add a comment then continue to payment step",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 251
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > Create order in FO",
+          "title": "should choose the payment method and confirm the order",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > Create order in FO",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'title')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 274
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > View customer after creating the order",
+          "title": "should go to 'Customers > Customers' page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > View customer after creating the order",
+          "title": "should filter list by email 'Beatrice.Nolan@prestashop.com'",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 298
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > View customer after creating the order",
+          "title": "should click on view customer",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 307
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > View customer after creating the order",
+          "title": "should check personal information title",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 316
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > View customer after creating the order",
+          "title": "should check customer personal information",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 325
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > View customer after creating the order",
+          "title": "should check Orders number",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 350
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > View customer after creating the order",
+          "title": "should check Carts number",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 350
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > View customer after creating the order",
+          "title": "should check Purchased products number",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 350
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > View customer after creating the order",
+          "title": "should check Messages number",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 350
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > View customer after creating the order",
+          "title": "should check Vouchers number",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 350
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > View customer after creating the order",
+          "title": "should check Last emails number",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 350
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > View customer after creating the order",
+          "title": "should check Last connections number",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 350
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > View customer after creating the order",
+          "title": "should check Groups number",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 350
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > View customer after creating the order",
+          "title": "should check orders",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 358
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > View customer after creating the order",
+          "title": "should check carts",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 368
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > View customer after creating the order",
+          "title": "should check purchased products",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 376
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > View customer after creating the order",
+          "title": "should check address",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 383
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > View customer after creating the order",
+          "title": "should check messages",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 394
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > View customer after creating the order",
+          "title": "should check last connections",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 403
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > View customer after creating the order",
+          "title": "should check groups",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 410
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > View customer after creating the order",
+          "title": "should add a private note",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 417
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > Edit customer then view it and check information",
+          "title": "should go to edit customer page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 427
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > Edit customer then view it and check information",
+          "title": "should edit customer information",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 436
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > Edit customer then view it and check information",
+          "title": "should check personal information title",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 443
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > Edit customer then view it and check information",
+          "title": "should check customer personal information",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 452
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > Edit customer then view it and check information",
+          "title": "should check groups",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 465
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > Edit order then view customer and check information",
+          "title": "should go to view order page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 475
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > Edit order then view customer and check information",
+          "title": "should modify order status",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 484
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > Edit order then view customer and check information",
+          "title": "should go to 'Customers > Customers' page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > Edit order then view customer and check information",
+          "title": "should filter list by email 'Mellie_Pollich42@prestashop.com'",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 505
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > Edit order then view customer and check information",
+          "title": "should click on view customer",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 514
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > Edit order then view customer and check information",
+          "title": "should check order status",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 523
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > Edit order then view customer and check information",
+          "title": "should check purchased products number",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 533
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > Edit order then view customer and check information",
+          "title": "should check purchased products",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 540
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > Edit address then view customer and check address",
+          "title": "should go to edit address page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'url')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 551
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > Edit address then view customer and check address",
+          "title": "should modify the address",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > Edit address then view customer and check address",
+          "title": "should check the edited address",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 567
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > View cart page",
+          "title": "should go to view cart page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 581
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > Delete customer",
+          "title": "should go to 'Customers > Customers' page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > Delete customer",
+          "title": "should filter list by email 'Mellie_Pollich42@prestashop.com'",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 609
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > Delete customer",
+          "title": "should delete customer",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "campaigns/functional/BO/04_customers/01_customers/08_viewCustomer.ts",
+          "line": 618
+        },
+        {
+          "suite": "BO - Customers - Customers : View information about customer > Delete customer",
+          "title": "should reset all filters",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForTimeout')",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Check customer subscription to newsletter from BO",
+          "title": "should go to 'Customers > Customers' page",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Check customer subscription to newsletter from BO",
+          "title": "should reset all filters and get number of customers in BO",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Check customer subscription to newsletter from BO",
+          "title": "should filter by email 'pub@prestashop.com'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/09_subscribeToNewsletter.ts",
+          "line": 70
+        },
+        {
+          "suite": "BO - Customers - Customers : Check customer subscription to newsletter from BO",
+          "title": "should disable newsletters",
+          "error": "locator.getAttribute: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/09_subscribeToNewsletter.ts",
+          "line": 83
+        },
+        {
+          "suite": "BO - Customers - Customers : Check customer subscription to newsletter from BO",
+          "title": "should go to 'Modules > Module Manager' page",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Check customer subscription to newsletter from BO",
+          "title": "should go to 'Newsletter subscription' module",
+          "error": "locator.fill: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Customers - Customers : Check customer subscription to newsletter from BO",
+          "title": "should go to 'Customers > Customers' page",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Check customer subscription to newsletter from BO",
+          "title": "should enable newsletters",
+          "error": "locator.getAttribute: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/09_subscribeToNewsletter.ts",
+          "line": 83
+        },
+        {
+          "suite": "BO - Customers - Customers : Check customer subscription to newsletter from BO",
+          "title": "should go to 'Modules > Module Manager' page",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Check customer subscription to newsletter from BO",
+          "title": "should go to 'Newsletter subscription' module",
+          "error": "locator.fill: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Customers - Customers : Check customer subscription to newsletter from BO",
+          "title": "should check customer registration to newsletter",
+          "error": "AssertionError: expected [] to include 'pub@prestashop.com'",
+          "file": "campaigns/functional/BO/04_customers/01_customers/09_subscribeToNewsletter.ts",
+          "line": 120
+        },
+        {
+          "suite": "BO - Customers - Customers : Check customer subscription to newsletter from BO",
+          "title": "should go to 'Customers > Customers' page",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Check customer subscription to newsletter from BO",
+          "title": "should reset all filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : View/edit voucher > View voucher",
+          "title": "should go to 'Customers > Customers' page",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : View/edit voucher > View voucher",
+          "title": "should filter list by email 'pub@prestashop.com'",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/10_viewEditVoucher.ts",
+          "line": 91
+        },
+        {
+          "suite": "BO - Customers - Customers : View/edit voucher > View voucher",
+          "title": "should click on view customer",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/10_viewEditVoucher.ts",
+          "line": 100
+        },
+        {
+          "suite": "BO - Customers - Customers : View/edit voucher > View voucher",
+          "title": "should check vouchers number",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/10_viewEditVoucher.ts",
+          "line": 109
+        },
+        {
+          "suite": "BO - Customers - Customers : View/edit voucher > View voucher",
+          "title": "should check vouchers table",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/10_viewEditVoucher.ts",
+          "line": 116
+        },
+        {
+          "suite": "BO - Customers - Customers : View/edit voucher > Edit voucher",
+          "title": "should click on edit voucher button",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/10_viewEditVoucher.ts",
+          "line": 125
+        },
+        {
+          "suite": "BO - Customers - Customers : View/edit voucher > Edit voucher",
+          "title": "should update the created cart rule",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/10_viewEditVoucher.ts",
+          "line": 134
+        },
+        {
+          "suite": "BO - Customers - Customers : View/edit voucher > Edit voucher",
+          "title": "should delete the created voucher",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/10_viewEditVoucher.ts",
+          "line": 143
+        },
+        {
+          "suite": "BO - Customers - Customers : View/edit voucher > Edit voucher",
+          "title": "should go to Customers page",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : View/edit voucher > Edit voucher",
+          "title": "should reset all filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Transform guest to customer account > Transform a guest to customer account",
+          "title": "should go to 'Customers > Customers' page",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Transform guest to customer account > Transform a guest to customer account",
+          "title": "should reset all filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Transform guest to customer account > Transform a guest to customer account",
+          "title": "should filter customers group by guest",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/11_transformGuestToCustomer.ts",
+          "line": 117
+        },
+        {
+          "suite": "BO - Customers - Customers : Transform guest to customer account > Transform a guest to customer account",
+          "title": "should go to view customer page",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/11_transformGuestToCustomer.ts",
+          "line": 126
+        },
+        {
+          "suite": "BO - Customers - Customers : Transform guest to customer account > Transform a guest to customer account",
+          "title": "should click on transform to customer account",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/11_transformGuestToCustomer.ts",
+          "line": 135
+        },
+        {
+          "suite": "BO - Customers - Customers : Transform guest to customer account > Transform a guest to customer account",
+          "title": "should check if the mail is in mailbox and check the subject",
+          "error": "AssertionError: expected '[PrestaShop] Order confirmation' to include '[PrestaShop] Your guest account was converted to a customer account'",
+          "file": "campaigns/functional/BO/04_customers/01_customers/11_transformGuestToCustomer.ts",
+          "line": 142
+        },
+        {
+          "suite": "BO - Customers - Customers : Transform guest to customer account > Transform a guest to customer account",
+          "title": "should go back to Customers page",
+          "error": "locator.evaluate: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Transform guest to customer account > Transform a guest to customer account",
+          "title": "should check that the customers table is empty",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/04_customers/01_customers/11_transformGuestToCustomer.ts",
+          "line": 164
+        },
+        {
+          "suite": "BO - Customers - Customers : Transform guest to customer account > Transform a guest to customer account",
+          "title": "should reset all filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Transform guest to customer account > POST-TEST: Delete customer",
+          "title": "should go 'Customers > Customers' page",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Transform guest to customer account > POST-TEST: Delete customer",
+          "title": "should reset all filters",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Transform guest to customer account > POST-TEST: Delete customer",
+          "title": "should filter list by customer email",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Transform guest to customer account > POST-TEST: Delete customer",
+          "title": "should delete customer and check result",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customers - Customers : Transform guest to customer account > POST-TEST: Delete customer",
+          "title": "should reset filter and check the number of customers",
+          "error": "locator.textContent: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        }
+      ],
+      "test_counts": {
+        "passing": 59,
+        "failing": 197,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-26T01:12:59Z",
+      "completed_at": "2026-12-26T01:26:18Z",
+      "duration_s": 799,
+      "failure_kind": "none",
+      "job_id": 160383543725,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:dashboard",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-26T01:13:06Z",
+      "completed_at": "2026-12-26T01:18:35Z",
+      "duration_s": 329,
+      "failure_kind": "none",
+      "job_id": 160383543751,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:design",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-26T01:12:59Z",
+      "completed_at": "2026-12-26T01:34:04Z",
+      "duration_s": 1265,
+      "failure_kind": "none",
+      "job_id": 160383543823,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:header",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-26T01:13:00Z",
+      "completed_at": "2026-12-26T01:34:41Z",
+      "duration_s": 1301,
+      "failure_kind": "none",
+      "job_id": 160383543779,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:international:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-26T01:13:00Z",
+      "completed_at": "2026-12-26T01:29:08Z",
+      "duration_s": 968,
+      "failure_kind": "none",
+      "job_id": 160383543861,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:international:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-26T01:13:01Z",
+      "completed_at": "2026-12-26T01:24:29Z",
+      "duration_s": 688,
+      "failure_kind": "none",
+      "job_id": 160383543760,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:international:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-26T01:12:58Z",
+      "completed_at": "2026-12-26T01:22:22Z",
+      "duration_s": 564,
+      "failure_kind": "none",
+      "job_id": 160383543807,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:login",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-26T01:13:01Z",
+      "completed_at": "2026-12-26T01:18:08Z",
+      "duration_s": 307,
+      "failure_kind": "none",
+      "job_id": 160383543891,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:modules",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-26T01:12:59Z",
+      "completed_at": "2026-12-26T01:23:21Z",
+      "duration_s": 622,
+      "failure_kind": "none",
+      "job_id": 160383543797,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:orders:01-create-orders",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-26T01:13:07Z",
+      "completed_at": "2026-12-26T01:31:45Z",
+      "duration_s": 1118,
+      "failure_kind": "none",
+      "job_id": 160383543868,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-26T01:13:00Z",
+      "completed_at": "2026-12-26T01:38:02Z",
+      "duration_s": 1502,
+      "failure_kind": "none",
+      "job_id": 160383543750,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-26T01:13:00Z",
+      "completed_at": "2026-12-26T01:25:42Z",
+      "duration_s": 762,
+      "failure_kind": "none",
+      "job_id": 160383543860,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-26T01:13:04Z",
+      "completed_at": "2026-12-26T01:21:57Z",
+      "duration_s": 533,
+      "failure_kind": "none",
+      "job_id": 160383543922,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-26T01:13:00Z",
+      "completed_at": "2026-12-26T01:33:59Z",
+      "duration_s": 1259,
+      "failure_kind": "none",
+      "job_id": 160383543793,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:payment",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-26T01:13:00Z",
+      "completed_at": "2026-12-26T01:22:15Z",
+      "duration_s": 555,
+      "failure_kind": "none",
+      "job_id": 160383543756,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:shipping",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-26T01:12:59Z",
+      "completed_at": "2026-12-26T01:29:28Z",
+      "duration_s": 989,
+      "failure_kind": "none",
+      "job_id": 160383543773,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-26T01:13:10Z",
+      "completed_at": "2026-12-26T01:29:09Z",
+      "duration_s": 959,
+      "failure_kind": "none",
+      "job_id": 160383543832,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-26T01:13:01Z",
+      "completed_at": "2026-12-26T01:37:36Z",
+      "duration_s": 1475,
+      "failure_kind": "none",
+      "job_id": 160383543783,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:05-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-26T01:13:00Z",
+      "completed_at": "2026-12-26T01:39:11Z",
+      "duration_s": 1571,
+      "failure_kind": "none",
+      "job_id": 160383543806,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-26T01:13:00Z",
+      "completed_at": "2026-12-26T01:53:28Z",
+      "duration_s": 2428,
+      "failure_kind": "none",
+      "job_id": 160383543851,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:FO:classic:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-26T01:12:59Z",
+      "completed_at": "2026-12-26T01:31:51Z",
+      "duration_s": 1132,
+      "failure_kind": "none",
+      "job_id": 160383543870,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:FO:classic:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-26T01:12:59Z",
+      "completed_at": "2026-12-26T02:26:16Z",
+      "duration_s": 4397,
+      "failure_kind": "none",
+      "job_id": 160383543852,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-26T01:13:00Z",
+      "completed_at": "2026-12-26T01:33:23Z",
+      "duration_s": 1223,
+      "failure_kind": "none",
+      "job_id": 160383543796,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:FO:hummingbird:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-26T01:12:59Z",
+      "completed_at": "2026-12-26T01:20:34Z",
+      "duration_s": 455,
+      "failure_kind": "none",
+      "job_id": 160383543895,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:FO:hummingbird:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-26T01:13:13Z",
+      "completed_at": "2026-12-26T01:41:41Z",
+      "duration_s": 1708,
+      "failure_kind": "none",
+      "job_id": 160383543890,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:WS",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-26T01:13:00Z",
+      "completed_at": "2026-12-26T01:26:26Z",
+      "duration_s": 806,
+      "failure_kind": "none",
+      "job_id": 160383543864,
+      "job_url": null
+    },
+    {
+      "campaign": "modules:01-09",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-26T01:12:59Z",
+      "completed_at": "2026-12-26T01:26:43Z",
+      "duration_s": 824,
+      "failure_kind": "none",
+      "job_id": 160383543904,
+      "job_url": null
+    },
+    {
+      "campaign": "modules:10-19",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-26T01:13:00Z",
+      "completed_at": "2026-12-26T01:22:22Z",
+      "duration_s": 562,
+      "failure_kind": "none",
+      "job_id": 160383543839,
+      "job_url": null
+    },
+    {
+      "campaign": "modules:20-29",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-26T01:12:59Z",
+      "completed_at": "2026-12-26T01:42:25Z",
+      "duration_s": 1766,
+      "failure_kind": "none",
+      "job_id": 160383543896,
+      "job_url": null
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-26T01:12:59Z",
+      "completed_at": "2026-12-26T01:24:14Z",
+      "duration_s": 675,
+      "failure_kind": "none",
+      "job_id": 160383543855,
+      "job_url": null
+    },
+    {
+      "campaign": "regression",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-26T01:12:59Z",
+      "completed_at": "2026-12-26T01:18:13Z",
+      "duration_s": 314,
+      "failure_kind": "none",
+      "job_id": 160383543887,
+      "job_url": null
+    },
+    {
+      "campaign": "sanity",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-26T01:12:59Z",
+      "completed_at": "2026-12-26T01:20:33Z",
+      "duration_s": 454,
+      "failure_kind": "none",
+      "job_id": 160383543876,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-26T02:26:42Z",
+      "completed_at": "2026-12-26T03:35:03Z",
+      "duration_s": 4101,
+      "failure_kind": "none",
+      "job_id": 160409275922,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:community",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-26T02:26:41Z",
+      "completed_at": "2026-12-26T02:30:57Z",
+      "duration_s": 256,
+      "failure_kind": "none",
+      "job_id": 160409275892,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:customer:01",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-26T02:26:43Z",
+      "completed_at": "2026-12-26T02:37:57Z",
+      "duration_s": 674,
+      "failure_kind": "none",
+      "job_id": 160409275953,
+      "job_url": null
+    }
+  ]
+}
