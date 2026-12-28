@@ -1,0 +1,1110 @@
+{
+  "repo": "classic/ui-tests",
+  "owner": "classic",
+  "run_id": 52203582090,
+  "run_number": 602,
+  "run_attempt": 4,
+  "workflow": "ui-tests.yml",
+  "status": "completed",
+  "conclusion": "success",
+  "created_at": "2026-12-28T01:37:50Z",
+  "updated_at": "2026-12-28T04:28:00Z",
+  "html_url": "",
+  "is_security": false,
+  "aborted": false,
+  "final": true,
+  "pr_number": null,
+  "db": "mysql",
+  "branch_key": "9.2.x",
+  "branch_key_source": "resolved-log",
+  "base_branch": "9.2.x",
+  "ps_version": "9.2.3",
+  "edition": "classic",
+  "event": "schedule",
+  "raw_job_rows": 200,
+  "executions": [
+    {
+      "campaign": "audit",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-28T01:46:23Z",
+      "completed_at": "2026-12-28T02:04:13Z",
+      "duration_s": 1070,
+      "failure_kind": "none",
+      "job_id": 161434006869,
+      "job_url": null
+    },
+    {
+      "campaign": "cldr",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-28T01:46:25Z",
+      "completed_at": "2026-12-28T01:56:16Z",
+      "duration_s": 591,
+      "failure_kind": "none",
+      "job_id": 161434006941,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:API",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-28T01:46:25Z",
+      "completed_at": "2026-12-28T02:53:54Z",
+      "duration_s": 4049,
+      "failure_kind": "none",
+      "job_id": 161434006963,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:01-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-28T01:46:25Z",
+      "completed_at": "2026-12-28T02:06:02Z",
+      "duration_s": 1177,
+      "failure_kind": "none",
+      "job_id": 161434006987,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:07-10",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-28T01:46:23Z",
+      "completed_at": "2026-12-28T02:05:55Z",
+      "duration_s": 1172,
+      "failure_kind": "none",
+      "job_id": 161434007031,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:advanced-parameters:11-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-28T01:46:24Z",
+      "completed_at": "2026-12-28T01:51:34Z",
+      "duration_s": 310,
+      "failure_kind": "none",
+      "job_id": 161434007032,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:catalog:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-28T01:46:23Z",
+      "completed_at": "2026-12-28T02:11:21Z",
+      "duration_s": 1498,
+      "failure_kind": "test",
+      "job_id": 161434006891,
+      "job_url": null,
+      "failing_tests": [
+        {
+          "suite": "BO - Catalog - Products : Details tab > Check all options in Details tab",
+          "title": "should go to details tab and set References form with a wrong data and check the error message",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > Check all options in Details tab",
+          "title": "should set References form with a good data",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/01_products/14_detailsTab.ts",
+          "line": 189
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > Check all options in Details tab",
+          "title": "should add 2 features",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/01_products/14_detailsTab.ts",
+          "line": 196
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > Check all options in Details tab",
+          "title": "should preview product",
+          "error": "locator.click: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > Check all options in Details tab",
+          "title": "should check the product features list",
+          "error": "page.waitForSelector: Timeout 5000ms exceeded.",
+          "file": "campaigns/functional/BO/03_catalog/01_products/14_detailsTab.ts",
+          "line": 218
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > Check all options in Details tab",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'title')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/14_detailsTab.ts",
+          "line": 230
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > Check all options in Details tab",
+          "title": "should remove 1 feature and add two new features",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/14_detailsTab.ts",
+          "line": 238
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > Check all options in Details tab",
+          "title": "should preview updated product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/14_detailsTab.ts",
+          "line": 275
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > Check all options in Details tab",
+          "title": "should check the updated product features list",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/14_detailsTab.ts",
+          "line": 286
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > Check all options in Details tab",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'close')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/14_detailsTab.ts",
+          "line": 298
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > Check all options in Details tab",
+          "title": "should check the Features link",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/14_detailsTab.ts",
+          "line": 307
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > Check all options in Details tab",
+          "title": "should close the Features pages",
+          "error": "TypeError: Cannot read properties of undefined (reading 'close')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/14_detailsTab.ts",
+          "line": 317
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > Check all options in Details tab",
+          "title": "should add a custom feature value only on French",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/14_detailsTab.ts",
+          "line": 326
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > Check all options in Details tab",
+          "title": "should delete the created features",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/14_detailsTab.ts",
+          "line": 336
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > Check all options in Details tab",
+          "title": "should preview product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/14_detailsTab.ts",
+          "line": 346
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > Check all options in Details tab",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'close')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/14_detailsTab.ts",
+          "line": 365
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > Check all options in Details tab",
+          "title": "should click on 'Manage all files' link",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForEvent')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/14_detailsTab.ts",
+          "line": 374
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > Check all options in Details tab",
+          "title": "should close Files page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'close')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/14_detailsTab.ts",
+          "line": 383
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > Check all options in Details tab",
+          "title": "should search for a not existing file",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/14_detailsTab.ts",
+          "line": 392
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > Check all options in Details tab",
+          "title": "should add new file",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/14_detailsTab.ts",
+          "line": 399
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > Check all options in Details tab",
+          "title": "should delete the file",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/14_detailsTab.ts",
+          "line": 408
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > Check all options in Details tab",
+          "title": "should set the condition in product page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/14_detailsTab.ts",
+          "line": 417
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > Check all options in Details tab",
+          "title": "should preview product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/14_detailsTab.ts",
+          "line": 427
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > Check all options in Details tab",
+          "title": "should check the product condition",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/14_detailsTab.ts",
+          "line": 438
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > Check all options in Details tab",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'close')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/14_detailsTab.ts",
+          "line": 446
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > Check all options in Details tab",
+          "title": "should create 4 customizations",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/14_detailsTab.ts",
+          "line": 455
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > Check all options in Details tab",
+          "title": "should preview product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/14_detailsTab.ts",
+          "line": 465
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > Check all options in Details tab",
+          "title": "should check the customization section",
+          "error": "AssertionError: expected false to equal true",
+          "file": "campaigns/functional/BO/03_catalog/01_products/14_detailsTab.ts",
+          "line": 477
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > Check all options in Details tab",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'close')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/14_detailsTab.ts",
+          "line": 484
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > Check all options in Details tab",
+          "title": "should remove 1 customization and add two new customizations",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/14_detailsTab.ts",
+          "line": 494
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > Check all options in Details tab",
+          "title": "should preview updated product with customizations",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/14_detailsTab.ts",
+          "line": 507
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > Check all options in Details tab",
+          "title": "should check the updated product customizations",
+          "error": "AssertionError: expected false to equal true",
+          "file": "campaigns/functional/BO/03_catalog/01_products/14_detailsTab.ts",
+          "line": 519
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > Check all options in Details tab",
+          "title": "should go back to BO",
+          "error": "TypeError: Cannot read properties of undefined (reading 'close')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/14_detailsTab.ts",
+          "line": 526
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > Check all options in Details tab",
+          "title": "should delete the 5 customizations",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/14_detailsTab.ts",
+          "line": 536
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > POST-TEST: Delete product",
+          "title": "should delete product",
+          "error": "TypeError: Cannot read properties of undefined (reading 'waitForSelector')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/14_detailsTab.ts",
+          "line": 548
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > POST-TEST: Delete file",
+          "title": "should go to 'Catalog > Files' page",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Catalog - Products : Details tab > POST-TEST: Delete file",
+          "title": "should delete files with Bulk Actions",
+          "error": "TypeError: Cannot read properties of undefined (reading 'locator')",
+          "file": "campaigns/functional/BO/03_catalog/01_products/14_detailsTab.ts",
+          "line": 571
+        }
+      ],
+      "test_counts": {
+        "passing": 872,
+        "failing": 37,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:catalog:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-28T01:46:27Z",
+      "completed_at": "2026-12-28T02:08:56Z",
+      "duration_s": 1349,
+      "failure_kind": "none",
+      "job_id": 161434007008,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:catalog:05-06",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-28T01:46:25Z",
+      "completed_at": "2026-12-28T01:57:10Z",
+      "duration_s": 645,
+      "failure_kind": "none",
+      "job_id": 161434007017,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:catalog:07-08",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-28T01:46:35Z",
+      "completed_at": "2026-12-28T02:42:14Z",
+      "duration_s": 3339,
+      "failure_kind": "none",
+      "job_id": 161434006879,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:community",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-28T01:46:25Z",
+      "completed_at": "2026-12-28T01:51:40Z",
+      "duration_s": 315,
+      "failure_kind": "none",
+      "job_id": 161434006972,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-28T01:46:25Z",
+      "completed_at": "2026-12-28T02:00:41Z",
+      "duration_s": 856,
+      "failure_kind": "test",
+      "job_id": 161434006935,
+      "job_url": null,
+      "failing_tests": [
+        {
+          "suite": "BO - Customer Service : Forward message > BO: Forward message to someone else",
+          "title": "should forward the message and check the thread",
+          "error": "AssertionError: expected 'Marc Beier - 12/28/2026 - 02:53 Message forwarded to Elaina Keeling Comment: Forward message' to include 'Message forwarded to someoneelse@prestashop.com'",
+          "file": "campaigns/functional/BO/05_customerService/01_customerService/06_forwardMessage.ts",
+          "line": 302
+        },
+        {
+          "suite": "BO - Customer Service : Forward message > BO: Forward message to someone else",
+          "title": "should check orders and messages timeline",
+          "error": "AssertionError: expected 'Orders and messages timeline 12/28/2026 - 02:53 Message forwarded to Elaina Keeling Comment: Forward message 12/28/2026 - 02:53 Message to: Product: Hummingbird printed t-shirt I want to exchange my product 12/28/2026 - 02:53 Order #6 Status: Awaiting bank wire payment See more' to include 'Message forwarded to someoneelse@prestashop.com'",
+          "file": "campaigns/functional/BO/05_customerService/01_customerService/06_forwardMessage.ts",
+          "line": 311
+        },
+        {
+          "suite": "BO - Customer Service : Forward message > BO : Delete the message",
+          "title": "should go to 'Customer Service > Customer Service' page",
+          "error": "page.waitForURL: Timeout 120000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customer Service : Forward message > BO : Delete the message",
+          "title": "should delete the message",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/05_customerService/01_customerService/06_forwardMessage.ts",
+          "line": 339
+        }
+      ],
+      "test_counts": {
+        "passing": 325,
+        "failing": 4,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-28T01:46:24Z",
+      "completed_at": "2026-12-28T01:58:20Z",
+      "duration_s": 716,
+      "failure_kind": "none",
+      "job_id": 161434006922,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:customer:02-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-28T01:46:24Z",
+      "completed_at": "2026-12-28T02:00:36Z",
+      "duration_s": 852,
+      "failure_kind": "none",
+      "job_id": 161434006974,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:dashboard",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-28T01:46:24Z",
+      "completed_at": "2026-12-28T01:52:33Z",
+      "duration_s": 369,
+      "failure_kind": "none",
+      "job_id": 161434006887,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:design",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-28T01:46:24Z",
+      "completed_at": "2026-12-28T02:10:39Z",
+      "duration_s": 1455,
+      "failure_kind": "none",
+      "job_id": 161434006933,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:header",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-28T01:46:25Z",
+      "completed_at": "2026-12-28T02:08:39Z",
+      "duration_s": 1334,
+      "failure_kind": "none",
+      "job_id": 161434007087,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:international:01",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-28T01:46:24Z",
+      "completed_at": "2026-12-28T02:00:26Z",
+      "duration_s": 842,
+      "failure_kind": "none",
+      "job_id": 161434006951,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:international:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-28T01:46:25Z",
+      "completed_at": "2026-12-28T01:57:35Z",
+      "duration_s": 670,
+      "failure_kind": "none",
+      "job_id": 161434007018,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:international:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-28T01:46:23Z",
+      "completed_at": "2026-12-28T01:56:44Z",
+      "duration_s": 621,
+      "failure_kind": "none",
+      "job_id": 161434006961,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:login",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-28T01:46:23Z",
+      "completed_at": "2026-12-28T01:50:13Z",
+      "duration_s": 230,
+      "failure_kind": "none",
+      "job_id": 161434006950,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:modules",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-28T01:46:25Z",
+      "completed_at": "2026-12-28T01:56:48Z",
+      "duration_s": 623,
+      "failure_kind": "none",
+      "job_id": 161434006983,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:orders:01-create-orders",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-28T01:46:23Z",
+      "completed_at": "2026-12-28T02:03:59Z",
+      "duration_s": 1056,
+      "failure_kind": "none",
+      "job_id": 161434006921,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:orders:01-view-and-edit-order",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-28T01:46:24Z",
+      "completed_at": "2026-12-28T02:09:18Z",
+      "duration_s": 1374,
+      "failure_kind": "none",
+      "job_id": 161434006917,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:orders:01:0-1",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-28T01:46:25Z",
+      "completed_at": "2026-12-28T01:59:10Z",
+      "duration_s": 765,
+      "failure_kind": "none",
+      "job_id": 161434006885,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:orders:02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-28T01:46:24Z",
+      "completed_at": "2026-12-28T01:56:02Z",
+      "duration_s": 578,
+      "failure_kind": "none",
+      "job_id": 161434006929,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:orders:03-05",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-28T01:46:25Z",
+      "completed_at": "2026-12-28T02:07:09Z",
+      "duration_s": 1244,
+      "failure_kind": "none",
+      "job_id": 161434006959,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:payment",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-28T01:46:24Z",
+      "completed_at": "2026-12-28T01:55:48Z",
+      "duration_s": 564,
+      "failure_kind": "none",
+      "job_id": 161434006953,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:shipping",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-28T01:46:24Z",
+      "completed_at": "2026-12-28T02:04:24Z",
+      "duration_s": 1080,
+      "failure_kind": "test",
+      "job_id": 161434007028,
+      "job_url": null,
+      "failing_tests": [
+        {
+          "suite": "BO - Shipping - Carriers : Change carrier position > Change carrier position",
+          "title": "should change first carrier position to 2",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Shipping - Carriers : Change carrier position > Change carrier position",
+          "title": "should go back to FO > Checkout page and check the carriers position",
+          "error": "AssertionError: expected [ 'Click and collect', 'My carrier' ] to deeply equal [ 'My carrier', 'Click and collect' ]",
+          "file": "campaigns/functional/BO/09_shipping/01_carriers/05_changePosition.ts",
+          "line": 178
+        },
+        {
+          "suite": "BO - Shipping - Preferences : Update 'sort carriers by' and 'Order carriers by' > Choose the sort option in BO and check it in FO",
+          "title": "should verify the sort of carriers",
+          "error": "AssertionError: expected [ 'My carrier', 'Click and collect', 'My cheap carrier', 'My light carrier' ] to deeply equal [ 'Click and collect', 'My carrier', 'My cheap carrier', 'My light carrier' ]",
+          "file": "campaigns/functional/BO/09_shipping/02_preferences/02_carrierOptions/02_updateCarriersSortOption.ts",
+          "line": 201
+        },
+        {
+          "suite": "BO - Shipping - Preferences : Update 'sort carriers by' and 'Order carriers by' > Choose the sort option in BO and check it in FO",
+          "title": "should verify the sort of carriers",
+          "error": "AssertionError: expected [ 'My light carrier', 'My cheap carrier', 'Click and collect', 'My carrier' ] to deeply equal [ 'My light carrier', 'My cheap carrier', 'My carrier', 'Click and collect' ]",
+          "file": "campaigns/functional/BO/09_shipping/02_preferences/02_carrierOptions/02_updateCarriersSortOption.ts",
+          "line": 203
+        }
+      ],
+      "test_counts": {
+        "passing": 383,
+        "failing": 4,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:01-02",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-28T01:46:25Z",
+      "completed_at": "2026-12-28T02:05:49Z",
+      "duration_s": 1164,
+      "failure_kind": "none",
+      "job_id": 161434006948,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-28T01:46:30Z",
+      "completed_at": "2026-12-28T02:06:10Z",
+      "duration_s": 1180,
+      "failure_kind": "none",
+      "job_id": 161434006997,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:shop-parameters:05-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-28T01:46:24Z",
+      "completed_at": "2026-12-28T02:11:06Z",
+      "duration_s": 1482,
+      "failure_kind": "none",
+      "job_id": 161434006990,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:FO:classic:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-28T01:46:24Z",
+      "completed_at": "2026-12-28T02:26:59Z",
+      "duration_s": 2435,
+      "failure_kind": "none",
+      "job_id": 161434006979,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:FO:classic:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-28T01:46:32Z",
+      "completed_at": "2026-12-28T02:07:24Z",
+      "duration_s": 1252,
+      "failure_kind": "none",
+      "job_id": 161434006988,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:FO:classic:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-28T01:46:35Z",
+      "completed_at": "2026-12-28T02:51:33Z",
+      "duration_s": 3898,
+      "failure_kind": "test",
+      "job_id": 161434006967,
+      "job_url": null,
+      "failing_tests": [
+        {
+          "suite": "FO - Checkout - Personal information : Order as a guest > Disable Classic theme",
+          "title": "should login in BO",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        }
+      ],
+      "test_counts": {
+        "passing": 1446,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:FO:hummingbird:01-03",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-28T01:46:24Z",
+      "completed_at": "2026-12-28T02:07:08Z",
+      "duration_s": 1244,
+      "failure_kind": "none",
+      "job_id": 161434006994,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:FO:hummingbird:04-07",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-28T01:46:25Z",
+      "completed_at": "2026-12-28T01:55:15Z",
+      "duration_s": 530,
+      "failure_kind": "none",
+      "job_id": 161434007064,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:FO:hummingbird:08-12",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-28T01:46:24Z",
+      "completed_at": "2026-12-28T02:19:00Z",
+      "duration_s": 1956,
+      "failure_kind": "none",
+      "job_id": 161434007069,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:WS",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-28T01:46:30Z",
+      "completed_at": "2026-12-28T01:57:47Z",
+      "duration_s": 677,
+      "failure_kind": "none",
+      "job_id": 161434007009,
+      "job_url": null
+    },
+    {
+      "campaign": "modules:01-09",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-28T01:46:24Z",
+      "completed_at": "2026-12-28T02:01:55Z",
+      "duration_s": 931,
+      "failure_kind": "none",
+      "job_id": 161434006978,
+      "job_url": null
+    },
+    {
+      "campaign": "modules:10-19",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-28T01:46:25Z",
+      "completed_at": "2026-12-28T01:55:59Z",
+      "duration_s": 574,
+      "failure_kind": "none",
+      "job_id": 161434007100,
+      "job_url": null
+    },
+    {
+      "campaign": "modules:20-29",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-28T01:46:24Z",
+      "completed_at": "2026-12-28T02:18:42Z",
+      "duration_s": 1938,
+      "failure_kind": "none",
+      "job_id": 161434007016,
+      "job_url": null
+    },
+    {
+      "campaign": "modules:30-39",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-28T01:46:35Z",
+      "completed_at": "2026-12-28T01:57:22Z",
+      "duration_s": 647,
+      "failure_kind": "none",
+      "job_id": 161434007007,
+      "job_url": null
+    },
+    {
+      "campaign": "regression",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-28T01:46:25Z",
+      "completed_at": "2026-12-28T01:52:55Z",
+      "duration_s": 390,
+      "failure_kind": "none",
+      "job_id": 161434007105,
+      "job_url": null
+    },
+    {
+      "campaign": "sanity",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-28T01:46:25Z",
+      "completed_at": "2026-12-28T01:56:12Z",
+      "duration_s": 587,
+      "failure_kind": "none",
+      "job_id": 161434007070,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:catalog:01-02",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-28T02:54:22Z",
+      "completed_at": "2026-12-28T03:19:24Z",
+      "duration_s": 1502,
+      "failure_kind": "none",
+      "job_id": 161460585806,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-28T02:54:23Z",
+      "completed_at": "2026-12-28T03:08:29Z",
+      "duration_s": 846,
+      "failure_kind": "test",
+      "job_id": 161460585768,
+      "job_url": null,
+      "failing_tests": [
+        {
+          "suite": "BO - Customer Service : Forward message > BO: Forward message to someone else",
+          "title": "should forward the message and check the thread",
+          "error": "AssertionError: expected 'Marc Beier - 12/28/2026 - 04:01 Message forwarded to Rico Johns Comment: Forward message' to include 'Message forwarded to someoneelse@prestashop.com'",
+          "file": "campaigns/functional/BO/05_customerService/01_customerService/06_forwardMessage.ts",
+          "line": 302
+        },
+        {
+          "suite": "BO - Customer Service : Forward message > BO: Forward message to someone else",
+          "title": "should check orders and messages timeline",
+          "error": "AssertionError: expected 'Orders and messages timeline 12/28/2026 - 04:01 Message forwarded to Rico Johns Comment: Forward message 12/28/2026 - 04:01 Message to: Product: Hummingbird printed t-shirt I want to exchange my product 12/28/2026 - 04:01 Order #6 Status: Awaiting bank wire payment See more' to include 'Message forwarded to someoneelse@prestashop.com'",
+          "file": "campaigns/functional/BO/05_customerService/01_customerService/06_forwardMessage.ts",
+          "line": 311
+        },
+        {
+          "suite": "BO - Customer Service : Forward message > BO : Delete the message",
+          "title": "should go to 'Customer Service > Customer Service' page",
+          "error": "page.waitForURL: Timeout 120000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customer Service : Forward message > BO : Delete the message",
+          "title": "should delete the message",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/05_customerService/01_customerService/06_forwardMessage.ts",
+          "line": 339
+        }
+      ],
+      "test_counts": {
+        "passing": 325,
+        "failing": 4,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:shipping",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-28T02:54:23Z",
+      "completed_at": "2026-12-28T03:14:08Z",
+      "duration_s": 1185,
+      "failure_kind": "none",
+      "job_id": 161460585801,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:FO:classic:08-12",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-28T02:54:36Z",
+      "completed_at": "2026-12-28T04:01:24Z",
+      "duration_s": 4008,
+      "failure_kind": "none",
+      "job_id": 161460585855,
+      "job_url": null
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-28T04:01:56Z",
+      "completed_at": "2026-12-28T04:16:43Z",
+      "duration_s": 887,
+      "failure_kind": "test",
+      "job_id": 161486951284,
+      "job_url": null,
+      "failing_tests": [
+        {
+          "suite": "BO - Customer Service : Forward message > BO: Forward message to someone else",
+          "title": "should forward the message and check the thread",
+          "error": "AssertionError: expected 'Marc Beier - 12/28/2026 - 05:09 Message forwarded to Jorge Farrell Comment: Forward message' to include 'Message forwarded to someoneelse@prestashop.com'",
+          "file": "campaigns/functional/BO/05_customerService/01_customerService/06_forwardMessage.ts",
+          "line": 302
+        },
+        {
+          "suite": "BO - Customer Service : Forward message > BO: Forward message to someone else",
+          "title": "should check orders and messages timeline",
+          "error": "AssertionError: expected 'Orders and messages timeline 12/28/2026 - 05:09 Message forwarded to Jorge Farrell Comment: Forward message 12/28/2026 - 05:09 Message to: Product: Hummingbird printed t-shirt I want to exchange my product 12/28/2026 - 05:09 Order #6 Status: Awaiting bank wire payment See more' to include 'Message forwarded to someoneelse@prestashop.com'",
+          "file": "campaigns/functional/BO/05_customerService/01_customerService/06_forwardMessage.ts",
+          "line": 311
+        },
+        {
+          "suite": "BO - Customer Service : Forward message > BO : Delete the message",
+          "title": "should go to 'Customer Service > Customer Service' page",
+          "error": "page.waitForURL: Timeout 120000ms exceeded.",
+          "file": "tests/UI/node_modules/@prestashop-core/ui-testing/dist/pages/commonPage.js",
+          "line": 8
+        },
+        {
+          "suite": "BO - Customer Service : Forward message > BO : Delete the message",
+          "title": "should delete the message",
+          "error": "page.waitForSelector: Timeout 10000ms exceeded.",
+          "file": "campaigns/functional/BO/05_customerService/01_customerService/06_forwardMessage.ts",
+          "line": 339
+        }
+      ],
+      "test_counts": {
+        "passing": 325,
+        "failing": 4,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 4,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-28T04:17:13Z",
+      "completed_at": "2026-12-28T04:27:59Z",
+      "duration_s": 646,
+      "failure_kind": "none",
+      "job_id": 161493041555,
+      "job_url": null
+    }
+  ]
+}
