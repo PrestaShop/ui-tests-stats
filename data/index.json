@@ -14624,8 +14624,118 @@
       "run_attempt": 2,
       "status": "completed",
       "updated_at": "2026-12-27T09:21:04Z"
+    },
+    "themusicaccess/PrestaShop#52453874760": {
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-29T05:28:40Z"
+    },
+    "themusicaccess/PrestaShop#52451295510": {
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-29T05:05:23Z"
+    },
+    "themusicaccess/PrestaShop#52449623904": {
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-29T04:55:01Z"
+    },
+    "themusicaccess/PrestaShop#52449443975": {
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-29T04:52:04Z"
+    },
+    "zelarg/PrestaShop#52391201048": {
+      "run_attempt": 4,
+      "status": "completed",
+      "updated_at": "2026-12-28T23:22:26Z"
+    },
+    "zelarg/PrestaShop#52391197829": {
+      "run_attempt": 3,
+      "status": "completed",
+      "updated_at": "2026-12-29T00:08:40Z"
+    },
+    "abdullacm/PrestaShop-core#52355215820": {
+      "run_attempt": 2,
+      "status": "completed",
+      "updated_at": "2026-12-28T21:50:50Z"
+    },
+    "abdullacm/PrestaShop-core#52355209358": {
+      "run_attempt": 2,
+      "status": "completed",
+      "updated_at": "2026-12-28T21:10:35Z"
+    },
+    "abdullacm/PrestaShop-core#52355202487": {
+      "run_attempt": 2,
+      "status": "completed",
+      "updated_at": "2026-12-28T22:00:04Z"
+    },
+    "abdullacm/PrestaShop-core#52355196153": {
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-28T20:39:35Z"
+    },
+    "riccardonovelli/PrestaShop#52346367456": {
+      "run_attempt": 2,
+      "status": "completed",
+      "updated_at": "2026-12-28T19:32:46Z"
+    },
+    "riccardonovelli/PrestaShop#52346354784": {
+      "run_attempt": 2,
+      "status": "completed",
+      "updated_at": "2026-12-28T19:11:14Z"
+    },
+    "abdullacm/PrestaShop-core#52304393693": {
+      "run_attempt": 2,
+      "status": "completed",
+      "updated_at": "2026-12-28T15:21:36Z"
+    },
+    "abdullacm/PrestaShop-core#52304223932": {
+      "run_attempt": 2,
+      "status": "completed",
+      "updated_at": "2026-12-28T14:58:22Z"
+    },
+    "jf-viguier/PrestaShop#52282597492": {
+      "run_attempt": 3,
+      "status": "completed",
+      "updated_at": "2026-12-28T13:36:23Z"
+    },
+    "jf-viguier/PrestaShop#52282592607": {
+      "run_attempt": 7,
+      "status": "completed",
+      "updated_at": "2026-12-28T16:05:05Z"
+    },
+    "DevManfre/PrestaShop#52275135445": {
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-28T11:43:06Z"
+    },
+    "DevManfre/PrestaShop#52275134665": {
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-28T12:00:13Z"
+    },
+    "Kareemhousami/PrestaShop#52226912005": {
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-28T05:39:37Z"
+    },
+    "Kareemhousami/PrestaShop#52226907175": {
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-28T05:36:16Z"
+    },
+    "diegopo24/PrestaShop#52225289482": {
+      "run_attempt": 2,
+      "status": "completed",
+      "updated_at": "2026-12-28T06:04:14Z"
+    },
+    "diegopo24/PrestaShop#52225185418": {
+      "run_attempt": 2,
+      "status": "completed",
+      "updated_at": "2026-12-28T05:39:35Z"
     }
   },
   "pr_cache": {},
-  "updated_at": "2026-12-28T05:28:43.560Z"
+  "updated_at": "2026-12-29T05:36:56.950Z"
 }

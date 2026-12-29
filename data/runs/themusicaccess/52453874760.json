@@ -1,0 +1,60 @@
+{
+  "repo": "themusicaccess/PrestaShop",
+  "owner": "themusicaccess",
+  "run_id": 52453874760,
+  "run_number": 4,
+  "run_attempt": 1,
+  "workflow": "ui_tests.yml",
+  "status": "completed",
+  "conclusion": "failure",
+  "created_at": "2026-12-29T05:06:54Z",
+  "updated_at": "2026-12-29T05:28:40Z",
+  "html_url": "https://github.com/themusicaccess/PrestaShop/actions/runs/52453874760",
+  "is_security": false,
+  "aborted": false,
+  "final": false,
+  "pr_number": null,
+  "db": "mysql",
+  "branch_key": "9.2.x",
+  "branch_key_source": "resolved-log",
+  "base_branch": null,
+  "ps_version": "9.2.3",
+  "event": "workflow_dispatch",
+  "raw_job_rows": 3,
+  "executions": [
+    {
+      "campaign": "functional:BO:shop-parameters:03-04",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-29T05:07:59Z",
+      "completed_at": "2026-12-29T05:28:30Z",
+      "duration_s": 1231,
+      "failure_kind": "test",
+      "job_id": 162266657315,
+      "job_url": "https://github.com/themusicaccess/PrestaShop/actions/runs/52453874760/job/162266657315",
+      "failing_tests": [
+        {
+          "suite": "BO - Customer Groups : Experimental legacy controls (enforced)",
+          "title": "should open Groups and establish the CSP condition",
+          "error": "page.waitForURL: Timeout 30000ms exceeded.",
+          "file": "campaigns/functional/BO/13_shopParameters/04_customerSettings/02_groups/04_legacyHelperControls.ts",
+          "line": 199
+        },
+        {
+          "suite": "",
+          "title": "\"after each\" hook for \"should open Groups and establish the CSP condition\"",
+          "error": "page.screenshot: Timeout 30000ms exceeded.",
+          "file": null,
+          "line": null
+        }
+      ],
+      "test_counts": {
+        "passing": 604,
+        "failing": 2,
+        "pending": 0
+      }
+    }
+  ]
+}
