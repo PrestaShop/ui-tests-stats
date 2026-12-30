@@ -14734,8 +14734,68 @@
       "run_attempt": 2,
       "status": "completed",
       "updated_at": "2026-12-28T05:39:35Z"
+    },
+    "SachaFARINEL/PrestaShop#52568401574": {
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-29T18:24:46Z"
+    },
+    "SachaFARINEL/PrestaShop#52568396707": {
+      "run_attempt": 2,
+      "status": "completed",
+      "updated_at": "2026-12-29T18:44:59Z"
+    },
+    "christophe-410g/PrestaShop#52549314325": {
+      "run_attempt": 3,
+      "status": "completed",
+      "updated_at": "2026-12-29T17:22:49Z"
+    },
+    "christophe-410g/PrestaShop#52549307571": {
+      "run_attempt": 2,
+      "status": "completed",
+      "updated_at": "2026-12-29T16:43:20Z"
+    },
+    "bishoe01/PrestaShop#52546004504": {
+      "run_attempt": 2,
+      "status": "completed",
+      "updated_at": "2026-12-29T16:29:11Z"
+    },
+    "bishoe01/PrestaShop#52545999486": {
+      "run_attempt": 2,
+      "status": "completed",
+      "updated_at": "2026-12-29T16:47:47Z"
+    },
+    "christophe-410g/PrestaShop#52481994283": {
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-29T10:14:14Z"
+    },
+    "christophe-410g/PrestaShop#52481990189": {
+      "run_attempt": 2,
+      "status": "completed",
+      "updated_at": "2026-12-29T09:50:55Z"
+    },
+    "themusicaccess/PrestaShop#52459500341": {
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-29T05:57:02Z"
+    },
+    "themusicaccess/PrestaShop#52458098591": {
+      "run_attempt": 1,
+      "status": "completed",
+      "updated_at": "2026-12-29T05:44:29Z"
+    },
+    "tiaraprprpr/PrestaShop#52457804708": {
+      "run_attempt": 2,
+      "status": "completed",
+      "updated_at": "2026-12-29T08:39:59Z"
+    },
+    "tiaraprprpr/PrestaShop#52457194673": {
+      "run_attempt": 2,
+      "status": "completed",
+      "updated_at": "2026-12-29T08:01:52Z"
     }
   },
   "pr_cache": {},
-  "updated_at": "2026-12-29T05:36:56.950Z"
+  "updated_at": "2026-12-30T05:27:13.812Z"
 }
