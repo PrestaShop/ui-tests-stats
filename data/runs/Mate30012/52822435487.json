@@ -1,0 +1,93 @@
+{
+  "repo": "Mate30012/PrestaShop",
+  "owner": "Mate30012",
+  "run_id": 52822435487,
+  "run_number": 1,
+  "run_attempt": 3,
+  "workflow": "ui_tests.yml",
+  "status": "completed",
+  "conclusion": "success",
+  "created_at": "2026-12-30T19:21:42Z",
+  "updated_at": "2026-12-31T00:10:15Z",
+  "html_url": "https://github.com/Mate30012/PrestaShop/actions/runs/52822435487",
+  "is_security": false,
+  "aborted": false,
+  "final": true,
+  "pr_number": null,
+  "db": "mysql",
+  "branch_key": "9.3.x",
+  "branch_key_source": "resolved-log",
+  "base_branch": null,
+  "ps_version": "9.3.0",
+  "event": "workflow_dispatch",
+  "raw_job_rows": 9,
+  "executions": [
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 1,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-30T23:35:16Z",
+      "completed_at": "2026-12-30T23:46:24Z",
+      "duration_s": 668,
+      "failure_kind": "test",
+      "job_id": 163649440738,
+      "job_url": "https://github.com/Mate30012/PrestaShop/actions/runs/52822435487/job/163649440738",
+      "failing_tests": [
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the header of the return PDF",
+          "error": "The header of the PDF is not correct!",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 311
+        }
+      ],
+      "test_counts": {
+        "passing": 297,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 2,
+      "status": "completed",
+      "conclusion": "failure",
+      "started_at": "2026-12-30T23:46:54Z",
+      "completed_at": "2026-12-30T23:59:28Z",
+      "duration_s": 754,
+      "failure_kind": "test",
+      "job_id": 163655122420,
+      "job_url": "https://github.com/Mate30012/PrestaShop/actions/runs/52822435487/job/163655122420",
+      "failing_tests": [
+        {
+          "suite": "BO - Customer Service - Merchandise Returns : Update status > BO : Update returns status > Update returns status to Waiting for package and check result",
+          "title": "should check the header of the return PDF",
+          "error": "The header of the PDF is not correct!",
+          "file": "campaigns/functional/BO/05_customerService/03_merchandiseReturns/03_updateStatus.ts",
+          "line": 311
+        }
+      ],
+      "test_counts": {
+        "passing": 297,
+        "failing": 1,
+        "pending": 0
+      }
+    },
+    {
+      "campaign": "functional:BO:customer-service",
+      "branch": null,
+      "attempt": 3,
+      "status": "completed",
+      "conclusion": "success",
+      "started_at": "2026-12-30T23:59:55Z",
+      "completed_at": "2026-12-31T00:10:06Z",
+      "duration_s": 611,
+      "failure_kind": "none",
+      "job_id": 163661302516,
+      "job_url": "https://github.com/Mate30012/PrestaShop/actions/runs/52822435487/job/163661302516"
+    }
+  ]
+}
